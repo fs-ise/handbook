@@ -70,7 +70,7 @@ Grading
 Documentation
 
 - [x] Professor: Analyse the evaluations, store the files, and document the improvements (see [evaluations](/teaching/evaluations.html)).
-- [x] Professor: [Report](/teaching/reports.html) teaching efforts at the end of the semester.
+- [x] Professor: [Report](/teaching/teaching_load.html) teaching efforts at the end of the semester.
 
 Deadline: End of August (summer term), March (winter term)
 

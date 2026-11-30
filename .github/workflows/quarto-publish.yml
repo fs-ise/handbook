@@ -39,7 +39,7 @@ jobs:
           python -m pip install -e . nbformat jupyter pandas matplotlib
 
       - name: Smoke test teaching reports
-        run: quarto render teaching/reports.qmd --execute
+        run: quarto render teaching/teaching_load.qmd --execute
 
       - name: Render site
         timeout-minutes: 30
