@@ -148,7 +148,7 @@
     "href": "research/editorial_work.html",
     "title": "Editorial work",
     "section": "",
-    "text": "Choose a private, local workspace location using the workstation-setup Nextcloud guidance. The location can differ across machines.\nlabot editorial create\nLaBot prompts for the editorial role, submission ID, optional round, manuscript PDF, reviewer-files folder, and optional deadline. Choose an existing role or create a new one. It creates &lt;role&gt;/&lt;submission-id&gt;[.&lt;round&gt;]/ with README.md, report.qmd, and reviews/; provided source files are copied into the case.\nFor non-interactive setup, provide the case details directly:\nlabot editorial create \\\n  --role AE_venue2026 \\\n  --submission-id submission-id \\\n  --round R1 \\\n  --manuscript \"/path/to/manuscript.pdf\" \\\n  --reviews-dir \"/path/to/reviewer-files\" \\\n  --deadline '2026-12-15 09:00' \\\n  --reminder-days 7\nFor non-interactive use, the --role directory must already exist. If a deadline is supplied, LaBot creates task.ics; import it into Thunderbird Tasks to schedule the reminder. Work directly in the case folder, use relative links to its files, and record a related peer-review case by its restricted local path rather than copying its files. Do not commit manuscripts, reviews, or editorial assessments to a public or shared repository.",
+    "text": "Choose a private, local workspace location using the workstation-setup Nextcloud guidance. The location can differ across machines.\ncd \"$EDITORIAL_DIR\"\nlabot editorial create\nLaBot prompts for the editorial role, submission ID, optional round, manuscript PDF, reviewer-files folder, and optional deadline. Choose an existing role or create a new one. It creates &lt;role&gt;/&lt;submission-id&gt;[.&lt;round&gt;]/ with README.md, report.qmd, and reviews/; provided source files are copied into the case.\nFor non-interactive setup, provide the case details directly:\nlabot editorial create \\\n  --role AE_venue2026 \\\n  --submission-id submission-id \\\n  --round R1 \\\n  --manuscript \"/path/to/manuscript.pdf\" \\\n  --reviews-dir \"/path/to/reviewer-files\" \\\n  --deadline '2026-12-15 09:00' \\\n  --reminder-days 7\nFor non-interactive use, the --role directory must already exist. If a deadline is supplied, LaBot creates task.ics; import it into Thunderbird Tasks to schedule the reminder. Work directly in the case folder, use relative links to its files, and record a related peer-review case by its restricted local path rather than copying its files. Do not commit manuscripts, reviews, or editorial assessments to a public or shared repository.",
     "crumbs": [
       "Research",
       "Community service",
@@ -160,7 +160,7 @@
     "href": "research/editorial_work.html#creating-an-editorial-case",
     "title": "Editorial work",
     "section": "",
-    "text": "Choose a private, local workspace location using the workstation-setup Nextcloud guidance. The location can differ across machines.\nlabot editorial create\nLaBot prompts for the editorial role, submission ID, optional round, manuscript PDF, reviewer-files folder, and optional deadline. Choose an existing role or create a new one. It creates &lt;role&gt;/&lt;submission-id&gt;[.&lt;round&gt;]/ with README.md, report.qmd, and reviews/; provided source files are copied into the case.\nFor non-interactive setup, provide the case details directly:\nlabot editorial create \\\n  --role AE_venue2026 \\\n  --submission-id submission-id \\\n  --round R1 \\\n  --manuscript \"/path/to/manuscript.pdf\" \\\n  --reviews-dir \"/path/to/reviewer-files\" \\\n  --deadline '2026-12-15 09:00' \\\n  --reminder-days 7\nFor non-interactive use, the --role directory must already exist. If a deadline is supplied, LaBot creates task.ics; import it into Thunderbird Tasks to schedule the reminder. Work directly in the case folder, use relative links to its files, and record a related peer-review case by its restricted local path rather than copying its files. Do not commit manuscripts, reviews, or editorial assessments to a public or shared repository.",
+    "text": "Choose a private, local workspace location using the workstation-setup Nextcloud guidance. The location can differ across machines.\ncd \"$EDITORIAL_DIR\"\nlabot editorial create\nLaBot prompts for the editorial role, submission ID, optional round, manuscript PDF, reviewer-files folder, and optional deadline. Choose an existing role or create a new one. It creates &lt;role&gt;/&lt;submission-id&gt;[.&lt;round&gt;]/ with README.md, report.qmd, and reviews/; provided source files are copied into the case.\nFor non-interactive setup, provide the case details directly:\nlabot editorial create \\\n  --role AE_venue2026 \\\n  --submission-id submission-id \\\n  --round R1 \\\n  --manuscript \"/path/to/manuscript.pdf\" \\\n  --reviews-dir \"/path/to/reviewer-files\" \\\n  --deadline '2026-12-15 09:00' \\\n  --reminder-days 7\nFor non-interactive use, the --role directory must already exist. If a deadline is supplied, LaBot creates task.ics; import it into Thunderbird Tasks to schedule the reminder. Work directly in the case folder, use relative links to its files, and record a related peer-review case by its restricted local path rather than copying its files. Do not commit manuscripts, reviews, or editorial assessments to a public or shared repository.",
     "crumbs": [
       "Research",
       "Community service",
@@ -4037,99 +4037,123 @@
     "text": "Process\n\nThe template and scripts for creating certificates is available here.\nCertificates must be printed, signed and stamped.\nCertificates are stored in Nextcloud.\nStudents can retrieve certificates at the Team Assistant’s office."
   },
   {
-    "objectID": "teaching/recommendations.html",
-    "href": "teaching/recommendations.html",
-    "title": "Recommendations",
+    "objectID": "teaching/teaching_load.html",
+    "href": "teaching/teaching_load.html",
+    "title": "Teaching load",
     "section": "",
-    "text": "We support students who apply for scholarships or Universities by providing recommendation letters.\nCondition\n\nYou should have completed at least 1-2 of our courses (including projects, seminars, or thesis) and achieved a grade better than 2.0\n\nRequesting a recommendation letter\n\nReach out via e-mail and provide details on your application (including an address for the letter head)\nIndicate whether we should return the letter to you or submit it directly (providing details if applicable)\nSend your request early to make sure we can complete it in time\n\nWriting a recommendation letter\n\nGuidelines for creating a reference letter are here.\nThe template repository is here.",
-    "crumbs": [
-      "Teaching",
-      "Student Support",
-      "Recommendations"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html",
-    "href": "teaching/exams.html",
-    "title": "Exams",
-    "section": "",
-    "text": "ResourceResource\n\n\n\nDirectory: Nextcloud/exams\nStructure:\nexams/\n├── checklist.md\n├── template/\n│   ├── exam.qmd\n│   └── [raw-files]\n├── materials/\n│   └── Course-ID/\n├── 2025_WISE/\n│   └── Course-ID/\n│       ├── exam.pdf\n│       ├── exam.qmd\n│       └── [raw-files]\n└── 2025_SUSE/\n    └── Course-ID/\n        ├── exam.pdf\n        ├── exam.qmd\n        └── [raw-files]",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html#preparing-the-exam",
-    "href": "teaching/exams.html#preparing-the-exam",
-    "title": "Exams",
-    "section": "Preparing the exam",
-    "text": "Preparing the exam\nTemplate: https://github.com/fs-ise/exam-template\ncd ~/Nextcloud/teaching/exams/YYYY_SEM\nuvx copier copy gh:fs-ise/exam-template path_to_new-exam\ncd path_to_new-exam\nmake setup\nmake exams\n\nExam dates: pruefungsorganisation@fs.de\nExam weeks: See the International Office website.\nView examination dates in TimeEdit: Log in to TimeEdit as a staff member. Then either open All Room Bookings or use the Examination Schedule (set the date in the header and search for the relevant exam).\nSubmit the exam as a PDF document at least two weeks before the examination date.\nInclude sufficient space for students to provide their answers.\nArrange a review by colleagues for large courses (e.g., Introduction to Programming); prefer sequential over parallel feedback.\n\n\n\n\n\n\n\nChecklistChecklist\n\n\n\n\nUse a Git repository during development. Once the exam is finalized and archived, remove the .git directory.\nConsider Nextcloud/teaching/exams/materials/* for new tasks/ideas.\nDo not reuse old exams. Students have access to a large Dropbox folder containing previous exams.\nUse a sandboxed AI to check for errors and potential misunderstandings.\nUse one language. Students should not have to translate terms. Screenshots should use the same language as the exam.\nUse concise problem statements. Remove unnecessary explanations. Use short labels if students have to write them in formulas.\nAvoid page breaks that split tasks across pages. Students should find the description and required materials on the same page.\nProvide sufficient space for answers. Ideally, provide twice as much space as needed.\nSize screenshots appropriately. Print the exam and make sure they can be read on paper.\nConfirm permitted aids and exam-day instructions with the Examination Office. Ensure that the aids listed on the exam match the agreed arrangements and that invigilators receive consistent instructions.\n\n\n\nCourse\nPermitted aids\n\n\n\n\nITP\nCalculator allowed\n\n\nABD\nNo aids\n\n\n\nAdd the confirmed exam date and time to your personal calendar, and check that the event is available on your phone and in Teams.\n\nCourse-specific checks:\n\nITP / Python (Pandas):\n\nAvoid ambiguous references such as “the nth row/column.” For .iloc, state whether n is a human-counted ordinal (e.g., “the 4th column (position 3)”) or a zero-based position (e.g., “column position 3, zero-based” / .iloc[:, 3]). For .loc, specify the row or column labels explicitly (e.g., “index label A”).\nState that Pandas commands are entered directly in the Python console; expressions display their result automatically, so do not use print() unless explicitly requested.\nExam scope: Machine Learning is a demonstration of how quickly higher-level applications can be built, not exam content; do not assess it. Topics from dictionaries onward may be assessed only with multiple-choice questions focused on basic understanding. Decide at the end whether to include these questions, based on how far the course got. The instructor may tell students that both areas are candidates for MC questions to encourage attendance, but this does not change the final exam scope.\n\n\nSee Nextcloud/teaching/exams/checklist.md for additional items.",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html#oral-exams",
-    "href": "teaching/exams.html#oral-exams",
-    "title": "Exams",
-    "section": "Oral exams",
-    "text": "Oral exams\n\nObtain the official oral-exam protocol from the Examination Office before the exam.\nPrint each task on a separate sheet and ask the student to write their solutions on the task sheets.\nAdd comments to the papers as needed during the exam.\nAttach the task sheets, including the student’s solutions and your comments, to the protocol. This keeps the record together and saves time compared with copying the work into the protocol.",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html#exato-upload",
-    "href": "teaching/exams.html#exato-upload",
-    "title": "Exams",
-    "section": "Exato upload",
-    "text": "Exato upload\n\nExato hub (in case of errors: open multiple times)\nGuide for uploading exam in Exato: instructions for PDF upload and problem set creation.\nLecturer Guide",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html#grading",
-    "href": "teaching/exams.html#grading",
-    "title": "Exams",
-    "section": "Grading",
-    "text": "Grading\n\nExato: Link shared by the Examination Office.\nGrading deadline: Three weeks (including the Christmas period), interpreted as 15 working days.\nGrading can be completed digitally or on paper.\nGroup work graded in Canvas: Send an email to pruefungsorganisation@fs.de, asking the Examination Office to run the grade transfer.\nCheck the grade distribution: Faculty manual.",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/exams.html#review-and-solutions",
-    "href": "teaching/exams.html#review-and-solutions",
-    "title": "Exams",
-    "section": "Review and solutions",
-    "text": "Review and solutions\nPO sends an email with subject “Solution for upcoming review session”.\n\nPublishing solutions is not necessary if the grading comments provide sufficient guidance for the review session.\nFor Introduction to Programming, solutions are usually provided.\n\nDefault response when not providing separate sample solutions\nApplies to ABD (Analytics and Big Data (Concentration)) and ITSecM (IT Security Management), and potentially additional exams where the grading comments provide sufficient guidance. Replace [exam name(s)] as appropriate:\n\nDear BSc Exam Organisation Team,\nFor [exam name(s)], the grading comments should provide sufficient guidance for the review session. Therefore, I will not provide separate sample solutions.\nBest wishes, Gerit",
-    "crumbs": [
-      "Teaching",
-      "Assessment",
-      "Exams"
-    ]
-  },
-  {
-    "objectID": "teaching/department.html",
-    "href": "teaching/department.html",
-    "title": "Department",
-    "section": "",
-    "text": "Note\n\n\n\nThis section is marked as “toupdate”: update completely",
+    "text": "Note\n\n\n\nThis section is marked as “toupdate”. Add a link to the system for official teaching load tracking.",
     "crumbs": [
       "Teaching",
       "Institutional",
-      "Department"
+      "Teaching load"
+    ]
+  },
+  {
+    "objectID": "teaching/teaching_load.html#planning",
+    "href": "teaching/teaching_load.html#planning",
+    "title": "Teaching load",
+    "section": "Planning",
+    "text": "Planning\nTODO",
+    "crumbs": [
+      "Teaching",
+      "Institutional",
+      "Teaching load"
+    ]
+  },
+  {
+    "objectID": "teaching/teaching_load.html#teaching-load",
+    "href": "teaching/teaching_load.html#teaching-load",
+    "title": "Teaching load",
+    "section": "Teaching load",
+    "text": "Teaching load\nAn overview of current teaching loads is provided once par year by Daniel Prusina.\nBased on courses.",
+    "crumbs": [
+      "Teaching",
+      "Institutional",
+      "Teaching load"
+    ]
+  },
+  {
+    "objectID": "teaching/rankings.html",
+    "href": "teaching/rankings.html",
+    "title": "Rankings",
+    "section": "",
+    "text": "CHE Ranking - and results",
+    "crumbs": [
+      "Teaching",
+      "Institutional",
+      "Rankings"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html",
+    "href": "teaching/repository_setup.html",
+    "title": "Repository setup",
+    "section": "",
+    "text": "Best practices and resources for setting up teaching repositories.\nGoals: efficiency (clear principles, automation, git-based improvement cycle, sharing/publication-readiness)",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html#repositories",
+    "href": "teaching/repository_setup.html#repositories",
+    "title": "Repository setup",
+    "section": "Repositories",
+    "text": "Repositories\n\n\n\n\nCourse\nMaterials Repository\n\n\n\n\nABD\nAnalytics and Big Data\nrepository\n\n\nITSEC\nIT Security Management\nrepository\n\n\nMLBD\nMachine Learning for Big Data\nrepository\n\n\nITP\nIntroduction to Programming\nrepository\n\n\nIDW\nIntroduction to Digital Work\nrepository\n\n\nOSP\nOpen Source Project\nrepository\n\n\nLRS\nLiterature Review Seminar\nrepository\n\n\nTheses\nTheses\nrepository",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html#general-setup-principles",
+    "href": "teaching/repository_setup.html#general-setup-principles",
+    "title": "Repository setup",
+    "section": "General setup principles",
+    "text": "General setup principles\nRepository\n\nWe use Quarto for teaching repositories.\nEach course has a separate repository and page.\nEach course is hosted publicly on GitHub.\nEach course can be used locally and offline.\nShared materials may be extracted into a shared repository and included through git submodules and Quarto include commands.\nAdd branch protection rule for main: restrict deletions and block force pushes\nTeaching contents are licensed under the CC-BY license per default.\nZenodo/DOI\n\nFiles and directories\n\nOverview of related courses in the README.md file (see other courses here).\nA syllabus (example)\nDetailed teaching notes allow teaching assistants to replicate it quickly.\nOne slide-deck (optional notebook) per session (no multi-session slide decks)\nMarkers on the slides indicate where in-class exercises are used\nMarkers on the slides include explicit discussion prompts\nMarkers on the slides indicate key concepts (must learn vs. learning notes on optional contents)\nHTML and PDF versions are automatically generated (e.g., GitHub actions).\nAll files: Each sentence should be in a new line\nDates, rooms, and links should be in one place to prevent inconsistent information.\nslides dir for session slides (one per session)\nnotes dir for teaching notes (one per session)\nexercises dir for exercises (one per session; with assignment/solution rendering - TBD: including in-class exercises?)\nimages: tbd.\nREADME.md\nindex.qmd\nsyllabus.qmd\nteaching_notes.qmd\nfeedback.qmd (feedback and improvements with links to commits/PRs and issues, regular process to collect issues etc.)\nMakefile\nreferences.bib\n_quarto.yml\nOptional: news.qmd, pyproject.toml, assignment.qmd or group_work.qmd\nTBD: objectives.qmd, preparation.qmd, _quarto-pdf.yml, variables.qmd, data dir, scripts dir?\n\nCommands\n\nPDFs should be generated through make pdfs (a make -&gt; quarto render -&gt; decktape chain, as in ABD).\ngh-actions: …\nlinks, spellchecking, pdf generation\n\nPage\n\nLinks related to continuous improvement: feedback, evaluations, improvement.\nLogo, navigation on the left, …\nLMS links never point to a specific course but to a search in the LMS (e.g., for the project).\nBadges??\n\nAutomated checks/report:\n\nStart with the LLM version (simply pass all principles - maybe even as a chatgpt/codex prompt)?\niterate over repos locally\nrule-based and llm-based checks (llm: optional/additional)\npass/fail with detailed report\n\n\n\n\n\n\n\nNotePotential extensions\n\n\n\n\n\n\nSurveys to collect feedback for individual sessions (Google Forms?)\nOptions to provide feedback should be linked on the first page.\nSession pages. One page per teaching session, integrating video, slides, exercise materials, code/notebooks, quizzes, and follow-up resources. (see example)\nResource index. One cross-session page that makes all materials findable by topic, concept, method, or material type (see example).",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html#new-repository",
+    "href": "teaching/repository_setup.html#new-repository",
+    "title": "Repository setup",
+    "section": "New repository",
+    "text": "New repository\nUse teaching-repository-template to create a new repository from the template.\nTODO:\n\ncodex: create template repository (based on latest…)\nuse codex to compare template repo with latest teaching and update before using it as a basis\n\nhttps://chatgpt.com/c/6a4dff3d-3ad8-83eb-81ad-ba0418a6752e\n@GitHub I would like to create a template for teaching repositories (lectures, ...). best practices are still evolving. the latest version of a repo is in https://github.com/fs-ise/analytics-and-big-data .  also, a lot of best practices and ideas for principles are documented in https://fs-ise.github.io/handbook/teaching/materials.html . also, I like the progress indicators in https://github.com/fs-ise/open-source-project . Ideally, I would like to include data on session dates etc. from the handbook repository (data/events.yaml): I am thinking about \"TODO: codex: create template repository (based on latest...)\nTODO: use codex to compare template repo with latest teaching and update before using it as a basis\". advise me on how to best approach this.\nTODO: also consolidate with https://github.com/fs-ise/quarto-template-presentation\n\nAdd the new repository to the overview (above)\nTODO: activate gh page publishing\n\n\nPublishing to GitHub pages\nSee tutorial.\nFor quarto publish gh-pages : install quarto locally (otherwise, the ssh and git setup in the docker container requires detailed configuration).\n\nRepository: in the About section, add teaching and teaching-materials as topics.\nRepository: in the About section, select the GitHub Pages URL.",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html#repository-conformance-overview",
+    "href": "teaching/repository_setup.html#repository-conformance-overview",
+    "title": "Repository setup",
+    "section": "Repository conformance overview",
+    "text": "Repository conformance overview\nThe repository conformance checks run separately from Quarto rendering. Quarto only includes the previously generated static report fragment below, so rendering the handbook does not clone repositories or call the GitHub API.\nRegenerate the report locally with:\nmake repository-conformance\nThe scheduled and manually triggered GitHub Actions workflow is defined in update_repository_conformance.yml. For branch-protection checks across repositories, the workflow can use LABOT_PAT_TOKEN when the default GITHUB_TOKEN is not sufficient.\n\nGenerated at: 2026-11-30T06:23:08Z.\nStatuses: ✅ pass, ⚠️ warning, ❌ fail, ➖ not applicable, ❔ not checked, 🛑 error.\n\n\n\nRepository\nType\nOverall\nPass\nWarning\nFail\nNot checked\nError\n\n\n\n\nfs-ise/analytics-and-big-data\nmaterials\n❌ Fail\n20\n1\n1\n1\n0\n\n\nfs-ise/it-security-management\nmaterials\n🛑 Error\n2\n1\n2\n17\n1\n\n\nfs-ise/machine-learning-for-big-data\nmaterials\n✅ Pass\n22\n0\n0\n1\n0\n\n\n\n\n\n\n\n\n\nNotefs-ise/analytics-and-big-data (materials)\n\n\n\n\n\nCourse: ABD — Analytics and Big Data\nSource page: teaching/courses/2026-SuSe-ABD.qmd\nChecked commit: 9d182d36bf488222a4f749dcff5ba839912fb7b5\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n✅ Pass\nRepository clone is available\n\n\nRepository is a Quarto project\n✅ Pass\nFound _quarto.yml and QMD files\n\n\nREADME is available\n✅ Pass\nFound README.md\n\n\nLicense file is available\n❌ Fail\nMissing license file\n\n\nDefault teaching-content license is CC BY\n⚠️ Warning\nCould not detect CC BY license text\n\n\nMakefile is available\n✅ Pass\nFound Makefile\n\n\nBibliography is available\n✅ Pass\nFound references.bib\n\n\nQuarto config is available\n✅ Pass\nFound _quarto.yml\n\n\nIndex page is available\n✅ Pass\nFound index.qmd\n\n\nRepository is public\n✅ Pass\nRepository is public\n\n\nRepository has teaching topic\n✅ Pass\nFound teaching topic\n\n\nHomepage points to GitHub Pages\n✅ Pass\nHomepage points to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n✅ Pass\nFound syllabus.qmd\n\n\nTeaching notes are available\n✅ Pass\nFound teaching_notes.qmd\n\n\nFeedback page is available\n✅ Pass\nFound feedback.qmd\n\n\nSlides directory is available\n✅ Pass\nFound slides/\n\n\nNotes directory is available\n✅ Pass\nFound notes/\n\n\nExercises directory is available\n✅ Pass\nFound exercises/\n\n\nMakefile has a pdfs target\n✅ Pass\nFound pdfs target\n\n\nSession materials use separate files\n✅ Pass\nFound 16 slide source files\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic\n\n\n\n\n\n\n\n\n\n\n\n\nNotefs-ise/it-security-management (materials)\n\n\n\n\n\nCourse: ITSEC — IT Security Management\nSource page: teaching/courses/2026-SuSe-ITSEC.qmd\nChecked commit: not available\nRepository-level errors: - Cloning into ’/home/runner/work/handbook/handbook/.cache/repository-conformance/fs-ise__it-security-management’… fatal: could not read Username for ‘https://github.com’: No such device or address\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n🛑 Error\nRepository could not be cloned or opened\n\n\nRepository is a Quarto project\n❔ Not checked\nRepository is not available\n\n\nREADME is available\n❔ Not checked\nRepository is not available\n\n\nLicense file is available\n❔ Not checked\nRepository is not available\n\n\nDefault teaching-content license is CC BY\n❔ Not checked\nRepository is not available\n\n\nMakefile is available\n❔ Not checked\nRepository is not available\n\n\nBibliography is available\n❔ Not checked\nRepository is not available\n\n\nQuarto config is available\n❔ Not checked\nRepository is not available\n\n\nIndex page is available\n❔ Not checked\nRepository is not available\n\n\nRepository is public\n❌ Fail\nRepository is private\n\n\nRepository has teaching topic\n❌ Fail\nMissing teaching topic\n\n\nHomepage points to GitHub Pages\n⚠️ Warning\nHomepage is missing or does not point to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n❔ Not checked\nRepository is not available\n\n\nTeaching notes are available\n❔ Not checked\nRepository is not available\n\n\nFeedback page is available\n❔ Not checked\nRepository is not available\n\n\nSlides directory is available\n❔ Not checked\nRepository is not available\n\n\nNotes directory is available\n❔ Not checked\nRepository is not available\n\n\nExercises directory is available\n❔ Not checked\nRepository is not available\n\n\nMakefile has a pdfs target\n❔ Not checked\nMakefile is not available\n\n\nSession materials use separate files\n❔ Not checked\nslides/ is not available\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic\n\n\n\n\n\n\n\n\n\n\n\n\nNotefs-ise/machine-learning-for-big-data (materials)\n\n\n\n\n\nCourse: MLBD — Machine Learning for Big Data\nSource page: teaching/courses/2026-WiSe-MLBD.qmd\nChecked commit: 79daf81b6af771e16ff55980eb7a2cf49ddc61a2\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n✅ Pass\nRepository clone is available\n\n\nRepository is a Quarto project\n✅ Pass\nFound _quarto.yml and QMD files\n\n\nREADME is available\n✅ Pass\nFound README.md\n\n\nLicense file is available\n✅ Pass\nFound license file\n\n\nDefault teaching-content license is CC BY\n✅ Pass\nDetected CC BY license text\n\n\nMakefile is available\n✅ Pass\nFound Makefile\n\n\nBibliography is available\n✅ Pass\nFound references.bib\n\n\nQuarto config is available\n✅ Pass\nFound _quarto.yml\n\n\nIndex page is available\n✅ Pass\nFound index.qmd\n\n\nRepository is public\n✅ Pass\nRepository is public\n\n\nRepository has teaching topic\n✅ Pass\nFound teaching topic\n\n\nHomepage points to GitHub Pages\n✅ Pass\nHomepage points to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n✅ Pass\nFound syllabus.qmd\n\n\nTeaching notes are available\n✅ Pass\nFound teaching_notes.qmd\n\n\nFeedback page is available\n✅ Pass\nFound feedback.qmd\n\n\nSlides directory is available\n✅ Pass\nFound slides/\n\n\nNotes directory is available\n✅ Pass\nFound notes/\n\n\nExercises directory is available\n✅ Pass\nFound exercises/\n\n\nMakefile has a pdfs target\n✅ Pass\nFound pdfs target\n\n\nSession materials use separate files\n✅ Pass\nFound 12 slide source files\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
+    ]
+  },
+  {
+    "objectID": "teaching/repository_setup.html#resources",
+    "href": "teaching/repository_setup.html#resources",
+    "title": "Repository setup",
+    "section": "Resources",
+    "text": "Resources\n\nExample course landing page.\nExample content page.",
+    "crumbs": [
+      "Teaching",
+      "Design",
+      "Repository setup"
     ]
   },
   {
@@ -4618,111 +4642,99 @@
     ]
   },
   {
-    "objectID": "teaching/reports.html",
-    "href": "teaching/reports.html",
-    "title": "Teaching reports",
+    "objectID": "teaching/department.html",
+    "href": "teaching/department.html",
+    "title": "Department",
     "section": "",
-    "text": "Note\n\n\n\nThis section is marked as “toupdate”. Add a link to the system for official teaching load tracking.",
+    "text": "Note\n\n\n\nThis section is marked as “toupdate”: update completely",
     "crumbs": [
       "Teaching",
       "Institutional",
-      "Teaching reports"
+      "Department"
     ]
   },
   {
-    "objectID": "teaching/reports.html#teaching-load",
-    "href": "teaching/reports.html#teaching-load",
-    "title": "Teaching reports",
-    "section": "Teaching load",
-    "text": "Teaching load\nBased on courses.",
-    "crumbs": [
-      "Teaching",
-      "Institutional",
-      "Teaching reports"
-    ]
-  },
-  {
-    "objectID": "teaching/repository_setup.html",
-    "href": "teaching/repository_setup.html",
-    "title": "Repository setup",
+    "objectID": "teaching/exams.html",
+    "href": "teaching/exams.html",
+    "title": "Exams",
     "section": "",
-    "text": "Best practices and resources for setting up teaching repositories.\nGoals: efficiency (clear principles, automation, git-based improvement cycle, sharing/publication-readiness)",
+    "text": "ResourceResource\n\n\n\nDirectory: Nextcloud/exams\nStructure:\nexams/\n├── checklist.md\n├── template/\n│   ├── exam.qmd\n│   └── [raw-files]\n├── materials/\n│   └── Course-ID/\n├── 2025_WISE/\n│   └── Course-ID/\n│       ├── exam.pdf\n│       ├── exam.qmd\n│       └── [raw-files]\n└── 2025_SUSE/\n    └── Course-ID/\n        ├── exam.pdf\n        ├── exam.qmd\n        └── [raw-files]",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/repository_setup.html#repositories",
-    "href": "teaching/repository_setup.html#repositories",
-    "title": "Repository setup",
-    "section": "Repositories",
-    "text": "Repositories\n\n\n\n\nCourse\nMaterials Repository\n\n\n\n\nABD\nAnalytics and Big Data\nrepository\n\n\nITSEC\nIT Security Management\nrepository\n\n\nMLBD\nMachine Learning for Big Data\nrepository\n\n\nITP\nIntroduction to Programming\nrepository\n\n\nIDW\nIntroduction to Digital Work\nrepository\n\n\nOSP\nOpen Source Project\nrepository\n\n\nLRS\nLiterature Review Seminar\nrepository\n\n\nTheses\nTheses\nrepository",
+    "objectID": "teaching/exams.html#preparing-the-exam",
+    "href": "teaching/exams.html#preparing-the-exam",
+    "title": "Exams",
+    "section": "Preparing the exam",
+    "text": "Preparing the exam\nTemplate: https://github.com/fs-ise/exam-template\ncd \"$TEACHING_DIR/exams/YYYY_SEM\"\nuvx copier copy gh:fs-ise/exam-template path_to_new-exam\ncd path_to_new-exam\nmake setup\nmake exams\n\nExam dates: pruefungsorganisation@fs.de\nExam weeks: See the International Office website.\nView examination dates in TimeEdit: Log in to TimeEdit as a staff member. Then either open All Room Bookings or use the Examination Schedule (set the date in the header and search for the relevant exam).\nSubmit the exam as a PDF document at least two weeks before the examination date.\nInclude sufficient space for students to provide their answers.\nArrange a review by colleagues for large courses (e.g., Introduction to Programming); prefer sequential over parallel feedback.\n\n\n\n\n\n\n\nChecklistChecklist\n\n\n\n\nUse a Git repository during development. Once the exam is finalized and archived, remove the .git directory.\nConsider Nextcloud/teaching/exams/materials/* for new tasks/ideas.\nDo not reuse old exams. Students have access to a large Dropbox folder containing previous exams.\nUse a sandboxed AI to check for errors and potential misunderstandings.\nUse one language. Students should not have to translate terms. Screenshots should use the same language as the exam.\nUse concise problem statements. Remove unnecessary explanations. Use short labels if students have to write them in formulas.\nAvoid page breaks that split tasks across pages. Students should find the description and required materials on the same page.\nProvide sufficient space for answers. Ideally, provide twice as much space as needed.\nSize screenshots appropriately. Print the exam and make sure they can be read on paper.\nConfirm permitted aids and exam-day instructions with the Examination Office. Ensure that the aids listed on the exam match the agreed arrangements and that invigilators receive consistent instructions.\n\n\n\nCourse\nPermitted aids\n\n\n\n\nITP\nCalculator allowed\n\n\nABD\nNo aids\n\n\n\nAdd the confirmed exam date and time to your personal calendar, and check that the event is available on your phone and in Teams.\n\nCourse-specific checks:\n\nITP / Python (Pandas):\n\nAvoid ambiguous references such as “the nth row/column.” For .iloc, state whether n is a human-counted ordinal (e.g., “the 4th column (position 3)”) or a zero-based position (e.g., “column position 3, zero-based” / .iloc[:, 3]). For .loc, specify the row or column labels explicitly (e.g., “index label A”).\nState that Pandas commands are entered directly in the Python console; expressions display their result automatically, so do not use print() unless explicitly requested.\nExam scope: Machine Learning is a demonstration of how quickly higher-level applications can be built, not exam content; do not assess it. Topics from dictionaries onward may be assessed only with multiple-choice questions focused on basic understanding. Decide at the end whether to include these questions, based on how far the course got. The instructor may tell students that both areas are candidates for MC questions to encourage attendance, but this does not change the final exam scope.\n\n\nSee Nextcloud/teaching/exams/checklist.md for additional items.",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/repository_setup.html#general-setup-principles",
-    "href": "teaching/repository_setup.html#general-setup-principles",
-    "title": "Repository setup",
-    "section": "General setup principles",
-    "text": "General setup principles\nRepository\n\nWe use Quarto for teaching repositories.\nEach course has a separate repository and page.\nEach course is hosted publicly on GitHub.\nEach course can be used locally and offline.\nShared materials may be extracted into a shared repository and included through git submodules and Quarto include commands.\nAdd branch protection rule for main: restrict deletions and block force pushes\nTeaching contents are licensed under the CC-BY license per default.\nZenodo/DOI\n\nFiles and directories\n\nOverview of related courses in the README.md file (see other courses here).\nA syllabus (example)\nDetailed teaching notes allow teaching assistants to replicate it quickly.\nOne slide-deck (optional notebook) per session (no multi-session slide decks)\nMarkers on the slides indicate where in-class exercises are used\nMarkers on the slides include explicit discussion prompts\nMarkers on the slides indicate key concepts (must learn vs. learning notes on optional contents)\nHTML and PDF versions are automatically generated (e.g., GitHub actions).\nAll files: Each sentence should be in a new line\nDates, rooms, and links should be in one place to prevent inconsistent information.\nslides dir for session slides (one per session)\nnotes dir for teaching notes (one per session)\nexercises dir for exercises (one per session; with assignment/solution rendering - TBD: including in-class exercises?)\nimages: tbd.\nREADME.md\nindex.qmd\nsyllabus.qmd\nteaching_notes.qmd\nfeedback.qmd (feedback and improvements with links to commits/PRs and issues, regular process to collect issues etc.)\nMakefile\nreferences.bib\n_quarto.yml\nOptional: news.qmd, pyproject.toml, assignment.qmd or group_work.qmd\nTBD: objectives.qmd, preparation.qmd, _quarto-pdf.yml, variables.qmd, data dir, scripts dir?\n\nCommands\n\nPDFs should be generated through make pdfs (a make -&gt; quarto render -&gt; decktape chain, as in ABD).\ngh-actions: …\nlinks, spellchecking, pdf generation\n\nPage\n\nLinks related to continuous improvement: feedback, evaluations, improvement.\nLogo, navigation on the left, …\nLMS links never point to a specific course but to a search in the LMS (e.g., for the project).\nBadges??\n\nAutomated checks/report:\n\nStart with the LLM version (simply pass all principles - maybe even as a chatgpt/codex prompt)?\niterate over repos locally\nrule-based and llm-based checks (llm: optional/additional)\npass/fail with detailed report\n\n\n\n\n\n\n\nNotePotential extensions\n\n\n\n\n\n\nSurveys to collect feedback for individual sessions (Google Forms?)\nOptions to provide feedback should be linked on the first page.\nSession pages. One page per teaching session, integrating video, slides, exercise materials, code/notebooks, quizzes, and follow-up resources. (see example)\nResource index. One cross-session page that makes all materials findable by topic, concept, method, or material type (see example).",
+    "objectID": "teaching/exams.html#oral-exams",
+    "href": "teaching/exams.html#oral-exams",
+    "title": "Exams",
+    "section": "Oral exams",
+    "text": "Oral exams\n\nObtain the official oral-exam protocol from the Examination Office before the exam.\nPrint each task on a separate sheet and ask the student to write their solutions on the task sheets.\nAdd comments to the papers as needed during the exam.\nAttach the task sheets, including the student’s solutions and your comments, to the protocol. This keeps the record together and saves time compared with copying the work into the protocol.",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/repository_setup.html#new-repository",
-    "href": "teaching/repository_setup.html#new-repository",
-    "title": "Repository setup",
-    "section": "New repository",
-    "text": "New repository\nUse teaching-repository-template to create a new repository from the template.\nTODO:\n\ncodex: create template repository (based on latest…)\nuse codex to compare template repo with latest teaching and update before using it as a basis\n\nhttps://chatgpt.com/c/6a4dff3d-3ad8-83eb-81ad-ba0418a6752e\n@GitHub I would like to create a template for teaching repositories (lectures, ...). best practices are still evolving. the latest version of a repo is in https://github.com/fs-ise/analytics-and-big-data .  also, a lot of best practices and ideas for principles are documented in https://fs-ise.github.io/handbook/teaching/materials.html . also, I like the progress indicators in https://github.com/fs-ise/open-source-project . Ideally, I would like to include data on session dates etc. from the handbook repository (data/events.yaml): I am thinking about \"TODO: codex: create template repository (based on latest...)\nTODO: use codex to compare template repo with latest teaching and update before using it as a basis\". advise me on how to best approach this.\nTODO: also consolidate with https://github.com/fs-ise/quarto-template-presentation\n\nAdd the new repository to the overview (above)\nTODO: activate gh page publishing\n\n\nPublishing to GitHub pages\nSee tutorial.\nFor quarto publish gh-pages : install quarto locally (otherwise, the ssh and git setup in the docker container requires detailed configuration).\n\nRepository: in the About section, add teaching and teaching-materials as topics.\nRepository: in the About section, select the GitHub Pages URL.",
+    "objectID": "teaching/exams.html#exato-upload",
+    "href": "teaching/exams.html#exato-upload",
+    "title": "Exams",
+    "section": "Exato upload",
+    "text": "Exato upload\n\nExato hub (in case of errors: open multiple times)\nGuide for uploading exam in Exato: instructions for PDF upload and problem set creation.\nLecturer Guide",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/repository_setup.html#repository-conformance-overview",
-    "href": "teaching/repository_setup.html#repository-conformance-overview",
-    "title": "Repository setup",
-    "section": "Repository conformance overview",
-    "text": "Repository conformance overview\nThe repository conformance checks run separately from Quarto rendering. Quarto only includes the previously generated static report fragment below, so rendering the handbook does not clone repositories or call the GitHub API.\nRegenerate the report locally with:\nmake repository-conformance\nThe scheduled and manually triggered GitHub Actions workflow is defined in update_repository_conformance.yml. For branch-protection checks across repositories, the workflow can use LABOT_PAT_TOKEN when the default GITHUB_TOKEN is not sufficient.\n\nGenerated at: 2026-11-23T15:44:18Z.\nStatuses: ✅ pass, ⚠️ warning, ❌ fail, ➖ not applicable, ❔ not checked, 🛑 error.\n\n\n\nRepository\nType\nOverall\nPass\nWarning\nFail\nNot checked\nError\n\n\n\n\nfs-ise/analytics-and-big-data\nmaterials\n❌ Fail\n20\n1\n1\n1\n0\n\n\nfs-ise/it-security-management\nmaterials\n🛑 Error\n2\n1\n2\n17\n1\n\n\nfs-ise/machine-learning-for-big-data\nmaterials\n✅ Pass\n22\n0\n0\n1\n0\n\n\n\n\n\n\n\n\n\nNotefs-ise/analytics-and-big-data (materials)\n\n\n\n\n\nCourse: ABD — Analytics and Big Data\nSource page: teaching/courses/2026-SuSe-ABD.qmd\nChecked commit: 9d182d36bf488222a4f749dcff5ba839912fb7b5\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n✅ Pass\nRepository clone is available\n\n\nRepository is a Quarto project\n✅ Pass\nFound _quarto.yml and QMD files\n\n\nREADME is available\n✅ Pass\nFound README.md\n\n\nLicense file is available\n❌ Fail\nMissing license file\n\n\nDefault teaching-content license is CC BY\n⚠️ Warning\nCould not detect CC BY license text\n\n\nMakefile is available\n✅ Pass\nFound Makefile\n\n\nBibliography is available\n✅ Pass\nFound references.bib\n\n\nQuarto config is available\n✅ Pass\nFound _quarto.yml\n\n\nIndex page is available\n✅ Pass\nFound index.qmd\n\n\nRepository is public\n✅ Pass\nRepository is public\n\n\nRepository has teaching topic\n✅ Pass\nFound teaching topic\n\n\nHomepage points to GitHub Pages\n✅ Pass\nHomepage points to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n✅ Pass\nFound syllabus.qmd\n\n\nTeaching notes are available\n✅ Pass\nFound teaching_notes.qmd\n\n\nFeedback page is available\n✅ Pass\nFound feedback.qmd\n\n\nSlides directory is available\n✅ Pass\nFound slides/\n\n\nNotes directory is available\n✅ Pass\nFound notes/\n\n\nExercises directory is available\n✅ Pass\nFound exercises/\n\n\nMakefile has a pdfs target\n✅ Pass\nFound pdfs target\n\n\nSession materials use separate files\n✅ Pass\nFound 16 slide source files\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic\n\n\n\n\n\n\n\n\n\n\n\n\nNotefs-ise/it-security-management (materials)\n\n\n\n\n\nCourse: ITSEC — IT Security Management\nSource page: teaching/courses/2026-SuSe-ITSEC.qmd\nChecked commit: not available\nRepository-level errors: - Cloning into ’/home/runner/work/handbook/handbook/.cache/repository-conformance/fs-ise__it-security-management’… fatal: could not read Username for ‘https://github.com’: No such device or address\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n🛑 Error\nRepository could not be cloned or opened\n\n\nRepository is a Quarto project\n❔ Not checked\nRepository is not available\n\n\nREADME is available\n❔ Not checked\nRepository is not available\n\n\nLicense file is available\n❔ Not checked\nRepository is not available\n\n\nDefault teaching-content license is CC BY\n❔ Not checked\nRepository is not available\n\n\nMakefile is available\n❔ Not checked\nRepository is not available\n\n\nBibliography is available\n❔ Not checked\nRepository is not available\n\n\nQuarto config is available\n❔ Not checked\nRepository is not available\n\n\nIndex page is available\n❔ Not checked\nRepository is not available\n\n\nRepository is public\n❌ Fail\nRepository is private\n\n\nRepository has teaching topic\n❌ Fail\nMissing teaching topic\n\n\nHomepage points to GitHub Pages\n⚠️ Warning\nHomepage is missing or does not point to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n❔ Not checked\nRepository is not available\n\n\nTeaching notes are available\n❔ Not checked\nRepository is not available\n\n\nFeedback page is available\n❔ Not checked\nRepository is not available\n\n\nSlides directory is available\n❔ Not checked\nRepository is not available\n\n\nNotes directory is available\n❔ Not checked\nRepository is not available\n\n\nExercises directory is available\n❔ Not checked\nRepository is not available\n\n\nMakefile has a pdfs target\n❔ Not checked\nMakefile is not available\n\n\nSession materials use separate files\n❔ Not checked\nslides/ is not available\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic\n\n\n\n\n\n\n\n\n\n\n\n\nNotefs-ise/machine-learning-for-big-data (materials)\n\n\n\n\n\nCourse: MLBD — Machine Learning for Big Data\nSource page: teaching/courses/2026-WiSe-MLBD.qmd\nChecked commit: 79daf81b6af771e16ff55980eb7a2cf49ddc61a2\n\n\n\n\n\n\n\n\nCheck\nStatus\nMessage\n\n\n\n\nRepository can be accessed\n✅ Pass\nRepository clone is available\n\n\nRepository is a Quarto project\n✅ Pass\nFound _quarto.yml and QMD files\n\n\nREADME is available\n✅ Pass\nFound README.md\n\n\nLicense file is available\n✅ Pass\nFound license file\n\n\nDefault teaching-content license is CC BY\n✅ Pass\nDetected CC BY license text\n\n\nMakefile is available\n✅ Pass\nFound Makefile\n\n\nBibliography is available\n✅ Pass\nFound references.bib\n\n\nQuarto config is available\n✅ Pass\nFound _quarto.yml\n\n\nIndex page is available\n✅ Pass\nFound index.qmd\n\n\nRepository is public\n✅ Pass\nRepository is public\n\n\nRepository has teaching topic\n✅ Pass\nFound teaching topic\n\n\nHomepage points to GitHub Pages\n✅ Pass\nHomepage points to GitHub Pages\n\n\nDefault branch is main\n✅ Pass\nDefault branch is ‘main’\n\n\nMain branch blocks force pushes and deletion\n❔ Not checked\nGitHub API metadata is not available or permission is missing\n\n\nSyllabus is available\n✅ Pass\nFound syllabus.qmd\n\n\nTeaching notes are available\n✅ Pass\nFound teaching_notes.qmd\n\n\nFeedback page is available\n✅ Pass\nFound feedback.qmd\n\n\nSlides directory is available\n✅ Pass\nFound slides/\n\n\nNotes directory is available\n✅ Pass\nFound notes/\n\n\nExercises directory is available\n✅ Pass\nFound exercises/\n\n\nMakefile has a pdfs target\n✅ Pass\nFound pdfs target\n\n\nSession materials use separate files\n✅ Pass\nFound 12 slide source files\n\n\nRepository has teaching-materials topic\n✅ Pass\nFound teaching-materials topic",
+    "objectID": "teaching/exams.html#grading",
+    "href": "teaching/exams.html#grading",
+    "title": "Exams",
+    "section": "Grading",
+    "text": "Grading\n\nExato: Link shared by the Examination Office.\nGrading deadline: Three weeks (including the Christmas period), interpreted as 15 working days.\nGrading can be completed digitally or on paper.\nGroup work graded in Canvas: Send an email to pruefungsorganisation@fs.de, asking the Examination Office to run the grade transfer.\nCheck the grade distribution: Faculty manual.",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/repository_setup.html#resources",
-    "href": "teaching/repository_setup.html#resources",
-    "title": "Repository setup",
-    "section": "Resources",
-    "text": "Resources\n\nExample course landing page.\nExample content page.",
+    "objectID": "teaching/exams.html#review-and-solutions",
+    "href": "teaching/exams.html#review-and-solutions",
+    "title": "Exams",
+    "section": "Review and solutions",
+    "text": "Review and solutions\nPO sends an email with subject “Solution for upcoming review session”.\n\nPublishing solutions is not necessary if the grading comments provide sufficient guidance for the review session.\nFor Introduction to Programming, solutions are usually provided.\n\nDefault response when not providing separate sample solutions\nApplies to ABD (Analytics and Big Data (Concentration)) and ITSecM (IT Security Management), and potentially additional exams where the grading comments provide sufficient guidance. Replace [exam name(s)] as appropriate:\n\nDear BSc Exam Organisation Team,\nFor [exam name(s)], the grading comments should provide sufficient guidance for the review session. Therefore, I will not provide separate sample solutions.\nBest wishes, Gerit",
     "crumbs": [
       "Teaching",
-      "Design",
-      "Repository setup"
+      "Assessment",
+      "Exams"
     ]
   },
   {
-    "objectID": "teaching/rankings.html",
-    "href": "teaching/rankings.html",
-    "title": "Rankings",
+    "objectID": "teaching/recommendations.html",
+    "href": "teaching/recommendations.html",
+    "title": "Recommendations",
     "section": "",
-    "text": "CHE Ranking - and results",
+    "text": "We support students who apply for scholarships or Universities by providing recommendation letters.\nCondition\n\nYou should have completed at least 1-2 of our courses (including projects, seminars, or thesis) and achieved a grade better than 2.0\n\nRequesting a recommendation letter\n\nReach out via e-mail and provide details on your application (including an address for the letter head)\nIndicate whether we should return the letter to you or submit it directly (providing details if applicable)\nSend your request early to make sure we can complete it in time\n\nWriting a recommendation letter\n\nGuidelines for creating a reference letter are here.\nThe template repository is here.",
     "crumbs": [
       "Teaching",
-      "Institutional",
-      "Rankings"
+      "Student Support",
+      "Recommendations"
     ]
   },
   {
@@ -7918,7 +7930,7 @@
     "href": "research/peer_review.html",
     "title": "Peer review",
     "section": "",
-    "text": "labot peer-review create\nChoose a local, access-controlled workspace location using the workstation-setup Nextcloud guidance; the location can differ across machines. LaBot starts the peer-review case setup in that workspace. Keep manuscripts and review materials there, and do not commit them to a public or shared repository.",
+    "text": "cd \"$REVIEWS_DIR\"\nlabot peer-review create\nChoose a local, access-controlled workspace location using the workstation-setup Nextcloud guidance; the location can differ across machines. LaBot starts the peer-review case setup in that workspace. Keep manuscripts and review materials there, and do not commit them to a public or shared repository.",
     "crumbs": [
       "Research",
       "Community service",
