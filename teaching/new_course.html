@@ -108,6 +108,28 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
+  background-image: none;
+}
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -130,28 +152,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
-  background-image: none;
-}
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -1223,23 +1223,27 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a>Documentation</span>
 <span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Analyse the evaluations, store the files, and document the improvements (see <span class="co">[</span><span class="ot">evaluations</span><span class="co">](/teaching/evaluations.html)</span>).</span>
-<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Document necessary changes for the following exams (e.g., unclear questions, too many questions)</span>
-<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a>Deadline: End of August (summer term), March (winter term)</span>
-<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
+<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Archive the official grade record and, for seminars/projects, presentation protocols in <span class="co">[</span><span class="ot">Nextcloud grades</span><span class="co">]({{&lt; var nextcloud.grades &gt;}})</span>{target=_blank}.</span>
+<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Store evaluation reports in <span class="co">[</span><span class="ot">Nextcloud</span><span class="co">]({{&lt; var nextcloud.archive &gt;}})</span>{target=_blank}. If publication is permitted, add a de-identified PDF to <span class="in">`data/student_evaluations/`</span> and link it in this offering's <span class="in">`student_evaluations`</span> field (see <span class="co">[</span><span class="ot">evaluations</span><span class="co">](/teaching/evaluations.html)</span>).</span>
+<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Summarize feedback in the course repository's <span class="in">`feedback.qmd`</span>: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.</span>
+<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see <span class="co">[</span><span class="ot">exams</span><span class="co">](/teaching/exams.html)</span>).</span>
+<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in <span class="in">`feedback.qmd`</span>, linking related issues or PRs where applicable.</span>
+<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., <span class="in">`2026-WiSe`</span>), add brief release notes, and exclude grades, student data, and non-public feedback.</span>
 <span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a><span class="fu">## 5. Repeat exam {#repeat}</span></span>
+<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a>Deadline: End of August (summer term), March (winter term)</span>
 <span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a>Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.</span>
+<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
 <span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.</span>
-<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Repeat relevant steps of *Exam grading and documentation* (step 4).</span>
-<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
-<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a><span class="fu">## 5. Repeat exam {#repeat}</span></span>
+<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.</span>
+<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Professor: Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.</span>
+<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Repeat relevant steps of *Exam grading and documentation* (step 4).</span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
+<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div>
@@ -1332,8 +1336,12 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 
     Documentation
 
-    - [ ] Professor: Analyse the evaluations, store the files, and document the improvements (see [evaluations](/teaching/evaluations.html)).
-    - [ ] Professor: Document necessary changes for the following exams (e.g., unclear questions, too many questions)
+    - [ ] Professor: Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
+    - [ ] Professor: Store evaluation reports in [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/62?dir=/management/archive){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
+    - [ ] Professor: Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
+    - [ ] Professor: Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Professor: Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
+    - [ ] Professor: Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`), add brief release notes, and exclude grades, student data, and non-public feedback.
 
     Deadline: End of August (summer term), March (winter term)
 
@@ -1429,8 +1437,12 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 
     Documentation
 
-    - [ ] Professor: Analyse the evaluations, store the files, and document the improvements (see [evaluations](/teaching/evaluations.html)).
-    - [ ] Professor: Document necessary changes for the following exams (e.g., unclear questions, too many questions)
+    - [ ] Professor: Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
+    - [ ] Professor: Store evaluation reports in [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/62?dir=/management/archive){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
+    - [ ] Professor: Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
+    - [ ] Professor: Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Professor: Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
+    - [ ] Professor: Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`), add brief release notes, and exclude grades, student data, and non-public feedback.
 
     Deadline: End of August (summer term), March (winter term)
 
