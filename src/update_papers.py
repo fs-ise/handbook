@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate Quarto .qmd paper files from a records.bib file using CoLRev.
+Generate Quarto .qmd paper files from a BibTeX records file.
 
 - Removes all existing files in research/papers before generation
 - For each record, creates research/papers/<ID>.qmd
@@ -18,7 +18,7 @@ Generate Quarto .qmd paper files from a records.bib file using CoLRev.
     free_fulltext: true  # if there is OA/fulltext or author copy
 
 Requirements:
-    pip install colrev
+    python -m pip install -e ".[bibliography]"
 """
 
 from __future__ import annotations
@@ -28,11 +28,7 @@ import json
 import html
 import shutil
 from pathlib import Path
-from typing import List, Iterable, Dict, Any, Optional, Tuple
-
-import colrev.loader.load_utils as load_utils
-import colrev.writer.write_utils as write_utils
-
+from typing import List, Dict, Any, Optional, Tuple
 
 OUTPUT_DIR_RESEARCH = Path("research/papers")
 OUTPUT_DIR_TEACHING = Path("teaching/papers")
@@ -335,64 +331,22 @@ def format_apa_citation(rec: dict) -> str:
 # ----------------------------------------------------------------------
 
 
-def load_records(path: Path) -> Iterable[Dict[str, Any]]:
-    """Load records via CoLRev's loader and normalize to an iterable of dicts."""
-    if not path.is_file():
-        raise FileNotFoundError(f"Records file not found: {path}")
-
-    records = load_utils.load(filename=str(path))
-
-    # CoLRev may return a dict of records or a list-like – handle both
-    if isinstance(records, dict):
-        # Common pattern: {ID: record_dict, ...}
-        return records.values()
-    elif isinstance(records, (list, tuple)):
-        return records
-    else:
-        raise TypeError(
-            f"Unexpected records type from load_utils.load(): {type(records)}"
-        )
-
-
 def build_clean_references(path: Path) -> Dict[str, Dict[str, Any]]:
     """
-    Load records via CoLRev and return a dict suitable for write_utils.write_file,
-    with internal / CoLRev-specific fields stripped.
+    Load records and return them keyed by ID, with internal fields stripped.
     """
-    raw = load_utils.load(filename=str(path))
+    from bibliography_io import load_primary
 
     clean: Dict[str, Dict[str, Any]] = {}
-
-    if isinstance(raw, dict):
-        items = raw.items()
-    elif isinstance(raw, (list, tuple)):
-        # reconstruct keys from ID / citation_key / colrev_id
-        items = []
-        for rec in raw:
-            rec = dict(rec)
-            key = (
-                rec.get("ID")
-                or rec.get("citation_key")
-                or rec.get("colrev_id")
-            )
-            if not key:
-                continue
-            items.append((key, rec))
-    else:
-        raise TypeError(
-            f"Unexpected records type from load_utils.load(): {type(raw)}"
-        )
-
-    for key, rec in items:
-        rec = dict(rec)
-        # Ensure an ID is present
-        rec["ID"] = rec.get("ID") or rec.get("citation_key") or rec.get("colrev_id") or key
+    records = load_primary(path, format="bib")
+    for record_id, raw_record in records.items():
+        rec = dict(raw_record)
 
         for f in list(rec.keys()):
             if f in FIELDS_TO_STRIP_FOR_REFERENCES:
                 rec.pop(f, None)
 
-        clean[rec["ID"]] = rec
+        clean[record_id] = rec
 
     return clean
 
@@ -513,7 +467,7 @@ def _format_publication_details(record: Dict[str, Any]) -> Tuple[str, str, str]:
 
 def build_yaml_header(record: Dict[str, Any]) -> str:
     """
-    Build a YAML header string from a CoLRev record.
+    Build a YAML header string from a BibTeX record.
 
     - title: from 'title'
     - date: from 'year'
@@ -920,7 +874,9 @@ def build_body(record: Dict[str, Any], template_body: str) -> str:
 def main():
 
     # --- Generate paper .qmd files ---------------------------------------
-    records_iter = load_records(ASSETS_REFERENCES)
+    from bibliography_io import load_primary
+
+    records = load_primary(ASSETS_REFERENCES, format="bib")
 
     # Ensure output dir exists and is empty before generation
     if OUTPUT_DIR_RESEARCH.exists():
@@ -946,9 +902,8 @@ def main():
     teaching_created = 0
     teaching_skipped = 0
 
-    for record in records_iter:
-        # CoLRev records are usually dict-like
-        # Ensure we have a mutable dict (in case CoLRev returns a custom type)
+    for record in records.values():
+        # Keep a mutable copy for the generated metadata below.
         record = dict(record)
 
         entrytype_raw = str(record.get("ENTRYTYPE", "")).strip().lower()

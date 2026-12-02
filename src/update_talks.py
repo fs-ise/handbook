@@ -1,15 +1,12 @@
-from pathlib import Path
+import csv
 import re
 import textwrap
-
-import colrev.loader.load_utils
-from pathlib import Path
-import csv
-
-import colrev.loader.load_utils
+from collections import Counter
+from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlsplit
 
 # ---------------------------------------------------------
-# Input: your talks as BibTeX (CoLRev) records
+# Input: your talks as BibTeX records
 # ---------------------------------------------------------
 BIB_PATH = Path("data/talks.bib")
 OUTPUT_DIR = Path("research/talks")
@@ -17,7 +14,9 @@ CSV_PATH = Path("talk_places.csv")
 
 
 def create_places_csv() -> None:
-    records = colrev.loader.load_utils.load(filename=str(BIB_PATH))
+    from bibliography_io import load_primary
+
+    records = load_primary(BIB_PATH, format="bib")
 
     # Define the CSV columns you want
     fieldnames = [
@@ -34,13 +33,13 @@ def create_places_csv() -> None:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
 
-        for rec_id, rec in records.items():
+        for rec in records.values():
             # only export records that have coordinates
             if "latitude" not in rec or "longitude" not in rec:
                 continue
 
             row = {
-                "id": rec_id,
+                "id": rec["ID"],
                 "title": rec.get("title", ""),
                 "venue": rec.get("venue", ""),
                 "location": rec.get("location", ""),
@@ -54,12 +53,14 @@ def create_places_csv() -> None:
 
 
 def load_talks_from_bib(filename: Path):
-    """Load talk-like records from a BibTeX file via CoLRev."""
-    records = colrev.loader.load_utils.load(filename=filename)
+    """Load talk-like records from a BibTeX file."""
+    from bibliography_io import load_primary
+
+    records = load_primary(filename, format="bib")
 
     talks: list[dict] = []
-    for rec_id, rec in records.items():
-        # CoLRev / BibTeX fields
+    for rec in records.values():
+        rec_id = rec["ID"]
         title = (rec.get("title") or "").strip("{}")
         eventtitle = rec.get("eventtitle")
         venue = rec.get("venue") or eventtitle
@@ -103,22 +104,77 @@ def choose_slug(talk: dict) -> str:
       use '2024_10_22_inaugural_lecture'.
     - If slides url is like '2024_10_22_inaugural_lecture_digital_knowledge_work.pdf',
       use the filename stem '2024_10_22_inaugural_lecture_digital_knowledge_work'.
+    - For web URLs, derive the slug from the URL path, ignoring the host,
+      query string, and fragment.
 
     Otherwise fall back to a slug derived from date + title.
     """
     url = talk.get("slides_url")
     if url:
-        # Case 1: directory-based path – keep first component
-        if "/" in url:
-            first = url.split("/", 1)[0]
-            if first:
-                return first
-        # Case 2: flat file – use stem (which already includes the date prefix)
-        stem = Path(url).stem
-        if stem:
-            return stem
+        parsed_url = urlsplit(url)
+
+        # Absolute and protocol-relative URLs must use their path, not the
+        # scheme/host (which would make every URL start with the same "https:").
+        if parsed_url.scheme.lower() in {"http", "https"} or parsed_url.netloc:
+            path = unquote(parsed_url.path)
+            components = [component for component in path.split("/") if component]
+            if components:
+                last_component = components[-1]
+                file_suffixes = {".html", ".htm", ".pdf", ".ppt", ".pptx", ".odp"}
+                if (
+                    not path.endswith("/")
+                    and PurePosixPath(last_component).suffix.lower() in file_suffixes
+                ):
+                    candidate = (
+                        components[-2]
+                        if len(components) > 1
+                        else PurePosixPath(last_component).stem
+                    )
+                else:
+                    candidate = last_component
+                if candidate:
+                    return slug_from_title(candidate)
+        else:
+            # Keep existing behavior for relative URLs: a directory-based path
+            # uses its first component, while a flat file uses its stem.
+            path = unquote(parsed_url.path)
+            if "/" in path:
+                first = path.split("/", 1)[0]
+                if first:
+                    return first
+            stem = PurePosixPath(path).stem
+            if stem:
+                return stem
 
     return slug_from_title(talk["title"], talk.get("date"))
+
+
+def unique_slugs(talks: list[dict]) -> list[str]:
+    """Choose unique output slugs, suffixing colliding names with talk IDs."""
+    slugs = [choose_slug(talk) for talk in talks]
+    counts = Counter(slugs)
+    used: set[str] = set()
+    result: list[str] = []
+
+    for talk, slug in zip(talks, slugs):
+        identifier = str(talk.get("id") or talk.get("title") or "talk")
+        identifier_slug = slug_from_title(identifier)
+        candidate = f"{slug}_{identifier_slug}" if counts[slug] > 1 else slug
+
+        # Also handle collisions between a suffixed slug and another talk's
+        # natural slug, or duplicate/missing BibTeX IDs, instead of overwriting.
+        if candidate in used:
+            base = candidate
+            candidate = f"{base}_{identifier_slug}"
+            suffix = 2
+            while candidate in used:
+                candidate = f"{base}_{identifier_slug}_{suffix}"
+                suffix += 1
+
+        used.add(candidate)
+        result.append(candidate)
+
+    return result
 
 
 def build_qmd(talk: dict) -> str:
@@ -228,8 +284,7 @@ def main():
     talks = load_talks_from_bib(BIB_PATH)
     OUTPUT_DIR.mkdir(exist_ok=True)
 
-    for talk in talks:
-        slug = choose_slug(talk)
+    for talk, slug in zip(talks, unique_slugs(talks)):
         qmd_path = OUTPUT_DIR / f"{slug}.qmd"
         content = build_qmd(talk)
         qmd_path.write_text(content, encoding="utf-8")
