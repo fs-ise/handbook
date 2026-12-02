@@ -18,10 +18,6 @@ from typing import Dict, List, Optional, Tuple
 
 import requests
 
-import colrev.loader.load_utils
-import colrev.writer.write_utils
-
-
 REFERENCES_BIB = Path("data/references.bib")
 NEWS_POSTS_DIR = Path("news/posts")
 
@@ -336,8 +332,9 @@ def draft_news_post(
 # ---------------------------------------------------------------------
 
 def main():
+    from bibliography_io import load_primary, update
 
-    records = colrev.loader.load_utils.load(filename=str(REFERENCES_BIB))
+    records = load_primary(REFERENCES_BIB, format="bib")
 
     # -------------------------------------------------
     # Software: check PyPI
@@ -406,7 +403,12 @@ def main():
         rec["news_announced"] = today
 
     if software_updates or new_pubs:
-        colrev.writer.write_utils.write_file(records, filename=str(REFERENCES_BIB))
+        changed_ids = [rel.record_id for rel in software_updates]
+        changed_ids.extend(record_id for record_id, _ in new_pubs)
+        changed_records = {
+            record_id: records[record_id] for record_id in dict.fromkeys(changed_ids)
+        }
+        update(REFERENCES_BIB, changed_records)
         suffix = f" News post drafted at {news_post}." if news_post else ""
         print(f"[OK] references.bib updated and news updated.{suffix}")
     else:
