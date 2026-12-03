@@ -10,7 +10,7 @@
 <meta name="dcterms.date" content="2020-01-01">
 <meta name="keywords" content="digital-health, student-paper">
 
-<title>Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention – ISE Lab Handbook</title>
+<title>Why do people keep consulting physicians online? A study of teleconsultation continuance intention – ISE Lab Handbook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -111,6 +111,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -122,15 +133,15 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
 }
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -157,17 +168,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
 </style>
 
 
@@ -183,7 +183,7 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Why do people keep consulting physicians online? A study of teleconsultation continuance intention</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -1189,7 +1189,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention</h1>
+<h1 class="title">Why do people keep consulting physicians online? A study of teleconsultation continuance intention</h1>
 <p class="subtitle lead">Administrative Sciences Association of Canada Conference · 2020 · 1–32</p>
   <div class="quarto-categories">
     <div class="quarto-category">digital-health</div>
@@ -1240,7 +1240,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <h2 class="anchored" data-anchor-id="citation-apa">Citation (APA)</h2>
 <div class="apa-citation">
 <p style="text-indent:-2.5em; margin-left:2.5em;">
-Ouimet, A. G., Paré, G., &amp; Wagner, G. (2020). Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention. <em>Administrative Sciences Association of Canada Conference</em> 1–32.
+Ouimet, A. G., Paré, G., &amp; Wagner, G. (2020). Why do people keep consulting physicians online? A study of teleconsultation continuance intention. <em>Administrative Sciences Association of Canada Conference</em> 1–32.
 </p>
 </div>
 </section>
@@ -1249,7 +1249,7 @@ Ouimet, A. G., Paré, G., &amp; Wagner, G. (2020). Why Do People Keep Consulting
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bibtex code-with-copy"><code class="sourceCode bibtex"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">@inproceedings</span>{<span class="ot">OuimetPareWagner2020</span>,</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">author</span>     = {Ouimet, A. Grenier and Paré, G. and Wagner, G.},</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">booktitle</span>  = {Administrative Sciences Association of Canada Conference},</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">title</span>      = {Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention},</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">title</span>      = {Why do people keep consulting physicians online? A study of teleconsultation continuance intention},</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">year</span>       = {2020},</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">pages</span>      = {1--32},</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">abstract</span>   = {Accessibility, continuity, and cost of care services present persistent challenges in today’s healthcare systems. Teleconsultation is considered an opportunity to address these challenges while maintaining quality of care. In this paper, we develop and empirically test an extended Expectation Confirmation Model via an online survey of Canadian users. Our findings reveal that the main determinants of continuance intention are user satisfaction, perceived usefulness, service quality, confirmation of expectations, and perceived ease of use. As user satisfaction, the main predictor, largely depends on initial expectations confirmation, managers should provide their employees with proper information about the possibilities, limitations and potential benefits of teleconsultation platforms and services. This study underscores the importance of taking context into account at the theorizing stage.}</span>
@@ -1261,7 +1261,7 @@ Ouimet, A. G., Paré, G., &amp; Wagner, G. (2020). Why Do People Keep Consulting
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">AU  - Ouimet, A. Grenier</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">AU  - Paré, G.</span></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">AU  - Wagner, G.</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">TI  - Why Do People Keep Consulting Physicians Online? A Study Of Teleconsultation Continuance Intention</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">TI  - Why do people keep consulting physicians online? A study of teleconsultation continuance intention</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">T2  - Administrative Sciences Association of Canada Conference</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">PY  - 2020</span></span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">SP  - 1</span></span>
