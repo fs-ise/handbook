@@ -223,6 +223,12 @@ async function loadEventsFromICal() {
         color = "#2e7d32";
       }
 
+      // Exams are red, regardless of any other matching category.
+      if (title.includes("exam")) {
+        category = "exam";
+        color = "#dc3545";
+      }
+
       return {
         start: event.startDate.toJSDate(),
         end: event.endDate.toJSDate(),
