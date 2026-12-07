@@ -1808,19 +1808,7 @@
     "href": "research/presentation.html",
     "title": "Presentation",
     "section": "",
-    "text": "TipPresentation repositories and source of truth\n\n\n\n\nTalk record (ground truth): The canonical record for each talk is in the handbook’s data/talks.bib.\nUpcoming talk announcements: Add to news.\nTemplate: Start new slide projects from the FS-ISE Quarto presentation template. It includes an AGENTS.md with project guidance.\nSlides: Presentations should eventually be stored in the FS-ISE Talks repository; published slides are available from the FS-ISE Talks site.",
-    "crumbs": [
-      "Research",
-      "Project execution",
-      "Presentation"
-    ]
-  },
-  {
-    "objectID": "research/presentation.html#general-guidelines",
-    "href": "research/presentation.html#general-guidelines",
-    "title": "Presentation",
-    "section": "General guidelines",
-    "text": "General guidelines\n\nAdapt to the audience\nPrepare a short elevator pitch\nPlan for eventualities (e.g., no Internet/Wi-Fi connection available)\nMake slides available to participants and invite them to connect and give feedback\nCommunicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)\nWhen appropriate: start with a bold pitch like “After this talk, you will do … differently.”\nWhen appropriate, use storytelling to make the presentation memorable\n\nThe Beamer checklist may be helpful.\nFollow these steps to add and publish a talk:",
+    "text": "TipPresentation repositories and conventions\n\n\n\n\nTalk record: The canonical record for each talk is in the handbook’s data/talks.bib.\nUpcoming talk announcements: Add to news.\nTemplate: Start new slide projects from the FS-ISE Quarto presentation template.\nSlides: Presentations should eventually be stored in the FS-ISE Talks repository; published slides are available from the FS-ISE Talks site.",
     "crumbs": [
       "Research",
       "Project execution",
@@ -1832,7 +1820,7 @@
     "href": "research/presentation.html#add-a-talk",
     "title": "Presentation",
     "section": "Add a talk",
-    "text": "Add a talk\n\nAdd the talk to the handbook bibliography in data/talks.bib first.\nFrom the root of the FS-ISE Talks repository, install the Copier template extension and create a project in a top-level talks/ directory:\npipx inject copier copier-template-extensions\ncopier copy --trust gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS\nName the directory talks/YYYY_CONFNAME_TALKALIAS, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project’s presentation.qmd, then commit the complete generated project, including its required extensions.\nAfter the slides are published, add a slides_url field to the talk’s entry in data/talks.bib, pointing to the published presentation URL:\nslides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},\nReplace the placeholders with the talk’s directory name. The handbook uses this field to link to the slides from the talks overview.\n\nThe GitHub Pages workflow renders each talks/&lt;name&gt;/presentation.qmd and publishes it at the matching path.",
+    "text": "Add a talk\n\nAdd the talk to the handbook bibliography in data/talks.bib first.\nCopy this BibTeX template and replace the placeholders and example values with the talk details. Remove latitude and longitude if you do not have coordinates.\n@misc{author_topic_year,\n  author       = {Last, First},\n  title        = {Talk title},\n  eventtitle   = {Event or talk format},\n  venue        = {Institution or conference},\n  location     = {City, Country},\n  date         = {YYYY-MM-DD},\n  howpublished = {Invited talk or conference presentation},\n  url          = {slides-or-materials.pdf},\n  latitude     = {latitude},\n  longitude    = {longitude},\n}\nFrom the root of the FS-ISE Talks repository, install the Copier template extension and create a project in a top-level talks/ directory:\npipx inject copier copier-template-extensions\ncopier copy --trust gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS\nName the directory talks/YYYY_CONFNAME_TALKALIAS, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project’s presentation.qmd, then commit the complete generated project, including its required extensions.\nAfter the slides are published, add a slides_url field to the talk’s entry in data/talks.bib, pointing to the published presentation URL:\nslides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},\nReplace the placeholders with the talk’s directory name. The handbook uses this field to link to the slides from the talks overview.\n\nThe GitHub Pages workflow renders each talks/&lt;name&gt;/presentation.qmd and publishes it at the matching path.",
     "crumbs": [
       "Research",
       "Project execution",
@@ -1845,6 +1833,18 @@
     "title": "Presentation",
     "section": "Template preview",
     "text": "Template preview\nPreview the Frankfurt School Quarto presentation template below.\n\n\n\nOpen presentation in full screen",
+    "crumbs": [
+      "Research",
+      "Project execution",
+      "Presentation"
+    ]
+  },
+  {
+    "objectID": "research/presentation.html#general-guidelines",
+    "href": "research/presentation.html#general-guidelines",
+    "title": "Presentation",
+    "section": "General guidelines",
+    "text": "General guidelines\n\nAdapt to the audience\nPrepare a short elevator pitch\nPlan for eventualities (e.g., no Internet/Wi-Fi connection available)\nMake slides available to participants and invite them to connect and give feedback\nCommunicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)\nWhen appropriate: start with a bold pitch like “After this talk, you will do … differently.”\nWhen appropriate, use storytelling to make the presentation memorable\n\nThe Beamer checklist may be helpful.",
     "crumbs": [
       "Research",
       "Project execution",

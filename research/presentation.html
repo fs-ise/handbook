@@ -108,26 +108,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
-div.callout-self-service.callout {
+div.callout-checklist.callout {
   border-left-color: #198754;
 }
-div.callout-self-service.callout-style-default > .callout-header {
+div.callout-checklist.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
   background-image: none;
 }
 div.callout-objective.callout {
@@ -152,17 +143,26 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
-div.callout-checklist.callout {
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
+div.callout-self-service.callout {
   border-left-color: #198754;
 }
-div.callout-checklist.callout-style-default > .callout-header {
+div.callout-self-service.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1103,45 +1103,44 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled" title="Presentation repositories and source of truth">
+<div class="callout callout-style-default callout-tip callout-titled" title="Presentation repositories and conventions">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Presentation repositories and source of truth
+<span class="screen-reader-only">Tip</span>Presentation repositories and conventions
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Talk record (ground truth):</strong> The canonical record for each talk is in the handbook’s <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a>.</li>
+<li><strong>Talk record:</strong> The canonical record for each talk is in the handbook’s <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a>.</li>
 <li><strong>Upcoming talk announcements:</strong> Add to <a href="../news">news</a>.</li>
-<li><strong>Template:</strong> Start new slide projects from the <a href="https://github.com/fs-ise/quarto-template-presentation" target="_blank">FS-ISE Quarto presentation template</a>. It includes an <code>AGENTS.md</code> with project guidance.</li>
+<li><strong>Template:</strong> Start new slide projects from the <a href="https://github.com/fs-ise/quarto-template-presentation" target="_blank">FS-ISE Quarto presentation template</a>.</li>
 <li><strong>Slides:</strong> Presentations should eventually be stored in the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>; published slides are available from the <a href="talks.html" target="_blank">FS-ISE Talks site</a>.</li>
 </ul>
 </div>
 </div>
-<section id="general-guidelines" class="level2">
-<h2 class="anchored" data-anchor-id="general-guidelines">General guidelines</h2>
-<ul>
-<li>Adapt to the audience</li>
-<li>Prepare a short elevator pitch</li>
-<li>Plan for eventualities (e.g., no Internet/Wi-Fi connection available)</li>
-<li>Make slides available to participants and invite them to connect and give feedback</li>
-<li>Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)</li>
-<li>When appropriate: start with a bold pitch like “After this talk, you will do … differently.”</li>
-<li>When appropriate, use storytelling to make the presentation memorable</li>
-</ul>
-<p>The <a href="../teaching/session.html#beamer-checklist">Beamer checklist</a> may be helpful.</p>
-<p>Follow these steps to add and publish a talk:</p>
-</section>
 <section id="add-a-talk" class="level2">
 <h2 class="anchored" data-anchor-id="add-a-talk">Add a talk</h2>
 <ol type="1">
-<li><p>Add the talk to the handbook bibliography in <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a> first.</p></li>
+<li><p>Add the talk to the handbook bibliography in <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a> first.</p>
+<p>Copy this BibTeX template and replace the placeholders and example values with the talk details. Remove <code>latitude</code> and <code>longitude</code> if you do not have coordinates.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bibtex code-with-copy"><code class="sourceCode bibtex"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">@misc</span>{<span class="ot">author_topic_year</span>,</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">author</span>       = {Last, First},</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">title</span>        = {Talk title},</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">eventtitle</span>   = {Event or talk format},</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">venue</span>        = {Institution or conference},</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">location</span>     = {City, Country},</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">date</span>         = {YYYY-MM-DD},</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="dt">howpublished</span> = {Invited talk or conference presentation},</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="dt">url</span>          = {slides-or-materials.pdf},</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  <span class="dt">latitude</span>     = {latitude},</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="dt">longitude</span>    = {longitude},</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>From the root of the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>, install the Copier template extension and create a project in a top-level <code>talks/</code> directory:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pipx</span> inject copier copier-template-extensions</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">copier</span> copy <span class="at">--trust</span> gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pipx</span> inject copier copier-template-extensions</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">copier</span> copy <span class="at">--trust</span> gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Name the directory <code>talks/YYYY_CONFNAME_TALKALIAS</code>, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project’s <code>presentation.qmd</code>, then commit the complete generated project, including its required extensions.</p></li>
 <li><p>After the slides are published, add a <code>slides_url</code> field to the talk’s entry in <code>data/talks.bib</code>, pointing to the published presentation URL:</p>
 <pre class="text"><code>slides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},</code></pre>
@@ -1157,6 +1156,19 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 </iframe>
 <a class="btn btn-primary presentation-embed__fullscreen" href="https://fs-ise.github.io/quarto-template-presentation/" target="_blank" rel="noopener">Open presentation in full screen</a>
 </div>
+</section>
+<section id="general-guidelines" class="level2">
+<h2 class="anchored" data-anchor-id="general-guidelines">General guidelines</h2>
+<ul>
+<li>Adapt to the audience</li>
+<li>Prepare a short elevator pitch</li>
+<li>Plan for eventualities (e.g., no Internet/Wi-Fi connection available)</li>
+<li>Make slides available to participants and invite them to connect and give feedback</li>
+<li>Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)</li>
+<li>When appropriate: start with a bold pitch like “After this talk, you will do … differently.”</li>
+<li>When appropriate, use storytelling to make the presentation memorable</li>
+</ul>
+<p>The <a href="../teaching/session.html#beamer-checklist">Beamer checklist</a> may be helpful.</p>
 </section>
 <section id="video-recordings" class="level2">
 <h2 class="anchored" data-anchor-id="video-recordings">Video recordings</h2>
