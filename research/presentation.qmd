@@ -11,23 +11,27 @@ title: "Presentation"
   published slides are available from the [FS-ISE Talks site](talks.html){target=_blank}.
 :::
 
-## General guidelines
-
-- Adapt to the audience
-- Prepare a short elevator pitch
-- Plan for eventualities (e.g., no Internet/Wi-Fi connection available)
-- Make slides available to participants and invite them to connect and give feedback
-- Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)
-- When appropriate: start with a bold pitch like "After this talk, you will do ... differently."
-- When appropriate, use storytelling to make the presentation memorable
-
-The [Beamer checklist](../teaching/session.html#beamer-checklist) may be helpful.
-
-Follow these steps to add and publish a talk:
-
 ## Add a talk
 
 1. Add the talk to the handbook bibliography in [`data/talks.bib`](https://github.com/fs-ise/handbook/blob/main/data/talks.bib){target=_blank} first.
+
+   Copy this BibTeX template and replace the placeholders and example values with the talk details. Remove `latitude` and `longitude` if you do not have coordinates.
+
+   ```bibtex
+   @misc{author_topic_year,
+     author       = {Last, First},
+     title        = {Talk title},
+     eventtitle   = {Event or talk format},
+     venue        = {Institution or conference},
+     location     = {City, Country},
+     date         = {YYYY-MM-DD},
+     howpublished = {Invited talk or conference presentation},
+     url          = {slides-or-materials.pdf},
+     latitude     = {latitude},
+     longitude    = {longitude},
+   }
+   ```
+
 2. From the root of the [FS-ISE Talks repository](https://github.com/fs-ise/talks){target=_blank}, install the Copier template extension and create a project in a top-level `talks/` directory:
 
    ```bash
@@ -52,8 +56,19 @@ Preview the Frankfurt School Quarto presentation template below.
 
 <div class="presentation-embed"><iframe src="https://fs-ise.github.io/quarto-template-presentation/" title="Frankfurt School Quarto presentation template preview" loading="lazy" allowfullscreen></iframe><a class="btn btn-primary presentation-embed__fullscreen" href="https://fs-ise.github.io/quarto-template-presentation/" target="_blank" rel="noopener">Open presentation in full screen</a></div>
 
-## Video recordings
+## General guidelines
 
+- Adapt to the audience
+- Prepare a short elevator pitch
+- Plan for eventualities (e.g., no Internet/Wi-Fi connection available)
+- Make slides available to participants and invite them to connect and give feedback
+- Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)
+- When appropriate: start with a bold pitch like "After this talk, you will do ... differently."
+- When appropriate, use storytelling to make the presentation memorable
+
+The [Beamer checklist](../teaching/session.html#beamer-checklist) may be helpful.
+
+## Video recordings
 
 ::: checklist
 
