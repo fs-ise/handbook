@@ -6,16 +6,24 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from update_talks import choose_slug, unique_slugs
+from update_talks import build_qmd, choose_slug, unique_slugs
 
 
-def talk(slides_url: str | None, *, talk_id: str = "sample_talk") -> dict:
-    return {
+def talk(
+    slides_url: str | None,
+    *,
+    talk_id: str = "sample_talk",
+    page_slug: str | None = None,
+) -> dict:
+    result = {
         "id": talk_id,
         "title": "Sample Talk",
         "date": "2025-11-29",
         "slides_url": slides_url,
     }
+    if page_slug:
+        result["page_slug"] = page_slug
+    return result
 
 
 @pytest.mark.parametrize(
@@ -56,6 +64,28 @@ def test_choose_slug_preserves_relative_url_behavior(url: str, expected: str) ->
 
 def test_choose_slug_falls_back_to_title_and_date_without_url() -> None:
     assert choose_slug(talk(None)) == "2025_11_29_sample_talk"
+
+
+def test_presentation_url_does_not_change_explicit_talk_page_slug() -> None:
+    existing_slug = (
+        "2026_12_14_advancing_literature_review_automation_through_api_based_searches"
+        "_design_of_an_independent_emulator"
+    )
+    presentation_url = (
+        "https://fs-ise.github.io/talks/talks/2026_ICIS2026_QuEALS"
+    )
+    queals_talk = talk(
+        presentation_url,
+        talk_id="gessler_queals_icis_2026",
+        page_slug=existing_slug,
+    )
+
+    assert choose_slug(queals_talk) == existing_slug
+
+    page = build_qmd(queals_talk)
+    assert f'<iframe src="{presentation_url}"' in page
+    assert "## Slides" in page
+    assert "Slides coming soon" not in page
 
 
 def test_unique_slugs_disambiguates_collisions_and_natural_slug_conflicts() -> None:

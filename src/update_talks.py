@@ -2,6 +2,7 @@ import csv
 import re
 import textwrap
 from collections import Counter
+from html import escape as html_escape
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
@@ -67,6 +68,7 @@ def load_talks_from_bib(filename: Path):
         location = rec.get("location")
         date = rec.get("date")  # e.g., 2015-12-15
         url = rec.get("url")
+        page_slug = rec.get("page_slug")
         howpublished = rec.get("howpublished") or rec.get("note")
         paper_key = rec.get("paper_key")
 
@@ -77,6 +79,7 @@ def load_talks_from_bib(filename: Path):
             "location": location,
             "date": date,
             "slides_url": url,
+            "page_slug": page_slug,
             "howpublished": howpublished,
             "paper_key": paper_key,
         }
@@ -109,6 +112,10 @@ def choose_slug(talk: dict) -> str:
 
     Otherwise fall back to a slug derived from date + title.
     """
+    page_slug = talk.get("page_slug")
+    if page_slug:
+        return slug_from_title(str(page_slug))
+
     url = talk.get("slides_url")
     if url:
         parsed_url = urlsplit(url)
@@ -242,39 +249,40 @@ def build_qmd(talk: dict) -> str:
     if paper_key:
         related_block = f"\n\n**Related paper:** [Link](../papers/{paper_key}.html)\n"
 
-    # Slides embed (only if we have a PDF-like URL)
-    if slides_url and slides_url.lower().endswith(".pdf"):
+    # Embed linked slides (PDFs and presentation pages) in the talk page.
+    if slides_url:
         slides_embed = textwrap.dedent(
             f"""\
+            ## Slides
+
             ```{{=html}}
-            <embed src="{slides_url}"
-                   type="application/pdf"
-                   width="100%"
-                   height="600px" />
+            <iframe src="{html_escape(slides_url, quote=True)}"
+                    title="Slides for {html_escape(talk["title"], quote=True)}"
+                    width="100%"
+                    height="800px"
+                    style="border: 1px solid #ccc;"
+                    allowfullscreen>
+              This browser does not support embedded presentations.
+              <a href="{html_escape(slides_url, quote=True)}">Open the slides</a>.
+            </iframe>
             ```
             """
         )
     else:
-        slides_embed = "_Slides not available as embedded PDF._"
+        slides_embed = ""
 
     body = textwrap.dedent(
         f"""## Talk information
 
 {info_block}{related_block}
 
-::: {{.callout-note}}
-
-Slides coming soon...
-
-:::
+{slides_embed}
 
 ## Materials
 
 {materials_block}
 
 """
-        # If you later want to show the embed again, you can re-enable this:
-        # f"## Slides\n\n{slides_embed}\n"
     )
 
     return header + "\n\n" + body.strip() + "\n"
