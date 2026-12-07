@@ -108,17 +108,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -132,15 +121,26 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -154,15 +154,15 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
+div.callout-self-service.callout {
+  border-left-color: #198754;
 }
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1103,51 +1103,60 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 </header>
 
 
+<div class="callout callout-style-default callout-tip callout-titled" title="Presentation repositories and source of truth">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Presentation repositories and source of truth
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Talk record (ground truth):</strong> The canonical record for each talk is in the handbook’s <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a>.</li>
+<li><strong>Upcoming talk announcements:</strong> Add to <a href="../news.html">news</a>.</li>
+<li><strong>Template:</strong> Start new slide projects from the <a href="https://github.com/fs-ise/quarto-template-presentation" target="_blank">FS-ISE Quarto presentation template</a>. It includes an <code>AGENTS.md</code> with project guidance for tools such as <a href="https://opencode.ai/" target="_blank">OpenCode</a>.</li>
+<li><strong>Slides:</strong> Presentations should eventually be stored in the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>; published slides are available from the <a href="https://fs-ise.github.io/talks/" target="_blank">FS-ISE Talks site</a>.</li>
+</ul>
+</div>
+</div>
 <section id="general-guidelines" class="level2">
 <h2 class="anchored" data-anchor-id="general-guidelines">General guidelines</h2>
 <ul>
 <li>Adapt to the audience</li>
 <li>Prepare a short elevator pitch</li>
 <li>Plan for eventualities (e.g., no Internet/Wi-Fi connection available)</li>
-<li>Make slides available [TODO: link repo] and allow participants to connect/give feedback (TODO: add suggestions)</li>
+<li>Make slides available to participants and invite them to connect and give feedback</li>
 <li>Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)</li>
 <li>When appropriate: start with a bold pitch like “After this talk, you will do … differently.”</li>
 <li>When appropriate, use storytelling to make the presentation memorable</li>
 </ul>
 <p>The <a href="../teaching/session.html#beamer-checklist">Beamer checklist</a> may be helpful.</p>
+<p>Follow these steps to add and publish a talk:</p>
 </section>
-<section id="template" class="level2">
-<h2 class="anchored" data-anchor-id="template">Template</h2>
-<div class="callout callout-style-default callout-resource callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Resource</span>Resource
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="https://github.com/fs-ise/quarto-template-presentation" target="_blank">fs-ise/quarto-template-presentation</a></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">copier</span> copy <span class="at">--trust</span> gh:fs-ise/quarto-template-presentation my-talk</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> my-talk</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The template repository includes an <code>AGENTS.md</code> with project guidance and can be used with <a href="https://opencode.ai/" target="_blank">OpenCode</a>.</p>
-</div>
-</div>
-<section id="preview" class="level3">
-<h3 class="anchored" data-anchor-id="preview">Preview</h3>
+<section id="add-a-talk" class="level2">
+<h2 class="anchored" data-anchor-id="add-a-talk">Add a talk</h2>
+<ol type="1">
+<li><p>Add the talk to the handbook bibliography in <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a> first.</p></li>
+<li><p>From the root of the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>, install the Copier template extension and create a project in a top-level <code>talks/</code> directory:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pipx</span> inject copier copier-template-extensions</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">copier</span> copy <span class="at">--trust</span> gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Name the directory <code>talks/YYYY_CONFNAME_TALKALIAS</code>, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project’s <code>presentation.qmd</code>, then commit the complete generated project, including its required extensions.</p></li>
+<li><p>After the slides are published, add a <code>slides_url</code> field to the talk’s entry in <code>data/talks.bib</code>, pointing to the published presentation URL:</p>
+<pre class="text"><code>slides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},</code></pre>
+<p>Replace the placeholders with the talk’s directory name. The handbook uses this field to link to the slides from the <a href="https://fs-ise.github.io/handbook/research/talks/2026_12_14_advancing_literature_review_automation_through_api_based_searches_design_of_an_independent_emulator.html" target="_blank">talks overview</a>.</p></li>
+</ol>
+<p>The GitHub Pages workflow renders each <code>talks/&lt;name&gt;/presentation.qmd</code> and publishes it at the matching path.</p>
+</section>
+<section id="template-preview" class="level2">
+<h2 class="anchored" data-anchor-id="template-preview">Template preview</h2>
 <p>Preview the Frankfurt School Quarto presentation template below.</p>
 <div class="presentation-embed">
 <iframe src="https://fs-ise.github.io/quarto-template-presentation/" title="Frankfurt School Quarto presentation template preview" loading="lazy" allowfullscreen="">
 </iframe>
 <a class="btn btn-primary presentation-embed__fullscreen" href="https://fs-ise.github.io/quarto-template-presentation/" target="_blank" rel="noopener">Open presentation in full screen</a>
 </div>
-</section>
-</section>
-<section id="digital-research-presentation-example" class="level2">
-<h2 class="anchored" data-anchor-id="digital-research-presentation-example">Digital research presentation example</h2>
-<p><a href="https://re3.work/projects/epistemic-provenance-work/" target="_blank">Epistemic Provenance Work: How Journalists Respond When Generative AI Breaks the Source Chain</a> is a visual companion to a research paper, using illustrations and a clear narrative to present its argument and empirical findings.</p>
 </section>
 <section id="video-recordings" class="level2">
 <h2 class="anchored" data-anchor-id="video-recordings">Video recordings</h2>
