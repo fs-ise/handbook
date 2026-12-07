@@ -77,17 +77,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -108,6 +97,17 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
+  background-image: none;
+}
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -1211,7 +1211,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <li><label><input type="checkbox">Summarize feedback in the course repository’s <code>feedback.qmd</code>: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.</label></li>
 <li><label><input type="checkbox">Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see <a href="../../teaching/exams.html">exams</a>).</label></li>
 <li><label><input type="checkbox">Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in <code>feedback.qmd</code>, linking related issues or PRs where applicable.</label></li>
-<li><label><input type="checkbox">Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering’s semester as the tag (e.g., <code>2026-WiSe</code>), add brief release notes, and exclude grades, student data, and non-public feedback.</label></li>
+<li><label><input type="checkbox">Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering’s semester as the tag (e.g., <code>2026-WiSe</code>).</label></li>
 </ul>
 <p>Deadline: End of August (summer term), March (winter term)</p>
 <p>Students can review their exams and grades according to the applicable examination-office process.</p>
