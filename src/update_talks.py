@@ -202,8 +202,6 @@ def build_qmd(talk: dict) -> str:
     if paper_key:
         materials.append(f"- [Paper](../papers/{paper_key}.html)")
 
-    materials_block = "\n".join(materials) if materials else "_No materials linked._"
-
     # Simple helper to escape double quotes for YAML
     def _esc(val: str | None) -> str | None:
         if val is None:
@@ -271,21 +269,15 @@ def build_qmd(talk: dict) -> str:
     else:
         slides_embed = ""
 
-    body = textwrap.dedent(
-        f"""## Talk information
+    sections = [f"## Talk information\n\n{info_block}{related_block}".strip()]
+    if slides_embed:
+        sections.append(slides_embed.strip())
+    if materials:
+        sections.append("## Materials\n\n" + "\n".join(materials))
 
-{info_block}{related_block}
+    body = "\n\n".join(sections)
 
-{slides_embed}
-
-## Materials
-
-{materials_block}
-
-"""
-    )
-
-    return header + "\n\n" + body.strip() + "\n"
+    return header + "\n\n" + body + "\n"
 
 
 def main():

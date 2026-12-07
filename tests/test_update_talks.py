@@ -66,6 +66,17 @@ def test_choose_slug_falls_back_to_title_and_date_without_url() -> None:
     assert choose_slug(talk(None)) == "2025_11_29_sample_talk"
 
 
+def test_talk_without_slides_url_has_no_slides_or_empty_materials_section() -> None:
+    page = build_qmd(talk(None))
+
+    assert "## Talk information" in page
+    assert "## Slides" not in page
+    assert "<iframe" not in page
+    assert "Slides coming soon" not in page
+    assert "## Materials" not in page
+    assert "No materials linked" not in page
+
+
 def test_presentation_url_does_not_change_explicit_talk_page_slug() -> None:
     existing_slug = (
         "2026_12_14_advancing_literature_review_automation_through_api_based_searches"
