@@ -2,43 +2,54 @@
 title: "Presentation"
 ---
 
+::: {.callout-tip title="Presentation repositories and source of truth"}
+
+- **Talk record (ground truth):** The canonical record for each talk is in the handbook's [`data/talks.bib`](https://github.com/fs-ise/handbook/blob/main/data/talks.bib){target=_blank}.
+- **Template:** Start new slide projects from the [FS-ISE Quarto presentation template](https://github.com/fs-ise/quarto-template-presentation){target=_blank}. It includes an `AGENTS.md` with project guidance for tools such as [OpenCode](https://opencode.ai/){target=_blank}.
+- **Slides:** Presentations should eventually be stored in the [FS-ISE Talks repository](https://github.com/fs-ise/talks){target=_blank}; published slides are available from the [FS-ISE Talks site](https://fs-ise.github.io/talks/){target=_blank}.
+
+:::
+
 ## General guidelines
 
 - Adapt to the audience
 - Prepare a short elevator pitch
 - Plan for eventualities (e.g., no Internet/Wi-Fi connection available)
-- Make slides available [TODO: link repo] and allow participants to connect/give feedback (TODO: add suggestions)
+- Make slides available to participants and invite them to connect and give feedback
 - Communicate a clear reason why your audience should be interested in your presentation (in particular when some participants are required to attend)
 - When appropriate: start with a bold pitch like "After this talk, you will do ... differently."
 - When appropriate, use storytelling to make the presentation memorable
 
 The [Beamer checklist](../teaching/session.html#beamer-checklist) may be helpful.
 
-## Template
+Follow these steps to add and publish a talk:
 
-::: resource
+## Add a talk
 
-[fs-ise/quarto-template-presentation](https://github.com/fs-ise/quarto-template-presentation){target=_blank}
+1. Add the talk to the handbook bibliography in [`data/talks.bib`](https://github.com/fs-ise/handbook/blob/main/data/talks.bib){target=_blank} first.
+2. From the root of the [FS-ISE Talks repository](https://github.com/fs-ise/talks){target=_blank}, install the Copier template extension and create a project in a top-level `talks/` directory:
 
-```bash
-copier copy --trust gh:fs-ise/quarto-template-presentation my-talk
-cd my-talk
-quarto render
-```
+   ```bash
+   pipx inject copier copier-template-extensions
+   copier copy --trust gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS
+   ```
 
-The template repository includes an `AGENTS.md` with project guidance and can be used with [OpenCode](https://opencode.ai/){target=_blank}.
+   Name the directory `talks/YYYY_CONFNAME_TALKALIAS`, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project's `presentation.qmd`, then commit the complete generated project, including its required extensions.
+3. After the slides are published, add a `slides_url` field to the talk's entry in `data/talks.bib`, pointing to the published presentation URL:
 
-:::
+   ```text
+   slides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},
+   ```
 
-### Preview
+   Replace the placeholders with the talk's directory name. The handbook uses this field to link to the slides from the [talks overview](https://fs-ise.github.io/handbook/research/talks/2026_12_14_advancing_literature_review_automation_through_api_based_searches_design_of_an_independent_emulator.html){target=_blank}.
+
+The GitHub Pages workflow renders each `talks/<name>/presentation.qmd` and publishes it at the matching path.
+
+## Template preview
 
 Preview the Frankfurt School Quarto presentation template below.
 
 <div class="presentation-embed"><iframe src="https://fs-ise.github.io/quarto-template-presentation/" title="Frankfurt School Quarto presentation template preview" loading="lazy" allowfullscreen></iframe><a class="btn btn-primary presentation-embed__fullscreen" href="https://fs-ise.github.io/quarto-template-presentation/" target="_blank" rel="noopener">Open presentation in full screen</a></div>
-
-## Digital research presentation example
-
-[Epistemic Provenance Work: How Journalists Respond When Generative AI Breaks the Source Chain](https://re3.work/projects/epistemic-provenance-work/){target=_blank} is a visual companion to a research paper, using illustrations and a clear narrative to present its argument and empirical findings.
 
 ## Video recordings
 
