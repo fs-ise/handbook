@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-04-21">
-<meta name="description" content="We published a new article introducing the C5-DM Framework for data management in literature reviews.">
+<meta name="description" content="We published the C5-DM Framework in Research Synthesis Methods, organizing literature-review data management around five connected activities.">
 
 <title>Data management in literature reviews: The C5-DM Framework – ISE Lab Handbook</title>
 <style>
@@ -75,6 +75,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -88,17 +99,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -110,17 +110,6 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
-  background-image: none;
-}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -130,6 +119,17 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
+  background-image: none;
+}
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1062,7 +1062,7 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 
 <div>
   <div class="description">
-    We published a new article introducing the C5-DM Framework for data management in literature reviews.
+    We published the C5-DM Framework in Research Synthesis Methods, organizing literature-review data management around five connected activities.
   </div>
 </div>
 
@@ -1085,9 +1085,102 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 </header>
 
 
-<p>We are happy to share our new article on data management in literature reviews.</p>
-<p>The article introduces the C5-DM Framework and discusses how literature-review teams can organize, document, and maintain review data more systematically.</p>
-<p><a href="https://www.cambridge.org/core/journals/research-synthesis-methods/article/data-management-in-literature-reviews-the-c5dm-framework/85280D37B51C4000207F17A53A0864B0" target="_blank">Read the article</a></p>
+<p>The author team—Gerit Wagner, Julian Prester, Roman Lukyanenko, and Guy Paré—developed C5-DM to address challenges in managing growing review corpora, data quality, computational contributions, and collaboration. Its five activities are conceptualize, collect, curate, control, and consume.</p>
+<p>The framework treats a literature review as an iterative data lifecycle, from project planning and source records through review decisions and extracted data to reusable datasets and manuscripts. The table below summarizes C5-DM’s principles and actionable data-management recommendations across its five areas: conceptualize, collect, curate, control, and consume.</p>
+<table class="table table-bordered">
+<thead>
+<tr>
+<th scope="col">
+C5-DM area
+</th>
+<th scope="col">
+Data management recommendations
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">
+Conceptualize
+</th>
+<td>
+<ul>
+<li>
+Store search results separately from primary data, using identifiers as links.
+</li>
+<li>
+Treat manual data work as primary analytical procedures by documenting parameters and tracing changes.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th scope="row">
+Collect
+</th>
+<td>
+<ul>
+<li>
+Document database coverage, especially when using LLM-based tools.
+</li>
+<li>
+Set up data preparation procedures to ensure high-quality and machine-readable data.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th scope="row">
+Curate
+</th>
+<td>
+<ul>
+<li>
+Rely on a version-controlled repository to organize and trace review data.
+</li>
+<li>
+Align data structures with the specific review type.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th scope="row">
+Control
+</th>
+<td>
+<ul>
+<li>
+Select standard file formats to facilitate access and contribution by humans and software.
+</li>
+<li>
+Adopt non-redundant data structures, supported by identifiers and automated validation procedures.
+</li>
+<li>
+Assess all manual and computational changes and roll back unreliable contributions.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th scope="row">
+Consume
+</th>
+<td>
+<ul>
+<li>
+Reuse data from prior literature review papers and curated repositories.
+</li>
+<li>
+Share review data via open data platforms and use open licenses to enable reuse.
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p>These C5-DM principles also provide the data-management foundations for <a href="https://github.com/CoLRev-Environment/colrev" target="_blank">CoLRev</a>, our open-source environment for collaborative literature reviews.</p>
+<p><a href="https://doi.org/10.1017/RSM.2026.10091" target="_blank">Read the article</a></p>
 
 
 
@@ -1148,6 +1241,45 @@ document.addEventListener("DOMContentLoaded", () => {
     sourceParagraph.remove();
   }
 });
+</script>
+<script>
+(() => {
+  if (!window.location.pathname.includes("/news/posts/")) return;
+
+  const arrangeNewsPostHeader = () => {
+    const titleBlock = document.getElementById("title-block-header");
+    const title = titleBlock?.querySelector(".quarto-title");
+    const heading = title?.querySelector("h1.title");
+    const description = titleBlock?.querySelector(".description");
+
+    if (!titleBlock || !title || !heading || !description || titleBlock.dataset.newsPostLayoutApplied) return;
+
+    const categories = title.querySelector(".quarto-categories");
+    const titleMeta = titleBlock.querySelector(".quarto-title-meta");
+    const metaRow = document.createElement("div");
+    metaRow.className = "news-post-meta";
+
+    if (categories) metaRow.append(categories);
+    if (titleMeta) metaRow.append(titleMeta);
+
+    if (metaRow.children.length > 0) {
+      heading.insertAdjacentElement("afterend", metaRow);
+    }
+
+    const descriptionWrapper = description.parentElement;
+    description.classList.add("news-lead");
+    titleBlock.insertAdjacentElement("afterend", description);
+    descriptionWrapper?.remove();
+
+    titleBlock.dataset.newsPostLayoutApplied = "true";
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", arrangeNewsPostHeader);
+  } else {
+    arrangeNewsPostHeader();
+  }
+})();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

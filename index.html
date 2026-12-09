@@ -106,6 +106,30 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
+  background-image: none;
+}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -128,17 +152,6 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
   content: '🛠️';
   background-image: none;
 }
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -148,19 +161,6 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
-  background-image: none;
-}
-div.callout-checklist.callout {
-  border-left-color: #198754;
-}
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
   background-image: none;
 }
 </style>
@@ -1137,32 +1137,33 @@ window.Quarto = {
 <div class="homepage-news-items">
 
   <div class="news-item">
-    <div class="news-date">Jul 7, 2026</div>
+    <div class="news-date">Dec 9, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="https://fs-ise.github.io/workstation-setup/">First workstation-setup release published</a>
+      <a class="news-title" href="https://aisel.aisnet.org/icis2026/res_methods/res_methods/6/">QuEALS paper published at ICIS 2026; talk in Lisbon on December 14</a>
       
-      <div class="news-description">Over the summer, we published a first release of our reproducible, Ansible-based configuration for setting up and maintaining local research and development workstations. The stack covers development, research tooling, documents, sync and backup, productivity, and security.
+      <div class="news-description">We published a paper introducing QuEALS, an independent emulator for nested Boolean searches through APIs such as Crossref. The work will be presented at ICIS 2026 in Lisbon.
 </div>
       
     </div>
   </div>
 
   <div class="news-item">
-    <div class="news-date">Apr 21, 2026</div>
+    <div class="news-date">Dec 8, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="./news/posts/2026-04-21-lrdm.html">Data management in literature reviews: The C5-DM Framework</a>
+      <a class="news-title" href="https://aisel.aisnet.org/cais/vol59/iss1/32">CONTRIBUTE published in Communications of the Association for Information Systems</a>
       
-      <div class="news-description">We published a new article introducing the C5-DM Framework for data management in literature reviews.</div>
+      <div class="news-description">We published "CONTRIBUTE: A Pedagogical Framework for Open Source Software Development Projects" in Communications of the Association for Information Systems. It distills lessons from four cohorts into guidance for open-source software capstone teaching.
+</div>
       
     </div>
   </div>
 
   <div class="news-item">
-    <div class="news-date">Apr 4, 2026</div>
+    <div class="news-date">Dec 2, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="https://jose.theoj.org/papers/10.21105/jose.00292">Teaching Python package development</a>
+      <a class="news-title" href="https://pypi.org/project/colrev/">colrev v0.17.0 released</a>
       
-      <div class="news-description">Gerit Wagner, Laureen Thurner, Carlo Tang, and Stella Ott published a structured course with learning resources and an instructor's guide in the Journal of Open Source Education.
+      <div class="news-description">colrev v0.17.0 takes another step toward a more modular codebase by moving bibliography I/O and GROBID TEI handling into dedicated packages.
 </div>
       
     </div>
@@ -1297,6 +1298,45 @@ document.addEventListener("DOMContentLoaded", () => {
     sourceParagraph.remove();
   }
 });
+</script>
+<script>
+(() => {
+  if (!window.location.pathname.includes("/news/posts/")) return;
+
+  const arrangeNewsPostHeader = () => {
+    const titleBlock = document.getElementById("title-block-header");
+    const title = titleBlock?.querySelector(".quarto-title");
+    const heading = title?.querySelector("h1.title");
+    const description = titleBlock?.querySelector(".description");
+
+    if (!titleBlock || !title || !heading || !description || titleBlock.dataset.newsPostLayoutApplied) return;
+
+    const categories = title.querySelector(".quarto-categories");
+    const titleMeta = titleBlock.querySelector(".quarto-title-meta");
+    const metaRow = document.createElement("div");
+    metaRow.className = "news-post-meta";
+
+    if (categories) metaRow.append(categories);
+    if (titleMeta) metaRow.append(titleMeta);
+
+    if (metaRow.children.length > 0) {
+      heading.insertAdjacentElement("afterend", metaRow);
+    }
+
+    const descriptionWrapper = description.parentElement;
+    description.classList.add("news-lead");
+    titleBlock.insertAdjacentElement("afterend", description);
+    descriptionWrapper?.remove();
+
+    titleBlock.dataset.newsPostLayoutApplied = "true";
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", arrangeNewsPostHeader);
+  } else {
+    arrangeNewsPostHeader();
+  }
+})();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

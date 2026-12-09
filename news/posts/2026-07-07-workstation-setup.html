@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-07-07">
-<meta name="description" content="Over the summer, we published a first release of our reproducible, Ansible-based configuration for setting up and maintaining local research and development workstations. The stack covers development, research tooling, documents, sync and backup, productivity, and security.">
+<meta name="description" content="The first workstation-setup release provides a reproducible, Ansible-based setup for local research and development workstations.">
 
 <title>First workstation-setup release published – ISE Lab Handbook</title>
 <style>
@@ -74,7 +74,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<meta name="mermaid-theme" content="neutral">
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -95,30 +123,6 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
-  background-image: none;
-}
-div.callout-checklist.callout {
-  border-left-color: #198754;
-}
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -1061,7 +1065,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 
 <div>
   <div class="description">
-    <p>Over the summer, we published a first release of our reproducible, Ansible-based configuration for setting up and maintaining local research and development workstations. The stack covers development, research tooling, documents, sync and backup, productivity, and security.</p>
+    <p>The first workstation-setup release provides a reproducible, Ansible-based setup for local research and development workstations.</p>
   </div>
 </div>
 
@@ -1084,6 +1088,89 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </header>
 
 
+<p>The vision is a reproducible workstation lifecycle, not a one-off installation: a shared configuration can be applied, audited, updated, backed up, and restored. Ansible makes the desired setup reviewable as code and helps minimize configuration drift while automating routine work. The design principles emphasize open-source tools, security and least surprise, simplicity, layered ownership, and keeping documentation aligned with the automation. Accounts, credentials, and other machine-specific choices remain explicit when they cannot be automated safely.</p>
+<p>The central figure from the <a href="https://fs-ise.github.io/workstation-setup/" target="_blank">workstation-setup documentation</a> shows how the configuration repository connects setup, day-to-day operations, shared data infrastructure, and restoration:</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">---
+config:
+  theme: base
+  themeCSS: |-
+    .node { color-scheme: light dark; }
+    .nodeLabel { line-height: 1.15 !important; }
+    .compact-list {
+      display: inline-block;
+      line-height: 0.95;
+    }
+---
+%%{init: {"flowchart":{"rankSpacing":25,"nodeSpacing":20,"curve":"linear","htmlLabels":true,"subGraphTitleMargin":{"top":10,"bottom":18}}}}%%
+flowchart TB
+
+    %% Top: Configuration recipe
+    A@{ shape: doc, label: "⚙️ workstation-setup&lt;br/&gt;" }
+
+    %% Middle: Workstation lifecycle
+    subgraph WS["&lt;strong&gt;Workstation&lt;/strong&gt;"]
+        direction LR
+
+        Setup["&lt;strong&gt;Setup&lt;/strong&gt;&lt;br/&gt;
+        &lt;span class='compact-list'&gt;• Install OS&lt;br/&gt;
+        • Apply configuration&lt;/span&gt;&lt;br/&gt;
+        &lt;span style='font-family:monospace;'&gt;make configure&lt;/span&gt;&lt;br/&gt;
+        &lt;i&gt;Fully automated setup&lt;/i&gt;"]
+
+        Daily["&lt;strong&gt;Day-to-day operations&lt;/strong&gt;&lt;br/&gt;
+        &lt;span class='compact-list'&gt;• Apply configuration&lt;br/&gt;
+        • Audit configuration&lt;br/&gt;
+        • Update configuration&lt;br/&gt;
+        • Backup data&lt;/span&gt;&lt;br/&gt;
+        &lt;span style='font-family:monospace;'&gt;make configure&lt;br/&gt;make audit&lt;br/&gt;make update&lt;br/&gt;make backup&lt;/span&gt;&lt;br/&gt;
+        &lt;i&gt;Keep the workstation reproducible&lt;/i&gt;"]
+
+        Restore["&lt;strong&gt;Restore&lt;/strong&gt;&lt;br/&gt;
+        &lt;span class='compact-list'&gt;• Install OS&lt;br/&gt;
+        • Apply configuration&lt;br/&gt;
+        • Restore data&lt;/span&gt;&lt;br/&gt;
+        &lt;span style='font-family:monospace;'&gt;make configure&lt;/span&gt;&lt;br/&gt;
+        &lt;i&gt;Rebuild in minutes&lt;/i&gt;"]
+
+        %% Invisible links enforce left-to-right ordering
+        Setup ~~~ Daily ~~~ Restore
+    end
+
+    %% Bottom: Shared data infrastructure
+    DATA["&lt;strong&gt;Data infrastructure&lt;/strong&gt;&lt;br/&gt;
+    &lt;span class='compact-list'&gt;• HDD/Borg&lt;br/&gt;
+    • GitHub&lt;br/&gt;
+    • Nextcloud&lt;/span&gt;"]
+
+    %% External connections
+    A -.-&gt; WS
+    WS &lt;-.-&gt; DATA
+
+    %% Node styles
+    classDef ansible fill:#fff3bf,stroke:#f08c00,stroke-width:2px,color:#1e293b;
+    classDef phase fill:#ffffff,stroke:#94a3b8,stroke-width:1px,color:#1e293b,text-align:left;
+    classDef storage fill:#f0fdfa,stroke:#0d9488,stroke-width:2px,color:#115e59,text-align:left;
+
+    class A ansible;
+    class Setup,Daily,Restore phase;
+    class DATA storage;
+
+    %% Workstation container
+    style WS fill:#eff6ff,stroke:#2563eb,stroke-width:2px
+
+    linkStyle default stroke:#94a3b8,stroke-width:1.5px
+</pre>
+</div>
+<p></p><figcaption> The workstation-setup lifecycle connects setup, maintenance, shared data infrastructure, and restoration.</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<p>For details, see the <a href="https://fs-ise.github.io/workstation-setup/principles.html" target="_blank">workstation-setup design principles</a>, including reproducibility, reviewed setup knowledge, minimal configuration drift, automation where appropriate, and explicit handling of security-sensitive manual steps.</p>
 
 
 
@@ -1144,6 +1231,45 @@ document.addEventListener("DOMContentLoaded", () => {
     sourceParagraph.remove();
   }
 });
+</script>
+<script>
+(() => {
+  if (!window.location.pathname.includes("/news/posts/")) return;
+
+  const arrangeNewsPostHeader = () => {
+    const titleBlock = document.getElementById("title-block-header");
+    const title = titleBlock?.querySelector(".quarto-title");
+    const heading = title?.querySelector("h1.title");
+    const description = titleBlock?.querySelector(".description");
+
+    if (!titleBlock || !title || !heading || !description || titleBlock.dataset.newsPostLayoutApplied) return;
+
+    const categories = title.querySelector(".quarto-categories");
+    const titleMeta = titleBlock.querySelector(".quarto-title-meta");
+    const metaRow = document.createElement("div");
+    metaRow.className = "news-post-meta";
+
+    if (categories) metaRow.append(categories);
+    if (titleMeta) metaRow.append(titleMeta);
+
+    if (metaRow.children.length > 0) {
+      heading.insertAdjacentElement("afterend", metaRow);
+    }
+
+    const descriptionWrapper = description.parentElement;
+    description.classList.add("news-lead");
+    titleBlock.insertAdjacentElement("afterend", description);
+    descriptionWrapper?.remove();
+
+    titleBlock.dataset.newsPostLayoutApplied = "true";
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", arrangeNewsPostHeader);
+  } else {
+    arrangeNewsPostHeader();
+  }
+})();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
