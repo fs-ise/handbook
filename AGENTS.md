@@ -9,3 +9,12 @@
 - `data/events.yaml` is the calendar source; `python src/update_calendar.py` generates `assets/calendar/fs-ise.ical`. AISNET and TimeEdit sync jobs reconcile upstream events and update both files; edit the YAML source, not the generated iCal file.
 - `make repository-conformance` runs `python src/repository_conformance.py`. This generator updates `assets/reports/repository-conformance.json` and `teaching/_generated/repository-conformance.qmd`; do not edit either generated file by hand. It may clone/fetch course repositories and query the GitHub API; use `--offline` for local-only checking.
 - `_quarto.yml` sets `execute-dir: project` and `execute.freeze: auto`; notebook execution and its frozen results are project-scoped.
+
+## News posts
+
+- Add manual news items as `news/posts/YYYY-MM-DD-short-title.qmd`, following the listing metadata used by nearby posts.
+- For publication news, open with a clear announcement such as “We published …”, including the paper title and venue and linking to the paper. Mention the author team after the announcement.
+- Summarize the work's contribution and explain how it advances the group's overarching research or teaching goals. Note what it builds on, including relevant prior group work where applicable, and who benefits—for example, students in courses or users of research software. Link to relevant projects or prior work where useful; keep the headline and listing description concise.
+- If the paper's PDF is available, include a short summary of its main contribution. Add a useful illustration as a Mermaid diagram when it helps readers understand the work.
+- Express appreciation to students and collaborators when appropriate. For student-authored papers, congratulate the students, especially first-time authors, in a warm and professional tone.
+- Use publication-specific language such as “We published …” for publication announcements; describe software releases, reports, and other updates according to what happened.

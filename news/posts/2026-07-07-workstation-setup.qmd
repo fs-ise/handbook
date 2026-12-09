@@ -2,11 +2,89 @@
 title: "First workstation-setup release published"
 date: 2026-07-07
 description: >
-  Over the summer, we published a first release of our reproducible,
-  Ansible-based configuration for setting up and maintaining local research
-  and development workstations. The stack covers development, research
-  tooling, documents, sync and backup, productivity, and security.
+  The first workstation-setup release provides a reproducible, Ansible-based
+  setup for local research and development workstations.
 categories:
   - Software
 external-url: https://fs-ise.github.io/workstation-setup/
 ---
+
+The vision is a reproducible workstation lifecycle, not a one-off installation: a shared configuration can be applied, audited, updated, backed up, and restored. Ansible makes the desired setup reviewable as code and helps minimize configuration drift while automating routine work. The design principles emphasize open-source tools, security and least surprise, simplicity, layered ownership, and keeping documentation aligned with the automation. Accounts, credentials, and other machine-specific choices remain explicit when they cannot be automated safely.
+
+The central figure from the [workstation-setup documentation](https://fs-ise.github.io/workstation-setup/){target=_blank} shows how the configuration repository connects setup, day-to-day operations, shared data infrastructure, and restoration:
+
+```{mermaid}
+%%| fig-align: center
+%%| fig-cap: "The workstation-setup lifecycle connects setup, maintenance, shared data infrastructure, and restoration."
+---
+config:
+  theme: base
+  themeCSS: |-
+    .node { color-scheme: light dark; }
+    .nodeLabel { line-height: 1.15 !important; }
+    .compact-list {
+      display: inline-block;
+      line-height: 0.95;
+    }
+---
+%%{init: {"flowchart":{"rankSpacing":25,"nodeSpacing":20,"curve":"linear","htmlLabels":true,"subGraphTitleMargin":{"top":10,"bottom":18}}}}%%
+flowchart TB
+
+    %% Top: Configuration recipe
+    A@{ shape: doc, label: "⚙️ workstation-setup<br/>" }
+
+    %% Middle: Workstation lifecycle
+    subgraph WS["<strong>Workstation</strong>"]
+        direction LR
+
+        Setup["<strong>Setup</strong><br/>
+        <span class='compact-list'>• Install OS<br/>
+        • Apply configuration</span><br/>
+        <span style='font-family:monospace;'>make configure</span><br/>
+        <i>Fully automated setup</i>"]
+
+        Daily["<strong>Day-to-day operations</strong><br/>
+        <span class='compact-list'>• Apply configuration<br/>
+        • Audit configuration<br/>
+        • Update configuration<br/>
+        • Backup data</span><br/>
+        <span style='font-family:monospace;'>make configure<br/>make audit<br/>make update<br/>make backup</span><br/>
+        <i>Keep the workstation reproducible</i>"]
+
+        Restore["<strong>Restore</strong><br/>
+        <span class='compact-list'>• Install OS<br/>
+        • Apply configuration<br/>
+        • Restore data</span><br/>
+        <span style='font-family:monospace;'>make configure</span><br/>
+        <i>Rebuild in minutes</i>"]
+
+        %% Invisible links enforce left-to-right ordering
+        Setup ~~~ Daily ~~~ Restore
+    end
+
+    %% Bottom: Shared data infrastructure
+    DATA["<strong>Data infrastructure</strong><br/>
+    <span class='compact-list'>• HDD/Borg<br/>
+    • GitHub<br/>
+    • Nextcloud</span>"]
+
+    %% External connections
+    A -.-> WS
+    WS <-.-> DATA
+
+    %% Node styles
+    classDef ansible fill:#fff3bf,stroke:#f08c00,stroke-width:2px,color:#1e293b;
+    classDef phase fill:#ffffff,stroke:#94a3b8,stroke-width:1px,color:#1e293b,text-align:left;
+    classDef storage fill:#f0fdfa,stroke:#0d9488,stroke-width:2px,color:#115e59,text-align:left;
+
+    class A ansible;
+    class Setup,Daily,Restore phase;
+    class DATA storage;
+
+    %% Workstation container
+    style WS fill:#eff6ff,stroke:#2563eb,stroke-width:2px
+
+    linkStyle default stroke:#94a3b8,stroke-width:1.5px
+```
+
+For details, see the [workstation-setup design principles](https://fs-ise.github.io/workstation-setup/principles.html){target=_blank}, including reproducibility, reviewed setup knowledge, minimal configuration drift, automation where appropriate, and explicit handling of security-sensitive manual steps.
