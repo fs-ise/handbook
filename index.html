@@ -106,15 +106,15 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-objective.callout {
@@ -126,6 +126,17 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -150,17 +161,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1139,7 +1139,7 @@ window.Quarto = {
   <div class="news-item">
     <div class="news-date">Dec 9, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="https://aisel.aisnet.org/icis2026/res_methods/res_methods/6/">QuEALS paper published at ICIS 2026; talk in Lisbon on December 14</a>
+      <a class="news-title" href="./news/posts/2026-12-09-queals-icis-2026.html">QuEALS paper published at ICIS 2026; talk in Lisbon on December 14</a>
       
       <div class="news-description">We published a paper introducing QuEALS, an independent emulator for nested Boolean searches through APIs such as Crossref. The work will be presented at ICIS 2026 in Lisbon.
 </div>
@@ -1150,7 +1150,7 @@ window.Quarto = {
   <div class="news-item">
     <div class="news-date">Dec 8, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="https://aisel.aisnet.org/cais/vol59/iss1/32">CONTRIBUTE published in Communications of the Association for Information Systems</a>
+      <a class="news-title" href="./news/posts/2026-12-08-contribute-publication.html">CONTRIBUTE published in Communications of the Association for Information Systems</a>
       
       <div class="news-description">We published "CONTRIBUTE: A Pedagogical Framework for Open Source Software Development Projects" in Communications of the Association for Information Systems. It distills lessons from four cohorts into guidance for open-source software capstone teaching.
 </div>
@@ -1161,7 +1161,7 @@ window.Quarto = {
   <div class="news-item">
     <div class="news-date">Dec 2, 2026</div>
     <div class="news-content">
-      <a class="news-title" href="https://pypi.org/project/colrev/">colrev v0.17.0 released</a>
+      <a class="news-title" href="./news/posts/2026-12-02-colrev-0.17.0.html">colrev v0.17.0 released</a>
       
       <div class="news-description">colrev v0.17.0 takes another step toward a more modular codebase by moving bibliography I/O and GROBID TEI handling into dedicated packages.
 </div>
