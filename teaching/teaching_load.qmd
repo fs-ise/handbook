@@ -121,6 +121,7 @@ df_total["difference"] = df_total.apply(
     lambda row: row["hours"] - row["target"] if row["has_data"] else None,
     axis=1
 )
+df_total["cumulative_difference"] = df_total["difference"].cumsum()
 
 # print(df_total[["semester", "hours", "target", "difference"]])
 
@@ -154,16 +155,16 @@ for col in df_pivot.columns:
 # dashed target line
 plt.plot(df_total["semester"], df_total["target"], linestyle="--", label="Target")
 
-# connected deficit/surplus line (only real semesters)
+# connected cumulative deficit/surplus line (only real semesters)
 df_line = df_total[df_total["difference"].notna()]
 plt.plot(
     df_line["semester"],
-    df_line["difference"],
+    df_line["cumulative_difference"],
     marker="o",
     color="black",
     linewidth=2,
     zorder=10,
-    label="Deficit / Surplus"
+    label="Cumulative Deficit / Surplus"
 )
 
 plt.axhline(0)
