@@ -196,7 +196,7 @@ def build_qmd(talk: dict) -> str:
     # Materials list (for now, only slides)
     materials = []
     if slides_url:
-        materials.append(f"- [Slides]({slides_url})")
+        materials.append(f"- [Slides]({slides_url}){{target=_blank}}")
 
     # If there is a related paper, link to ../papers/{paper_key}.html
     if paper_key:
@@ -254,6 +254,7 @@ def build_qmd(talk: dict) -> str:
             ## Slides
 
             ```{{=html}}
+            <div class="talk-presentation-embed">
             <iframe src="{html_escape(slides_url, quote=True)}"
                     title="Slides for {html_escape(talk["title"], quote=True)}"
                     width="100%"
@@ -263,6 +264,11 @@ def build_qmd(talk: dict) -> str:
               This browser does not support embedded presentations.
               <a href="{html_escape(slides_url, quote=True)}">Open the slides</a>.
             </iframe>
+            <a class="btn btn-primary talk-presentation-embed__open"
+               href="{html_escape(slides_url, quote=True)}"
+               target="_blank"
+               rel="noopener">Open presentation</a>
+            </div>
             ```
             """
         )

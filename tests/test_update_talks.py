@@ -72,6 +72,7 @@ def test_talk_without_slides_url_has_no_slides_or_empty_materials_section() -> N
     assert "## Talk information" in page
     assert "## Slides" not in page
     assert "<iframe" not in page
+    assert "Open presentation" not in page
     assert "Slides coming soon" not in page
     assert "## Materials" not in page
     assert "No materials linked" not in page
@@ -95,6 +96,13 @@ def test_presentation_url_does_not_change_explicit_talk_page_slug() -> None:
 
     page = build_qmd(queals_talk)
     assert f'<iframe src="{presentation_url}"' in page
+    assert '<div class="talk-presentation-embed">' in page
+    assert f'href="{presentation_url}"' in page
+    assert 'class="btn btn-primary talk-presentation-embed__open"' in page
+    assert "target=\"_blank\"" in page
+    assert "rel=\"noopener\"" in page
+    assert ">Open presentation</a>" in page
+    assert f"- [Slides]({presentation_url}){{target=_blank}}" in page
     assert "## Slides" in page
     assert "Slides coming soon" not in page
 
