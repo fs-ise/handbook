@@ -104,6 +104,17 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -117,15 +128,15 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -137,17 +148,6 @@ div.callout-self-service.callout-style-default > .callout-header {
 div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
   content: '🛠️';
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1090,11 +1090,6 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
 <section id="teaching-goals" class="level2">
 <h2 class="anchored" data-anchor-id="teaching-goals">Teaching goals</h2>
-<!-- 
-<div style="text-align: center;">
-<h2>"Preparing for a digital world of work"</h2>
-</div>
--->
 <p>Our goal is to prepare students to actively shape and critically engage with the digital transformation of work. We aim to empower them to become capable managers, designers, and researchers of information systems — with a particular focus on digital work environments, platform ecosystems, and knowledge-intensive contexts. To this end, we pursue two core objectives:</p>
 <ol type="1">
 <li><strong>Understand, design, and responsibly shape digital work in socio-technical systems</strong>, equipping students with transferable methods and competencies for interdisciplinary collaboration in evolving digital environments.</li>
@@ -1166,8 +1161,7 @@ While lectures may build essentialist or perennialist ideals, progressivist phil
 <ul>
 <li><a href="../teaching/course_overview.html">List of current courses</a></li>
 <li><a href="../teaching/improvements.html">Continuous improvement overview</a></li>
-<li>Hall-of-fame: Student accomplishments in <a href="https://fs-ise.github.io/theses/docs/hall_of_fame.html" target="_blank">Theses</a> and <a href="https://fs-ise.github.io/open-source-project/docs/hall_of_fame.html" target="_blank">Projects</a></li>
-<li><a href="https://www.uni-bamberg.de/lehre/verstaendnis-von-lehre/leitbild/" target="_blank">Leitbild Lehre, Universität Bamberg</a> and <a href="https://www.uni-bamberg.de/lehre/verstaendnis-von-lehre/leitbild/implementierungsprozess/" target="_blank">implementation process</a></li>
+<li>Hall-of-fame: Student accomplishments in <a href="https://fs-ise.github.io/theses/docs/hall_of_fame.html" target="_blank">Theses</a> and <a href="https://fs-ise.github.io/open-source-project/docs/hall_of_fame.html" target="_blank">Projects</a> verstaendnis-von-lehre/leitbild/implementierungsprozess/){target=_blank}</li>
 <li><a href="https://wirtschaftsinformatik.de/termine-startseite/rahmenempfehlung-studiengang-2024" target="_blank">Rahmenempfehlungen für WI-Studiengänge</a></li>
 </ul>
 <!--
