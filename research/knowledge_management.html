@@ -77,6 +77,28 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-self-service.callout {
   border-left-color: #198754;
 }
@@ -110,28 +132,6 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1073,11 +1073,11 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
 
 <ul>
-<li><a href="https://github.com/fs-ise/research-hub" target="_blank">research-hub</a> · <a href="obsidian://open?vault=research-hub" title="Opens the local Obsidian vault (requires the Obsidian desktop app and a local clone of research-hub)">Open in Obsidian</a></li>
+<li><a href="https://github.com/fs-ise/research-hub">research-hub</a> · <a href="obsidian://open?vault=research-hub" title="Opens the local Obsidian vault (requires the Obsidian desktop app and a local clone of research-hub)">Open in Obsidian</a></li>
 </ul>
-<p>For knowledge management tasks, we use <a href="https://obsidian.md/" target="_blank">Obsidian</a>.</p>
+<p>For knowledge management tasks, we use <a href="https://obsidian.md/">Obsidian</a>.</p>
 <ul>
-<li>Each note (paper summary or concept) should be a separate, <strong>atomic note</strong> (see <a href="https://zettelkasten.de/overview/" target="_blank">1</a>, <a href="https://forum.obsidian.md/t/12-principles-for-using-zettelkasten/51679" target="_blank">2</a>).</li>
+<li>Each note (paper summary or concept) should be a separate, <strong>atomic note</strong> (see <a href="https://zettelkasten.de/overview/">1</a>, <a href="https://forum.obsidian.md/t/12-principles-for-using-zettelkasten/51679">2</a>).</li>
 <li>Paper summaries should have the filename <code>citation_key.md</code>, with the <em>citation_key</em> corresponding to the ID in a BibTeX file.</li>
 </ul>
 <div class="cell" data-layout-align="default">
@@ -1131,7 +1131,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
 Zotero can be used (recommended) to facilitate the export to the repository
 
-- Quick export - with [Zotero connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc){target=_blank} for web exports, [Zotero integration](https://github.com/mgmeyers/obsidian-zotero-integration){target=_blank} and [Obsidian Web Clipper](https://obsidian.md/clipper){target=_blank} for web export
+- Quick export - with [Zotero connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc) for web exports, [Zotero integration](https://github.com/mgmeyers/obsidian-zotero-integration) and [Obsidian Web Clipper](https://obsidian.md/clipper) for web export
 
 **TODO**
 
@@ -1149,11 +1149,11 @@ Zotero can be used (recommended) to facilitate the export to the repository
 
 - Zotero vs. JabRef?
 - Update repo setup: include Git-LFS
-- Existing projects: Move PDFs to git repositories with Git-LFS [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1083838?dir=/research/projects){target=_blank}.
+- Existing projects: Move PDFs to git repositories with Git-LFS [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1083838?dir=/research/projects).
 - TBD: CoLRev repositories (PDFs and Obsidian vaults)
  -->
 <p><strong>Pull request</strong>: Labot support is enabled for pull requests (e.g., checking consistency, updating references).</p>
-<p>Example repository: <a href="https://github.com/fs-ise/research-hub" target="_blank">research-hub</a></p>
+<p>Example repository: <a href="https://github.com/fs-ise/research-hub">research-hub</a></p>
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
 <p><iframe src="https://www.youtube-nocookie.com/embed/7zE5i0WrLko" frameborder="0" allowfullscreen="" style="position:absolute; top:0; left:0; width:100%; height:100%;"> </iframe></p>
 </div>
@@ -1161,7 +1161,7 @@ Zotero can be used (recommended) to facilitate the export to the repository
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
 <ul>
-<li><a href="https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/for+Academic+Writing" target="_blank">Obsidian for academic workflows</a></li>
+<li><a href="https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/for+Academic+Writing">Obsidian for academic workflows</a></li>
 </ul>
 <div class="callout callout-style-default callout-resource callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1174,7 +1174,7 @@ Zotero can be used (recommended) to facilitate the export to the repository
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Aresearch" target="_blank">GitHub</a></li>
+<li><a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Aresearch">GitHub</a></li>
 </ul>
 </div>
 </div>
@@ -1352,7 +1352,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1366,6 +1366,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

@@ -112,17 +112,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -147,6 +136,17 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
+  background-image: none;
+}
 div.callout-self-service.callout {
   border-left-color: #198754;
 }
@@ -158,15 +158,15 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
   content: '🛠️';
   background-image: none;
 }
-div.callout-objective.callout {
+div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
-div.callout-objective.callout-style-default > .callout-header {
+div.callout-resource.callout-style-default > .callout-header {
   background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 </style>
@@ -1162,7 +1162,7 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 </div>
 </div>
 <!-- illustrations similar to: https://link.springer.com/article/10.1186/1751-0473-8-7/figures/3 -->
-<p>Changes are tracked by the collaborative versioning system git. Tutorials on git are available online (<a href="https://learngitbranching.js.org/" target="_blank">1</a>, <a href="https://github.com/jlord/git-it-electron" target="_blank">2</a>).</p>
+<p>Changes are tracked by the collaborative versioning system git. Tutorials on git are available online (<a href="https://learngitbranching.js.org/">1</a>, <a href="https://github.com/jlord/git-it-electron">2</a>).</p>
 <p><strong>Contributing changes</strong></p>
 <ul>
 <li>Check the git-diff (gitk) before committing changes.</li>
@@ -1250,14 +1250,14 @@ Note
 <li><p><strong>Create Versions</strong>: Save incremental versions of the document (e.g., <code>paper_v1.docx</code>, <code>paper_v2.docx</code>) to ensure progress is tracked.</p></li>
 <li><p><strong>Decide on Reference Manager</strong>: Choose a reference manager (e.g., Zotero, Mendeley) and plugin for consistent citation formatting and easy management of references.</p></li>
 </ol>
-<p>To convert raw bibliographies to BibTeX: use <a href="https://anystyle.io/" target="_blank">anystyle.io</a> and import into Zotero.</p>
+<p>To convert raw bibliographies to BibTeX: use <a href="https://anystyle.io/">anystyle.io</a> and import into Zotero.</p>
 </section>
 <section id="resources" class="level2">
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
-<li><a href="https://link.springer.com/article/10.1186/1751-0473-8-7" target="_blank">Git can facilitate greater reproducibility and increased transparency in science</a></li>
-<li><a href="https://journals.sagepub.com/doi/full/10.1177/2515245918754826" target="_blank">Curating Research Assets: A Tutorial on the Git Version Control System</a></li>
-<li><a href="https://coderefinery.github.io/github-without-command-line/" target="_blank">CodeRefinery: Collaborating and sharing using GitHub without command line</a></li>
+<li><a href="https://link.springer.com/article/10.1186/1751-0473-8-7">Git can facilitate greater reproducibility and increased transparency in science</a></li>
+<li><a href="https://journals.sagepub.com/doi/full/10.1177/2515245918754826">Curating Research Assets: A Tutorial on the Git Version Control System</a></li>
+<li><a href="https://coderefinery.github.io/github-without-command-line/">CodeRefinery: Collaborating and sharing using GitHub without command line</a></li>
 </ul>
 
 
@@ -1433,7 +1433,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1447,6 +1447,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

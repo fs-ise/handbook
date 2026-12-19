@@ -73,6 +73,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -84,17 +95,15 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-checklist.callout {
+div.callout-self-service.callout {
   border-left-color: #198754;
 }
-div.callout-checklist.callout-style-default > .callout-header {
+div.callout-self-service.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 div.callout-confidential.callout {
@@ -108,26 +117,17 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
-div.callout-self-service.callout {
+div.callout-checklist.callout {
   border-left-color: #198754;
 }
-div.callout-self-service.callout-style-default > .callout-header {
+div.callout-checklist.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
   background-image: none;
 }
 </style>
@@ -1081,187 +1081,187 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://misq.org/" target="_blank">MIS Quarterly (MISQ)</a></td>
+<td><a href="https://misq.org/">MIS Quarterly (MISQ)</a></td>
 <td>🌐 📈 🗂️ A+</td>
 <td></td>
-<td><a href="https://ezb.uni-regensburg.de/ezeit/warpto.phtml?bibid=UBB&amp;colors=7&amp;lang=de&amp;jour_id=17671&amp;url=https%3A%2F%2Fsearch.ebscohost.com%2Fdirect.asp%3Fdb%3Dbth%26jid%3DMIS%26scope%3Dsite" target="_blank">Access via EBSCOHost</a></td>
+<td><a href="https://ezb.uni-regensburg.de/ezeit/warpto.phtml?bibid=UBB&amp;colors=7&amp;lang=de&amp;jour_id=17671&amp;url=https%3A%2F%2Fsearch.ebscohost.com%2Fdirect.asp%3Fdb%3Dbth%26jid%3DMIS%26scope%3Dsite">Access via EBSCOHost</a></td>
 </tr>
 <tr class="even">
-<td><a href="https://pubsonline.informs.org/journal/isre" target="_blank">Information Systems Research (ISR)</a></td>
+<td><a href="https://pubsonline.informs.org/journal/isre">Information Systems Research (ISR)</a></td>
 <td>🌐 📈 🗂️ A+</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://www.tandfonline.com/toc/tjis20/current" target="_blank">European Journal of Information Systems (EJIS)</a></td>
+<td><a href="https://www.tandfonline.com/toc/tjis20/current">European Journal of Information Systems (EJIS)</a></td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://onlinelibrary.wiley.com/journal/13652575" target="_blank">Information Systems Journal (ISJ)</a></td>
+<td><a href="https://onlinelibrary.wiley.com/journal/13652575">Information Systems Journal (ISJ)</a></td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://journals.sagepub.com/loi/jina" target="_blank">Journal of Information Technology (JIT)</a></td>
+<td><a href="https://journals.sagepub.com/loi/jina">Journal of Information Technology (JIT)</a></td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://www.tandfonline.com/toc/mmis20/current" target="_blank">Journal of Management Information Systems (JMIS)</a></td>
+<td><a href="https://www.tandfonline.com/toc/mmis20/current">Journal of Management Information Systems (JMIS)</a></td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
-<td><a href="https://ezb.uni-regensburg.de/ezeit/warpto.phtml?bibid=UBB&amp;colors=7&amp;lang=de&amp;jour_id=17570&amp;url=https%3A%2F%2Fsearch.ebscohost.com%2Fdirect.asp%3Fdb%3Dbth%26jid%3DJOU%26scope%3Dsite" target="_blank">Access via EBSCOHost</a></td>
+<td><a href="https://ezb.uni-regensburg.de/ezeit/warpto.phtml?bibid=UBB&amp;colors=7&amp;lang=de&amp;jour_id=17570&amp;url=https%3A%2F%2Fsearch.ebscohost.com%2Fdirect.asp%3Fdb%3Dbth%26jid%3DJOU%26scope%3Dsite">Access via EBSCOHost</a></td>
 </tr>
 <tr class="odd">
-<td><a href="https://www.journals.elsevier.com/the-journal-of-strategic-information-systems" target="_blank">Journal of Strategic Information Systems (JSIS)</a> 💰</td>
+<td><a href="https://www.journals.elsevier.com/the-journal-of-strategic-information-systems">Journal of Strategic Information Systems (JSIS)</a> 💰</td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://aisel.aisnet.org/jais/" target="_blank">Journal of the Association for Information Systems (JAIS)</a> 🌱</td>
+<td><a href="https://aisel.aisnet.org/jais/">Journal of the Association for Information Systems (JAIS)</a> 🌱</td>
 <td>🌐 📈 🗂️ A</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://www.sciencedirect.com/science/journal/01679236" target="_blank">Decision Support Systems (DSS)</a> 💰</td>
+<td><a href="http://www.sciencedirect.com/science/journal/01679236">Decision Support Systems (DSS)</a> 💰</td>
 <td>📈 🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://www.sciencedirect.com/science/journal/03787206" target="_blank">Information &amp; Management (I&amp;M)</a> 💰</td>
+<td><a href="http://www.sciencedirect.com/science/journal/03787206">Information &amp; Management (I&amp;M)</a> 💰</td>
 <td>📈 🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://www.sciencedirect.com/science/journal/14717727" target="_blank">Information and Organization (I&amp;O)</a> 💰</td>
+<td><a href="http://www.sciencedirect.com/science/journal/14717727">Information and Organization (I&amp;O)</a> 💰</td>
 <td>📈 🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://dl.acm.org/loi/sigmis" target="_blank">ACM SIGMIS Database</a></td>
+<td><a href="https://dl.acm.org/loi/sigmis">ACM SIGMIS Database</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://dl.acm.org/loi/tmis" target="_blank">ACM TMIS Archive</a></td>
+<td><a href="https://dl.acm.org/loi/tmis">ACM TMIS Archive</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://aisel.aisnet.org/thci/" target="_blank">AIS THCI</a></td>
+<td><a href="http://aisel.aisnet.org/thci/">AIS THCI</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://aisel.aisnet.org/bise/" target="_blank">BISE Wirtschaftsinformatik</a></td>
+<td><a href="http://aisel.aisnet.org/bise/">BISE Wirtschaftsinformatik</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://aisel.aisnet.org/cais/" target="_blank">Communications of the AIS (CAIS)</a> 🌱</td>
+<td><a href="http://aisel.aisnet.org/cais/">Communications of the AIS (CAIS)</a> 🌱</td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://link.springer.com/journal/volumesAndIssues/12525" target="_blank">Electronic Markets (EM)</a></td>
+<td><a href="https://link.springer.com/journal/volumesAndIssues/12525">Electronic Markets (EM)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://link.springer.com/journal/volumesAndIssues/10796" target="_blank">Information Systems Frontiers (ISF)</a></td>
+<td><a href="http://link.springer.com/journal/volumesAndIssues/10796">Information Systems Frontiers (ISF)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://www.tandfonline.com/loi/mjec20" target="_blank">International Journal of Electronic Commerce (IJEC)</a></td>
+<td><a href="https://www.tandfonline.com/loi/mjec20">International Journal of Electronic Commerce (IJEC)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://www.tandfonline.com/journals/uism20" target="_blank">Information Systems Management (ISM)</a></td>
+<td><a href="https://www.tandfonline.com/journals/uism20">Information Systems Management (ISM)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://www.emeraldinsight.com/loi/itp" target="_blank">Information Technology &amp; People (ITP)</a></td>
+<td><a href="http://www.emeraldinsight.com/loi/itp">Information Technology &amp; People (ITP)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://aisel.aisnet.org/misqe/" target="_blank">Management Information Systems Quarterly Executive (MISQE)</a></td>
+<td><a href="https://aisel.aisnet.org/misqe/">Management Information Systems Quarterly Executive (MISQE)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://aisel.aisnet.org/sjis/" target="_blank">Scandinavian Journal of Information Systems (SJIS)</a></td>
+<td><a href="http://aisel.aisnet.org/sjis/">Scandinavian Journal of Information Systems (SJIS)</a></td>
 <td>🗂️ B</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://aisel.aisnet.org/trr/about.html" target="_blank">AIS TRR</a></td>
+<td><a href="http://aisel.aisnet.org/trr/about.html">AIS TRR</a></td>
 <td>🗂️ C</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="https://ajis.aaisnet.org/" target="_blank">Australasian Journal of Information Systems (AJIS)</a></td>
+<td><a href="https://ajis.aaisnet.org/">Australasian Journal of Information Systems (AJIS)</a></td>
 <td>🗂️ C</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://www.igi-global.com/journal/information-resources-management-journal-irmj/1073" target="_blank">Information Resources Management Journal (IRMJ)</a></td>
+<td><a href="http://www.igi-global.com/journal/information-resources-management-journal-irmj/1073">Information Resources Management Journal (IRMJ)</a></td>
 <td>🗂️ C</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://jise.org/archives.html" target="_blank">Journal of Information Systems Education (JISE)</a> 🌱</td>
+<td><a href="http://jise.org/archives.html">Journal of Information Systems Education (JISE)</a> 🌱</td>
 <td>🗂️ C</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="https://www.jstor.org/journal/eservicej" target="_blank">e-Service Journal (ESJ)</a></td>
+<td><a href="https://www.jstor.org/journal/eservicej">e-Service Journal (ESJ)</a></td>
 <td>🗂️ D</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://www.tandfonline.com/loi/ucis20" target="_blank">Journal of Computer Information Systems (JCIS)</a></td>
+<td><a href="http://www.tandfonline.com/loi/ucis20">Journal of Computer Information Systems (JCIS)</a></td>
 <td>🗂️</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
-<td><a href="http://www.igi-global.com/journal/journal-database-management-jdm/1072" target="_blank">Journal of Database Management (JDM)</a></td>
+<td><a href="http://www.igi-global.com/journal/journal-database-management-jdm/1072">Journal of Database Management (JDM)</a></td>
 <td>🗂️</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><a href="http://www.igi-global.com/journal/journal-global-information-management-jgim/1070" target="_blank">Journal of Global Information Management (JGIM)</a></td>
+<td><a href="http://www.igi-global.com/journal/journal-global-information-management-jgim/1070">Journal of Global Information Management (JGIM)</a></td>
 <td>🗂️</td>
 <td></td>
 <td></td>
@@ -1270,93 +1270,93 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </table>
 <ul>
 <li>🌐 <strong>AIS Senior Scholar’s Basket of Journals</strong></li>
-<li>📈 <a href="https://aisnet.org/page/SeniorScholarListofPremierJournals" target="_blank">Premier List of Journals</a></li>
-<li>🗂️ <a href="https://aisel.aisnet.org/misq/vol37/iss4/3/" target="_blank">Top-40 Information Systems Journals</a></li>
+<li>📈 <a href="https://aisnet.org/page/SeniorScholarListofPremierJournals">Premier List of Journals</a></li>
+<li>🗂️ <a href="https://aisel.aisnet.org/misq/vol37/iss4/3/">Top-40 Information Systems Journals</a></li>
 <li>VHB-Rating 2024 (between D and A+)</li>
 </ul>
 <p>TODO:</p>
 <ul>
-<li><a href="https://journals.sagepub.com/home/ttc" target="_blank">Journal of Information Technology Teaching Cases (JITTC)</a></li>
-<li><a href="https://revuesim.org/" target="_blank">Systèmes d’Information et Management (SIM)</a></li>
-<li><a href="http://pubsonline.informs.org/loi/mnsc" target="_blank">Management Science (MS)</a></li>
-<li><a href="https://asistdl.onlinelibrary.wiley.com/loi/23301643" target="_blank">Journal of the Association for Information Science and Technology (JASIST)</a></li>
-<li><a href="https://onlinelibrary.wiley.com/journal/15405915" target="_blank">Decision Sciences</a></li>
-<li><a href="http://www.sciencedirect.com/science/journal/15674223" target="_blank">Electronic Commerce Research and Applications (ECRA)</a></li>
-<li><a href="https://www.sciencedirect.com/journal/european-journal-of-operational-research" target="_blank">European Journal of Operational Research (EJOR)</a></li>
-<li><a href="http://www.nowpublishers.com/ISY" target="_blank">Foundations and Trends in Information Systems (FTIS)</a></li>
-<li><a href="https://hbr.org/" target="_blank">Harvard Business Review (HBR)</a></li>
-<li><a href="https://ieeeaccess.ieee.org/" target="_blank">IEEE Access</a></li>
-<li><a href="https://open-research-europe.ec.europa.eu/collections/the-future-of-work/for-authors/publish-your-research" target="_blank">Open Research Europe</a> - see <a href="https://ore.eu/" target="_blank">updated eligibility (no funding required)</a></li>
+<li><a href="https://journals.sagepub.com/home/ttc">Journal of Information Technology Teaching Cases (JITTC)</a></li>
+<li><a href="https://revuesim.org/">Systèmes d’Information et Management (SIM)</a></li>
+<li><a href="http://pubsonline.informs.org/loi/mnsc">Management Science (MS)</a></li>
+<li><a href="https://asistdl.onlinelibrary.wiley.com/loi/23301643">Journal of the Association for Information Science and Technology (JASIST)</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/15405915">Decision Sciences</a></li>
+<li><a href="http://www.sciencedirect.com/science/journal/15674223">Electronic Commerce Research and Applications (ECRA)</a></li>
+<li><a href="https://www.sciencedirect.com/journal/european-journal-of-operational-research">European Journal of Operational Research (EJOR)</a></li>
+<li><a href="http://www.nowpublishers.com/ISY">Foundations and Trends in Information Systems (FTIS)</a></li>
+<li><a href="https://hbr.org/">Harvard Business Review (HBR)</a></li>
+<li><a href="https://ieeeaccess.ieee.org/">IEEE Access</a></li>
+<li><a href="https://open-research-europe.ec.europa.eu/collections/the-future-of-work/for-authors/publish-your-research">Open Research Europe</a> - see <a href="https://ore.eu/">updated eligibility (no funding required)</a></li>
 </ul>
 </section>
 <section id="conferences" class="level2">
 <h2 class="anchored" data-anchor-id="conferences">Conferences</h2>
 <ul>
-<li><a href="https://aisnet.org/page/ICISPage" target="_blank">International Conference on Information Systems (ICIS)</a></li>
-<li><a href="https://aisnet.org/page/ECISPage" target="_blank">European Conference on Information Systems (ECIS)</a></li>
-<li><a href="https://aisel.aisnet.org/hicss/" target="_blank">Hawaii International Conference on System Sciences (HICSS)</a></li>
-<li><a href="https://aisel.aisnet.org/amcis/" target="_blank">Americas Conference on Information Systems (AMCIS)</a></li>
-<li><a href="https://aisel.aisnet.org/pacis/" target="_blank">Pacific Asia Conference on Information Systems (PACIS)</a></li>
+<li><a href="https://aisnet.org/page/ICISPage">International Conference on Information Systems (ICIS)</a></li>
+<li><a href="https://aisnet.org/page/ECISPage">European Conference on Information Systems (ECIS)</a></li>
+<li><a href="https://aisel.aisnet.org/hicss/">Hawaii International Conference on System Sciences (HICSS)</a></li>
+<li><a href="https://aisel.aisnet.org/amcis/">Americas Conference on Information Systems (AMCIS)</a></li>
+<li><a href="https://aisel.aisnet.org/pacis/">Pacific Asia Conference on Information Systems (PACIS)</a></li>
 </ul>
 </section>
 <section id="methods-literature-reviews" class="level2">
 <h2 class="anchored" data-anchor-id="methods-literature-reviews">Methods (literature reviews)</h2>
 <ul>
-<li><a href="https://onlinelibrary.wiley.com/journal/17592887" target="_blank">Research Synthesis Methods</a></li>
-<li><a href="https://journals.sagepub.com/loi/ORM" target="_blank">Organizational Research Methods (ORM)</a></li>
-<li><a href="https://systematicreviewsjournal.biomedcentral.com/" target="_blank">Systematic Reviews</a></li>
-<li><a href="https://link.springer.com/journal/11135" target="_blank">Quality &amp; Quantity</a></li>
-<li><a href="https://onlinelibrary.wiley.com/journal/18911803" target="_blank">Campbell Systematic Reviews</a></li>
-<li><a href="https://www.jclinepi.com/content/aims" target="_blank">Journal of Clinical Epidemiology</a></li>
-<li><a href="https://bmcmedresmethodol.biomedcentral.com/" target="_blank">BMC Medical Research Methodology</a></li>
-<li><a href="https://onlinelibrary.wiley.com/page/journal/28329023/homepage/productinformation.html" target="_blank">Cochrane Evidence Synthesis and Methods</a></li>
-<li><a href="https://journals.lww.com/jbisrir/pages/default.aspx" target="_blank">JBI Evidence Synthesis</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/17592887">Research Synthesis Methods</a></li>
+<li><a href="https://journals.sagepub.com/loi/ORM">Organizational Research Methods (ORM)</a></li>
+<li><a href="https://systematicreviewsjournal.biomedcentral.com/">Systematic Reviews</a></li>
+<li><a href="https://link.springer.com/journal/11135">Quality &amp; Quantity</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/18911803">Campbell Systematic Reviews</a></li>
+<li><a href="https://www.jclinepi.com/content/aims">Journal of Clinical Epidemiology</a></li>
+<li><a href="https://bmcmedresmethodol.biomedcentral.com/">BMC Medical Research Methodology</a></li>
+<li><a href="https://onlinelibrary.wiley.com/page/journal/28329023/homepage/productinformation.html">Cochrane Evidence Synthesis and Methods</a></li>
+<li><a href="https://journals.lww.com/jbisrir/pages/default.aspx">JBI Evidence Synthesis</a></li>
 <li>Information Systems Journal: Category “Focus on Research Methods”</li>
 </ul>
 </section>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">Education</h2>
 <ul>
-<li><a href="https://jose.theoj.org/" target="_blank">Journal of Open Source Education (JOSE)</a></li>
-<li><a href="https://www.issrj.org/" target="_blank">Information Systems Student Research Journal</a></li>
+<li><a href="https://jose.theoj.org/">Journal of Open Source Education (JOSE)</a></li>
+<li><a href="https://www.issrj.org/">Information Systems Student Research Journal</a></li>
 </ul>
 </section>
 <section id="software-open-source" class="level2">
 <h2 class="anchored" data-anchor-id="software-open-source">Software / Open Source</h2>
 <ul>
-<li><a href="https://joss.theoj.org/about" target="_blank">Journal of Open Source Software (JOSS)</a></li>
-<li><a href="https://www.pyopensci.org/" target="_blank">pyOpenSci</a></li>
-<li><a href="https://www.sciencedirect.com/journal/softwarex/issues" target="_blank">SoftwareX</a></li>
-<li><a href="https://openresearchsoftware.metajnl.com/" target="_blank">Journal of Open Research Software</a></li>
-<li><a href="https://conference.scipy.org/" target="_blank">SciPy Conference</a></li>
+<li><a href="https://joss.theoj.org/about">Journal of Open Source Software (JOSS)</a></li>
+<li><a href="https://www.pyopensci.org/">pyOpenSci</a></li>
+<li><a href="https://www.sciencedirect.com/journal/softwarex/issues">SoftwareX</a></li>
+<li><a href="https://openresearchsoftware.metajnl.com/">Journal of Open Research Software</a></li>
+<li><a href="https://conference.scipy.org/">SciPy Conference</a></li>
 </ul>
 </section>
 <section id="call-for-papers" class="level2">
 <h2 class="anchored" data-anchor-id="call-for-papers">Call for papers</h2>
 <ul>
-<li><a href="https://callsforpapers.org/" target="_blank">Calls for Papers</a></li>
+<li><a href="https://callsforpapers.org/">Calls for Papers</a></li>
 </ul>
 </section>
 <section id="rankings" class="level2">
 <h2 class="anchored" data-anchor-id="rankings">Rankings</h2>
 <ul>
-<li><a href="https://aisnet.org/page/SeniorScholarListofPremierJournals" target="_blank">Senior Scholars’ List of Premier Journals</a></li>
-<li><a href="https://www.vhbonline.org/verband/wissenschaftliche-kommissionen/wirtschaftsinformatik/vhb-rating-2024-wirtschaftsinformatik" target="_blank">VHB-Rating 2024</a></li>
-<li><a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank">ABDC</a></li>
-<li><a href="https://www.scimagojr.com/journalrank.php" target="_blank">Scimago</a></li>
-<li><a href="https://portal.core.edu.au/conf-ranks/" target="_blank">CORE</a></li>
+<li><a href="https://aisnet.org/page/SeniorScholarListofPremierJournals">Senior Scholars’ List of Premier Journals</a></li>
+<li><a href="https://www.vhbonline.org/verband/wissenschaftliche-kommissionen/wirtschaftsinformatik/vhb-rating-2024-wirtschaftsinformatik">VHB-Rating 2024</a></li>
+<li><a href="https://abdc.edu.au/abdc-journal-quality-list/">ABDC</a></li>
+<li><a href="https://www.scimagojr.com/journalrank.php">Scimago</a></li>
+<li><a href="https://portal.core.edu.au/conf-ranks/">CORE</a></li>
 </ul>
 </section>
 <section id="library" class="level2">
 <h2 class="anchored" data-anchor-id="library">Library</h2>
 <ul>
-<li><a href="https://katalog.ub.uni-bamberg.de/vufind/" target="_blank">Bamberger Katalog</a></li>
+<li><a href="https://katalog.ub.uni-bamberg.de/vufind/">Bamberger Katalog</a></li>
 </ul>
 </section>
 <section id="access" class="level2">
 <h2 class="anchored" data-anchor-id="access">Access</h2>
 <ul>
-<li>See <a href="https://ezb.uni-regensburg.de/ezeit/index.phtml?bibid=UBB&amp;colors=7&amp;lang=de" target="_blank">EZB Universität Bamberg</a></li>
+<li>See <a href="https://ezb.uni-regensburg.de/ezeit/index.phtml?bibid=UBB&amp;colors=7&amp;lang=de">EZB Universität Bamberg</a></li>
 </ul>
 
 
@@ -1532,7 +1532,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1546,6 +1546,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

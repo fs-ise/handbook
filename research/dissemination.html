@@ -73,6 +73,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -97,17 +108,6 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -119,15 +119,15 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1111,8 +1111,8 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <li><p><strong>Relevance</strong>: Tailor messages to make them relevant and engaging to the audience.</p></li>
 <li><p>Consider using agencies or freelancers to create illustrations or short videos:</p>
 <ul>
-<li><a href="https://www.wescience.tech/" target="_blank">WeScience</a></li>
-<li><a href="https://fs-ise.github.io/rethink-git-teaching/" target="_blank">Example: GitIntro</a></li>
+<li><a href="https://www.wescience.tech/">WeScience</a></li>
+<li><a href="https://fs-ise.github.io/rethink-git-teaching/">Example: GitIntro</a></li>
 </ul></li>
 </ul>
 </section>
@@ -1167,11 +1167,11 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="resources-and-examples" class="level2">
 <h2 class="anchored" data-anchor-id="resources-and-examples">Resources and examples</h2>
 <ul>
-<li><a href="https://re3.work/projects/epistemic-provenance-work/" target="_blank">Epistemic Provenance Work: How Journalists Respond When Generative AI Breaks the Source Chain</a> is a visual companion to a research paper, using illustrations and a clear narrative to present its argument and empirical findings.</li>
-<li>GitLab’s <a href="https://handbook.gitlab.com/handbook/company/culture/all-remote/" target="_blank">Remote Playbook</a></li>
-<li><a href="https://www.teachingplaybook.org/" target="_blank">Teaching Playbook</a></li>
-<li><a href="https://www.thoughtworks.com/content/dam/thoughtworks/documents/whitepaper/tw_whitepaper_remote_work_playbook.pdf" target="_blank">ThoughtWorks Remote Work Playbook</a></li>
-<li><a href="https://www.pyopensci.org/software-peer-review/" target="_blank">pyOpenSci Software Peer Review Guidebook</a></li>
+<li><a href="https://re3.work/projects/epistemic-provenance-work/">Epistemic Provenance Work: How Journalists Respond When Generative AI Breaks the Source Chain</a> is a visual companion to a research paper, using illustrations and a clear narrative to present its argument and empirical findings.</li>
+<li>GitLab’s <a href="https://handbook.gitlab.com/handbook/company/culture/all-remote/">Remote Playbook</a></li>
+<li><a href="https://www.teachingplaybook.org/">Teaching Playbook</a></li>
+<li><a href="https://www.thoughtworks.com/content/dam/thoughtworks/documents/whitepaper/tw_whitepaper_remote_work_playbook.pdf">ThoughtWorks Remote Work Playbook</a></li>
+<li><a href="https://www.pyopensci.org/software-peer-review/">pyOpenSci Software Peer Review Guidebook</a></li>
 </ul>
 
 
@@ -1347,7 +1347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1361,6 +1361,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

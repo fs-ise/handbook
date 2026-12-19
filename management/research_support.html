@@ -143,6 +143,17 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
   content: '🛠️';
   background-image: none;
 }
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -152,17 +163,6 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
   background-image: none;
 }
 div.callout-checklist.callout {
@@ -178,15 +178,15 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
 }
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 </style>
@@ -1160,7 +1160,7 @@ window.Quarto = {
 <section id="handbook" class="level2">
 <h2 class="anchored" data-anchor-id="handbook">Handbook</h2>
 <ul>
-<li><p>A list of broken links is updated in this <a href="https://github.com/fs-ise/handbook/issues/5" target="_blank">issue</a> (based on the <a href="https://github.com/fs-ise/handbook/actions/workflows/links_fix.yml" target="_blank">action</a> - click on <code>Run workflow</code>).</p></li>
+<li><p>A list of broken links is updated in this <a href="https://github.com/fs-ise/handbook/issues/5">issue</a> (based on the <a href="https://github.com/fs-ise/handbook/actions/workflows/links_fix.yml">action</a> - click on <code>Run workflow</code>).</p></li>
 <li><p>Process:</p>
 <ul>
 <li>Open the page and locate the broken link</li>
@@ -1175,7 +1175,7 @@ window.Quarto = {
 </section>
 <section id="preparation-of-reference-metadata" class="level2">
 <h2 class="anchored" data-anchor-id="preparation-of-reference-metadata">Preparation of reference metadata</h2>
-<p>This section is updated by a <a href="https://github.com/fs-ise/handbook/actions/workflows/update-research-support-badges.yml" target="_blank">GitHub Actions workflow</a>. Do not edit manually.</p>
+<p>This section is updated by a <a href="https://github.com/fs-ise/handbook/actions/workflows/update-research-support-badges.yml">GitHub Actions workflow</a>. Do not edit manually.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1185,36 +1185,36 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://github.com/fs-ise/theory/blob/main/data/records.bib" target="_blank">theory</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-9_pending-orange.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/theory/blob/main/data/records.bib">theory</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-9_pending-orange.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 <tr class="even">
-<td><a href="https://github.com/fs-ise/dec-proc-ex-colrev/blob/main/data/records.bib" target="_blank">dec-proc-ex-colrev</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/dec-proc-ex-colrev/blob/main/data/records.bib">dec-proc-ex-colrev</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 <tr class="odd">
-<td><a href="https://github.com/fs-ise/literature-reviews-in-information-systems/blob/main/data/records.bib" target="_blank">literature-reviews-in-information-systems</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/literature-reviews-in-information-systems/blob/main/data/records.bib">literature-reviews-in-information-systems</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 <tr class="even">
-<td><a href="https://github.com/fs-ise/lr-tools/blob/main/data/records.bib" target="_blank">lr-tools</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-36_pending-orange.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/lr-tools/blob/main/data/records.bib">lr-tools</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-36_pending-orange.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 <tr class="odd">
-<td><a href="https://github.com/fs-ise/literature-reviews/blob/main/data/records.bib" target="_blank">literature-reviews</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-2_pending-orange.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/literature-reviews/blob/main/data/records.bib">literature-reviews</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-2_pending-orange.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 <tr class="even">
-<td><a href="https://github.com/fs-ise/teaching-hub/blob/main/data/records.bib" target="_blank">teaching-hub</a></td>
-<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" target="_blank" alt="Manual prep status"></td>
+<td><a href="https://github.com/fs-ise/teaching-hub/blob/main/data/records.bib">teaching-hub</a></td>
+<td><img src="https://img.shields.io/badge/manual_prep-ok-brightgreen.png" class="img-fluid" alt="Manual prep status"></td>
 </tr>
 </tbody>
 </table>
 <!-- AUTO-GENERATED: research-support-badges END -->
 <p>Curations</p>
 <ul>
-<li><a href="https://github.com/CoLRev-curations/mis-quarterly/blob/main/data/records.bib" target="_blank">mis-quarterly</a></li>
-<li><a href="https://github.com/CoLRev-curations/information-systems-research/blob/main/data/records.bib" target="_blank">information-systems-research</a></li>
+<li><a href="https://github.com/CoLRev-curations/mis-quarterly/blob/main/data/records.bib">mis-quarterly</a></li>
+<li><a href="https://github.com/CoLRev-curations/information-systems-research/blob/main/data/records.bib">information-systems-research</a></li>
 </ul>
 </section>
 <section id="collecting-of-pdfs" class="level2">
@@ -1256,19 +1256,19 @@ Note
 </section>
 <section id="github-issues-help-needed" class="level2">
 <h2 class="anchored" data-anchor-id="github-issues-help-needed">GitHub issues <span class="badge bg-light text-dark">#help-needed</span></h2>
-<p>See <a href="https://github.com/search?q=label%3Ahelp-needed+owner%3Afs-ise+&amp;type=issues" target="_blank">GitHub issues labeled #research-support-task</a></p>
+<p>See <a href="https://github.com/search?q=label%3Ahelp-needed+owner%3Afs-ise+&amp;type=issues">GitHub issues labeled #research-support-task</a></p>
 </section>
 <section id="author-copies" class="level2">
 <h2 class="anchored" data-anchor-id="author-copies">Author copies</h2>
-<p>Use the original qmd or <a href="https://github.com/fs-ise/paper2qmd" target="_blank">paper2qmd</a> to convert the PDF to qmd and <a href="https://github.com/fs-ise/quarto-template-paper" target="_blank">quarto-template-paper</a> to build the author copy PDF.</p>
+<p>Use the original qmd or <a href="https://github.com/fs-ise/paper2qmd">paper2qmd</a> to convert the PDF to qmd and <a href="https://github.com/fs-ise/quarto-template-paper">quarto-template-paper</a> to build the author copy PDF.</p>
 <ul>
-<li><p>Check <a href="https://openpolicyfinder.jisc.ac.uk/" target="_blank">self-archiving policies</a></p></li>
-<li><p><a href="https://cdn.ymaws.com/aisnet.org/resource/resmgr/Docs/Policy_on_Conference_and_Jou.pdf" target="_blank">AIS policy on retaining copyright for conference publications</a></p></li>
-<li><p><a href="https://hicss.hawaii.edu/resources/proceedings/" target="_blank">HICSS: creative commons license</a></p></li>
-<li><p><a href="https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html" target="_blank">Wiley</a></p></li>
-<li><p><a href="https://www.elsevier.com/about/policies-and-standards/sharing" target="_blank">Elsevier</a></p></li>
-<li><p><a href="https://www.sagepub.com/journals/permissions/sages-author-archiving-and-re-use-guidelines" target="_blank">SAGE</a></p></li>
-<li><p><a href="https://www.publisso.de/en/advice/publishing-advice-faqs/electronic-self-archiving" target="_blank">Self-archiving advice</a></p></li>
+<li><p>Check <a href="https://openpolicyfinder.jisc.ac.uk/">self-archiving policies</a></p></li>
+<li><p><a href="https://cdn.ymaws.com/aisnet.org/resource/resmgr/Docs/Policy_on_Conference_and_Jou.pdf">AIS policy on retaining copyright for conference publications</a></p></li>
+<li><p><a href="https://hicss.hawaii.edu/resources/proceedings/">HICSS: creative commons license</a></p></li>
+<li><p><a href="https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html">Wiley</a></p></li>
+<li><p><a href="https://www.elsevier.com/about/policies-and-standards/sharing">Elsevier</a></p></li>
+<li><p><a href="https://www.sagepub.com/journals/permissions/sages-author-archiving-and-re-use-guidelines">SAGE</a></p></li>
+<li><p><a href="https://www.publisso.de/en/advice/publishing-advice-faqs/electronic-self-archiving">Self-archiving advice</a></p></li>
 </ul>
 <section id="year-self-archiving" class="level3">
 <h3 class="anchored" data-anchor-id="year-self-archiving">1-year self-archiving</h3>
@@ -1365,7 +1365,7 @@ Journal / Conference
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDZGlnaXRhbC1oZWFsdGg=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1797672382930" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="794" data-listing-title-sort="AI maturity in health care: An overview of 10 OECD countries" data-listing-filename-sort="CastonguayWagnerMotulskyEtAl2023.qmd">
+<tr data-index="0" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDZGlnaXRhbC1oZWFsdGg=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1797674022804" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="794" data-listing-title-sort="AI maturity in health care: An overview of 10 OECD countries" data-listing-filename-sort="CastonguayWagnerMotulskyEtAl2023.qmd">
 <td>
 <span class="listing-author">Castonguay, Alexandre and Wagner, Gerit and Motulsky, Aude and Paré, Guy</span>
 </td>
@@ -1381,7 +1381,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="1" data-categories="ZGlnaXRhbC1oZWFsdGg=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1797672382931" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="897" data-listing-title-sort="A method for resolving organisation‐enterprise system misfits: An action research study in a pluralistic organisation" data-listing-filename-sort="MorquinOlogeanuTaddeiPareEtAl2023.qmd">
+<tr data-index="1" data-categories="ZGlnaXRhbC1oZWFsdGg=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1797674022805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="897" data-listing-title-sort="A method for resolving organisation‐enterprise system misfits: An action research study in a pluralistic organisation" data-listing-filename-sort="MorquinOlogeanuTaddeiPareEtAl2023.qmd">
 <td>
 <span class="listing-author">Morquin, David and Ologeanu‐Taddei, Roxana and Paré, Guy and Wagner, Gerit</span>
 </td>
@@ -1397,7 +1397,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="2" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1609459200000" data-listing-file-modified-sort="1797672382931" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="729" data-listing-title-sort="Classifying the ideational impact of Information Systems review articles: A content-enriched deep learning approach" data-listing-filename-sort="PresterWagnerSchryenEtAl2021.qmd">
+<tr data-index="2" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1609459200000" data-listing-file-modified-sort="1797674022805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="729" data-listing-title-sort="Classifying the ideational impact of Information Systems review articles: A content-enriched deep learning approach" data-listing-filename-sort="PresterWagnerSchryenEtAl2021.qmd">
 <td>
 <span class="listing-author">Prester, Julian and Wagner, Gerit and Schryen, Guido and Hassan, Nik Rushdi</span>
 </td>
@@ -1413,7 +1413,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="3" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1609459200000" data-listing-file-modified-sort="1797672382932" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="612" data-listing-title-sort="Which factors affect the scientific impact of review papers in IS research? A scientometric study" data-listing-filename-sort="WagnerPresterRocheEtAl2021.qmd">
+<tr data-index="3" data-categories="bGl0ZXJhdHVyZS1yZXZpZXdzJTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1609459200000" data-listing-file-modified-sort="1797674022805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="612" data-listing-title-sort="Which factors affect the scientific impact of review papers in IS research? A scientometric study" data-listing-filename-sort="WagnerPresterRocheEtAl2021.qmd">
 <td>
 <span class="listing-author">Wagner, Gerit and Prester, Julian and Roche, Maria Patricia and Schryen, Guido and Benlian, Alexander and Paré, Guy and Templier, Mathieu</span>
 </td>
@@ -1429,7 +1429,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="4" data-categories="ZGlnaXRhbC1oZWFsdGglMkNzdHVkZW50LXBhcGVy" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797672382931" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="400" data-listing-title-sort="Why do people keep consulting physicians online? A study of teleconsultation continuance intention" data-listing-filename-sort="OuimetPareWagner2020.qmd">
+<tr data-index="4" data-categories="ZGlnaXRhbC1oZWFsdGglMkNzdHVkZW50LXBhcGVy" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797674022805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="400" data-listing-title-sort="Why do people keep consulting physicians online? A study of teleconsultation continuance intention" data-listing-filename-sort="OuimetPareWagner2020.qmd">
 <td>
 <span class="listing-author">Ouimet, A. Grenier and Paré, G. and Wagner, G.</span>
 </td>
@@ -1445,7 +1445,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="5" data-categories="aXQtc2VjdXJpdHk=" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797672382932" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="948" data-listing-title-sort="Forecasting IT security vulnerabilities – An empirical analysis" data-listing-filename-sort="YasasinPresterWagnerEtAl2020.qmd">
+<tr data-index="5" data-categories="aXQtc2VjdXJpdHk=" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797674022806" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="948" data-listing-title-sort="Forecasting IT security vulnerabilities – An empirical analysis" data-listing-filename-sort="YasasinPresterWagnerEtAl2020.qmd">
 <td>
 <span class="listing-author">Yasasin, Emrah and Prester, Julian and Wagner, Gerit and Schryen, Guido</span>
 </td>
@@ -1461,7 +1461,7 @@ Journal / Conference
 
 </tr>
 
-<tr data-index="6" data-categories="ZGF0YS1tYW5hZ2VtZW50JTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1514764800000" data-listing-file-modified-sort="1797672382931" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="639" data-listing-title-sort="Assessing data quality – A probability-based metric for semantic consistency" data-listing-filename-sort="HeinrichKlierSchillerEtAl2018.qmd">
+<tr data-index="6" data-categories="ZGF0YS1tYW5hZ2VtZW50JTJDc3R1ZGVudC1wYXBlcg==" data-listing-date-sort="1514764800000" data-listing-file-modified-sort="1797674022805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="639" data-listing-title-sort="Assessing data quality – A probability-based metric for semantic consistency" data-listing-filename-sort="HeinrichKlierSchillerEtAl2018.qmd">
 <td>
 <span class="listing-author">Heinrich, Bernd and Klier, Mathias and Schiller, Alexander and Wagner, Gerit</span>
 </td>
@@ -1657,7 +1657,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1671,6 +1671,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

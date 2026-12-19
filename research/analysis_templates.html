@@ -73,6 +73,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -97,28 +108,6 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -128,6 +117,17 @@ div.callout-confidential.callout-style-default > .callout-header {
 div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
   content: '🔒';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1076,7 +1076,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <li>Visibility may initially be set to private. It is essential <strong>not to publish confidential or copyright protected data</strong> (this may include primary data from surveys, or PDF documents with copyrights owned by publishers)</li>
 <li>Once published, the team decides to switch to public visibility.</li>
 <li>Appropriate linters should be activated.</li>
-<li>See <a href="https://github.com/fs-ise/repo-example" target="_blank">repo-example</a>, or <a href="https://github.com/julianprester/deep-cenic" target="_blank">deep-cenic</a> example.</li>
+<li>See <a href="https://github.com/fs-ise/repo-example">repo-example</a>, or <a href="https://github.com/julianprester/deep-cenic">deep-cenic</a> example.</li>
 </ul>
 </section>
 <section id="directory-structure" class="level2">
@@ -1106,27 +1106,27 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
 <ul>
-<li>Tabular datasets should follow a <a href="https://cran.r-project.org/web/packages/tidyr/vignettes/tidy-data.html" target="_blank">tidy data structure</a>.</li>
+<li>Tabular datasets should follow a <a href="https://cran.r-project.org/web/packages/tidyr/vignettes/tidy-data.html">tidy data structure</a>.</li>
 <li>Preferred file formats include text files like md, txt, csv, py, ipynb, r.</li>
 <li>Binary formats, such as docx, pptx, or xlsx should be avoided.</li>
-<li>Resources on <a href="https://www.uni-bamberg.de/ub/forschen-und-publizieren/forschungsdatenmanagement/" target="_blank">research data management</a> may be helpful.</li>
+<li>Resources on <a href="https://www.uni-bamberg.de/ub/forschen-und-publizieren/forschungsdatenmanagement/">research data management</a> may be helpful.</li>
 </ul>
 </section>
 <section id="docker" class="level2">
 <h2 class="anchored" data-anchor-id="docker">Docker</h2>
-<p>TODO: summarize the use of Docker containers <a href="https://github.com/fs-ise/repo-example" target="_blank">see analysis directory</a></p>
+<p>TODO: summarize the use of Docker containers <a href="https://github.com/fs-ise/repo-example">see analysis directory</a></p>
 </section>
 <section id="useful-links-and-textbooks" class="level2">
 <h2 class="anchored" data-anchor-id="useful-links-and-textbooks">Useful links and textbooks</h2>
 <ul>
-<li><a href="https://drivendata.github.io/cookiecutter-data-science/" target="_blank">Cookiecutter data-science projects</a></li>
-<li><a href="https://github.com/HumanSignal/awesome-data-labeling" target="_blank">List of tools for labeling tasks</a></li>
-<li><a href="https://vsupalov.com/docker-latest-tag" target="_blank">Blog entry: avoid using Docker:latest</a></li>
-<li>Danchev, V. (2021). Reproducible Data Science with Python. <a href="https://valdanchev.github.io/reproducible-data-science-python/intro.html" target="_blank">link</a></li>
-<li><a href="https://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R.html#be-careful-when-using-setwd" target="_blank">R: be careful with setwd()</a></li>
-<li><a href="https://github.com/jakubnowicki/r-codespaces" target="_blank">R in GitHub codespaces</a></li>
-<li><a href="https://datasette.io/" target="_blank">Datasette.io</a></li>
-<li><a href="https://cbdm-01.zdv.uni-mainz.de/~galanisl/danalysis/" target="_blank">Data analysis with the tidyverse</a></li>
+<li><a href="https://drivendata.github.io/cookiecutter-data-science/">Cookiecutter data-science projects</a></li>
+<li><a href="https://github.com/HumanSignal/awesome-data-labeling">List of tools for labeling tasks</a></li>
+<li><a href="https://vsupalov.com/docker-latest-tag">Blog entry: avoid using Docker:latest</a></li>
+<li>Danchev, V. (2021). Reproducible Data Science with Python. <a href="https://valdanchev.github.io/reproducible-data-science-python/intro.html">link</a></li>
+<li><a href="https://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R.html#be-careful-when-using-setwd">R: be careful with setwd()</a></li>
+<li><a href="https://github.com/jakubnowicki/r-codespaces">R in GitHub codespaces</a></li>
+<li><a href="https://datasette.io/">Datasette.io</a></li>
+<li><a href="https://cbdm-01.zdv.uni-mainz.de/~galanisl/danalysis/">Data analysis with the tidyverse</a></li>
 </ul>
 <!--
 - filenames / column names
@@ -1320,7 +1320,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1334,6 +1334,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

@@ -75,6 +75,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -119,17 +130,6 @@ div.callout-self-service.callout-style-default > .callout-header {
 div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
   content: '🛠️';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
   background-image: none;
 }
 </style>
@@ -1084,9 +1084,9 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 </header>
 
 
-<p>We published <a href="https://aisel.aisnet.org/icis2026/res_methods/res_methods/6/" target="_blank">“Advancing Literature Review Automation through API-Based Searches: Design of an Independent Emulator”</a> at the International Conference on Information Systems (ICIS) 2026. The author team is Anna Geßler, Karl Schnickmann, and Gerit Wagner.</p>
+<p>We published <a href="https://aisel.aisnet.org/icis2026/res_methods/res_methods/6/">“Advancing Literature Review Automation through API-Based Searches: Design of an Independent Emulator”</a> at the International Conference on Information Systems (ICIS) 2026. The author team is Anna Geßler, Karl Schnickmann, and Gerit Wagner.</p>
 <p>The paper introduces <strong>QuEALS</strong> (Query Emulator for Academic Literature Searches), which lets researchers run nested Boolean queries through APIs that do not support them natively. QuEALS recursively processes a query, retrieves records through simple keyword searches, and combines and filters the results locally. The paper designs and evaluates a prototype for Crossref, showing how an independent query-processing layer can add capabilities without requiring changes from the search provider.</p>
-<p>This work advances our broader goal of making literature reviews more transparent, reproducible, and automatable. It builds on our work on literature-review software and academic search queries, including <a href="https://github.com/CoLRev-Environment/colrev" target="_blank">CoLRev</a> and the <a href="https://joss.theoj.org/papers/10.21105/joss.08775" target="_blank">search-query library</a>. QuEALS can help researchers, literature-review software, and AI-assisted workflows execute specified search strategies more reliably.</p>
+<p>This work advances our broader goal of making literature reviews more transparent, reproducible, and automatable. It builds on our work on literature-review software and academic search queries, including <a href="https://github.com/CoLRev-Environment/colrev">CoLRev</a> and the <a href="https://joss.theoj.org/papers/10.21105/joss.08775">search-query library</a>. QuEALS can help researchers, literature-review software, and AI-assisted workflows execute specified search strategies more reliably.</p>
 <p>The paper will also be presented at <strong>ICIS 2026 in Lisbon on December 14</strong>. See the <a href="../../research/talks/2026_12_14_advancing_literature_review_automation_through_api_based_searches_design_of_an_independent_emulator.html">talk page and slides</a>.</p>
 <p>Congratulations to student coauthors Anna and Karl on this contribution, and thank you both for your work developing and evaluating QuEALS.</p>
 <div class="quarto-figure quarto-figure-center">
@@ -1268,7 +1268,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1282,6 +1282,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

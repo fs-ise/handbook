@@ -77,17 +77,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
-div.callout-checklist.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -101,6 +99,17 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -112,26 +121,17 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
-div.callout-self-service.callout {
+div.callout-checklist.callout {
   border-left-color: #198754;
 }
-div.callout-self-service.callout-style-default > .callout-header {
+div.callout-checklist.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
   background-image: none;
 }
 </style>
@@ -1108,11 +1108,11 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="https://gepris.dfg.de/gepris/OCTOPUS" target="_blank">DFG-GEPRIS</a></td>
+<td><a href="https://gepris.dfg.de/gepris/OCTOPUS">DFG-GEPRIS</a></td>
 <td>- Database of the German Research Foundation (DFG)<br>- Provides information about all DFG-funded research projects<br>- Useful for finding funding opportunities and understanding the scope of funded projects</td>
 </tr>
 <tr class="even">
-<td><a href="https://elan.dfg.de/my.policy" target="_blank">DFG elan Portal</a></td>
+<td><a href="https://elan.dfg.de/my.policy">DFG elan Portal</a></td>
 <td>- Submission of proposals</td>
 </tr>
 </tbody>
@@ -1121,15 +1121,15 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="application" class="level2">
 <h2 class="anchored" data-anchor-id="application">Application</h2>
 <ul>
-<li><a href="https://www.uni-bamberg.de/ub/forschen-und-publizieren/forschungsdatenmanagement/" target="_blank">Research Data Management</a></li>
+<li><a href="https://www.uni-bamberg.de/ub/forschen-und-publizieren/forschungsdatenmanagement/">Research Data Management</a></li>
 </ul>
 <!--
 Bamberg:
-    - [Ampelsystem Vertragsgestaltung Drittmittelverträge](https://www.uni-bamberg.de/justitiariat/merkblaetter/){target=_blank}
-    - Drittmittelerklärung: Im Downloadcenter des Dezernats Z/FFT ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2024-04-10_Erklaerung_Drittmittelvorhaben.pdf){target=_blank})
-    - Antrag auf DFG-Programmpauschale ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2017-04-04_FormblattDFG-Programmpauschale.pdf){target=_blank})
-    - Übersicht Personalkosten ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2024-04_Personalkosten_Finanzierungsplanung_Arbeitgeber_Brutto_FINAL.pdf){target=_blank})
-    - Diese und viele weitere Informationen finden Sie auf unserer Webseite und insb. ([link im Intranet](https://www.uni-bamberg.de/intranet/lehren-und-forschen-an-der-uni/drittmittelverfahren/){target=_blank})
+    - [Ampelsystem Vertragsgestaltung Drittmittelverträge](https://www.uni-bamberg.de/justitiariat/merkblaetter/)
+    - Drittmittelerklärung: Im Downloadcenter des Dezernats Z/FFT ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2024-04-10_Erklaerung_Drittmittelvorhaben.pdf))
+    - Antrag auf DFG-Programmpauschale ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2017-04-04_FormblattDFG-Programmpauschale.pdf))
+    - Übersicht Personalkosten ([link](https://www.uni-bamberg.de/fileadmin/fft/dateien/intranet/2024-04_Personalkosten_Finanzierungsplanung_Arbeitgeber_Brutto_FINAL.pdf))
+    - Diese und viele weitere Informationen finden Sie auf unserer Webseite und insb. ([link im Intranet](https://www.uni-bamberg.de/intranet/lehren-und-forschen-an-der-uni/drittmittelverfahren/))
 -->
 </section>
 <section id="project-phase" class="level2">
@@ -1311,7 +1311,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1325,6 +1325,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

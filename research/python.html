@@ -108,6 +108,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-self-service.callout {
   border-left-color: #198754;
 }
@@ -130,17 +141,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
   background-image: none;
 }
 div.callout-objective.callout {
@@ -1103,18 +1103,18 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 </header>
 
 
-<p>Use a current version of Python, but not a pre-release version. See <a href="https://devguide.python.org/versions/" target="_blank">status of Python versions</a>.</p>
+<p>Use a current version of Python, but not a pre-release version. See <a href="https://devguide.python.org/versions/">status of Python versions</a>.</p>
 <section id="python-packages" class="level2">
 <h2 class="anchored" data-anchor-id="python-packages">Python packages</h2>
 <ul>
-<li><a href="https://github.com/astral-sh/uv" target="_blank">uv</a> is recommended for package management.</li>
-<li><a href="https://py-pkgs.org/welcome" target="_blank">Guide for Python Package Development</a></li>
-<li>pyOpenSci provides a useful <a href="https://www.pyopensci.org/python-package-guide/" target="_blank">guide</a>.</li>
+<li><a href="https://github.com/astral-sh/uv">uv</a> is recommended for package management.</li>
+<li><a href="https://py-pkgs.org/welcome">Guide for Python Package Development</a></li>
+<li>pyOpenSci provides a useful <a href="https://www.pyopensci.org/python-package-guide/">guide</a>.</li>
 </ul>
 </section>
 <section id="virtual-environments" class="level2">
 <h2 class="anchored" data-anchor-id="virtual-environments">Virtual environments</h2>
-<p>Virtual environments (<a href="https://realpython.com/python-virtual-environments-a-primer/" target="_blank">venv</a>) are required to run Python code.</p>
+<p>Virtual environments (<a href="https://realpython.com/python-virtual-environments-a-primer/">venv</a>) are required to run Python code.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># sudo apt-get install python3-venv</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv venv</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> venv/bin/activate</span>
@@ -1128,7 +1128,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 </section>
 <section id="linter" class="level2">
 <h2 class="anchored" data-anchor-id="linter">Linter</h2>
-<p><a href="https://github.com/psf/black-pre-commit-mirror" target="_blank">Black</a> and <a href="https://www.pylint.org/" target="_blank">pylint</a> are recommended linters. They should be used part of the <code>.pre-commit-config.yaml</code>:</p>
+<p><a href="https://github.com/psf/black-pre-commit-mirror">Black</a> and <a href="https://www.pylint.org/">pylint</a> are recommended linters. They should be used part of the <code>.pre-commit-config.yaml</code>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">repos</span><span class="kw">:</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at">   </span><span class="fu">repo</span><span class="kw">:</span><span class="at"> https://github.com/pre-commit/pre-commit-hooks</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">rev</span><span class="kw">:</span><span class="at"> v4.6.0</span></span>
@@ -1189,7 +1189,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a><span class="at">          </span><span class="st">"-rn"</span><span class="kw">,</span><span class="co"> # Only display messages</span></span>
 <span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a><span class="at">          </span><span class="st">"-sn"</span><span class="kw">,</span><span class="co"> # Don't display the score</span></span>
 <span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="kw">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Note: could also add <a href="https://github.com/PyCQA/bandit" target="_blank">Bandit</a> for security.</p>
+<p>Note: could also add <a href="https://github.com/PyCQA/bandit">Bandit</a> for security.</p>
 
 
 </section>
@@ -1364,7 +1364,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1378,6 +1378,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

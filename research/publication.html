@@ -119,15 +119,15 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-checklist.callout {
@@ -143,17 +143,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -163,6 +152,17 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1123,35 +1123,35 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
     Unverändert bleibt, dass aus dem Open-Access-Fonds nur Beiträge gefördert werden, die in “echten“ Open-Access-Zeitschriften erscheinen, deren Beiträge sämtlich unmittelbar mit Erscheinen open access zugänglich sind.
     Eine Doppelfinanzierung von Zeitschriften durch Publikationsgebühren und Abo-Gebühren möchten wir nicht unterstützen."
 
-    [Open-Access Fonds](https://www.uni-bamberg.de/ub/forschen-und-publizieren/open-access-publizieren/foerderung-oa-artikel/){target=_blank}
+    [Open-Access Fonds](https://www.uni-bamberg.de/ub/forschen-und-publizieren/open-access-publizieren/foerderung-oa-artikel/)
 -->
 </section>
 <section id="authors-with-first-time-publication" class="level2">
 <h2 class="anchored" data-anchor-id="authors-with-first-time-publication">Authors with first-time publication</h2>
 <p>Create accounts:</p>
 <ul>
-<li><a href="https://ORCID.org/" target="_blank">ORCID</a>, <a href="https://github.blog/changelog/2024-03-13-authenticate-ORCID-id/" target="_blank">link ORCID in GitHub</a></li>
-<li><a href="https://scholar.google.com/intl/de/scholar/citations.html" target="_blank">Google Scholar</a></li>
-<li><a href="https://www.researchgate.net/" target="_blank">ResearchGate</a></li>
+<li><a href="https://ORCID.org/">ORCID</a>, <a href="https://github.blog/changelog/2024-03-13-authenticate-ORCID-id/">link ORCID in GitHub</a></li>
+<li><a href="https://scholar.google.com/intl/de/scholar/citations.html">Google Scholar</a></li>
+<li><a href="https://www.researchgate.net/">ResearchGate</a></li>
 </ul>
 </section>
 <section id="enter-publication-details-and-store-full-text-document" class="level2">
 <h2 class="anchored" data-anchor-id="enter-publication-details-and-store-full-text-document">Enter publication details and store full-text document</h2>
 <p>Enter publication details in:</p>
 <ul>
-<li><a href="https://github.com/fs-ise/handbook/blob/main/data/references.bib" target="_blank">references.bib</a> (the <a href="publications.html">publications</a> page is updated automatically by the <a href="https://github.com/fs-ise/handbook/blob/main/.github/workflows/update_reports_daily.yaml" target="_blank">daily workflow</a>, which runs the <a href="https://github.com/fs-ise/handbook/blob/main/src/update_papers.py" target="_blank">paper update script</a>).</li>
-<li><a href="https://orcid.org/" target="_blank">ORCID</a> (if the publisher has not added the publication)</li>
-<li><a href="https://scholar.google.com/" target="_blank">GoogleScholar</a> / My profile / Add article manually</li>
-<li><a href="https://www.researchgate.net/" target="_blank">ResearchGate</a></li>
+<li><a href="https://github.com/fs-ise/handbook/blob/main/data/references.bib">references.bib</a> (the <a href="publications.html">publications</a> page is updated automatically by the <a href="https://github.com/fs-ise/handbook/blob/main/.github/workflows/update_reports_daily.yaml">daily workflow</a>, which runs the <a href="https://github.com/fs-ise/handbook/blob/main/src/update_papers.py">paper update script</a>).</li>
+<li><a href="https://orcid.org/">ORCID</a> (if the publisher has not added the publication)</li>
+<li><a href="https://scholar.google.com/">GoogleScholar</a> / My profile / Add article manually</li>
+<li><a href="https://www.researchgate.net/">ResearchGate</a></li>
 <li>CV</li>
 <li>Share publication details with department assistant</li>
 </ul>
 <!-- - Website -->
 <p>Add PDF to</p>
 <ul>
-<li>For open access papers: <a href="https://github.com/fs-ise/handbook/blob/main/data/papers" target="_blank">handbook:data/papers</a></li>
-<li>Nextcloud <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1069286?dir=/research/publications" target="_blank">publications</a></li>
-<li>ResearchGate (if allowed by publisher, see <a href="https://openpolicyfinder.jisc.ac.uk/" target="_blank">here</a>)</li>
+<li>For open access papers: <a href="https://github.com/fs-ise/handbook/blob/main/data/papers">handbook:data/papers</a></li>
+<li>Nextcloud <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1069286?dir=/research/publications">publications</a></li>
+<li>ResearchGate (if allowed by publisher, see <a href="https://openpolicyfinder.jisc.ac.uk/">here</a>)</li>
 </ul>
 </section>
 <section id="share" class="level2">
@@ -1176,7 +1176,7 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 <ul>
 <li>Use the original qmd file (if available)</li>
 <li>Use the converted author-copy version (if available)</li>
-<li>Use <a href="https://github.com/fs-ise/paper2qmd" target="_blank">paper2qmd</a> to convert the PDF to qmd</li>
+<li>Use <a href="https://github.com/fs-ise/paper2qmd">paper2qmd</a> to convert the PDF to qmd</li>
 </ul>
 <p>Single-source-of-truth to save qmd: research-hub (there may be confidential hidden comments).</p>
 <ol start="2" type="1">
@@ -1197,8 +1197,8 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 <li><p>Reuse of data, and scripts (archive of git repository)</p></li>
 <li><p>Check whether research data can be made available, if so:</p>
 <ul>
-<li>Use <a href="https://zenodo.org/" target="_blank">Zenodo</a> to assign a DOI to the repo and make it citable: <a href="https://zenodo.org/account/settings/github/" target="_blank">link</a> (<a href="https://coderefinery.github.io/github-without-command-line/doi/" target="_blank">instructions</a>)</li>
-<li>Add <code>dataset</code> tag to GitHub repository (see <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Adataset" target="_blank">overview</a>)</li>
+<li>Use <a href="https://zenodo.org/">Zenodo</a> to assign a DOI to the repo and make it citable: <a href="https://zenodo.org/account/settings/github/">link</a> (<a href="https://coderefinery.github.io/github-without-command-line/doi/">instructions</a>)</li>
+<li>Add <code>dataset</code> tag to GitHub repository (see <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Adataset">overview</a>)</li>
 </ul></li>
 <li><p>Archive project directory (<code>nextcloud/research/projects</code> or <code>nextcloud/teaching/publications</code>)</p></li>
 <li><p>Archive/delete GitHub repository</p></li>
@@ -1377,7 +1377,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1391,6 +1391,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

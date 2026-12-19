@@ -73,17 +73,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -93,6 +82,17 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 div.callout-checklist.callout {
@@ -108,15 +108,15 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -1080,12 +1080,12 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 -->
 <ul>
 <li>E-Mail: <a href="mailto:%22g.wagner@fs.de%22">g.wagner@fs.de</a></li>
-<li>ORCID: <a href="https://orcid.org/0000-0003-3926-7717" target="_blank">0000-0003-3926-7717</a></li>
-<li>Profiles: <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4128280" target="_blank">SSRN</a>, <a href="https://www.researchgate.net/profile/Gerit-Wagner" target="_blank">ResearchGate</a>, <a href="https://scholar.google.com/citations?user=TIbrR2QAAAAJ&amp;hl=de" target="_blank">GoogleScholar</a></li>
-<li>GitHub: <a href="https://github.com/geritwagner" target="_blank">geritwagner</a></li>
+<li>ORCID: <a href="https://orcid.org/0000-0003-3926-7717">0000-0003-3926-7717</a></li>
+<li>Profiles: <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4128280">SSRN</a>, <a href="https://www.researchgate.net/profile/Gerit-Wagner">ResearchGate</a>, <a href="https://scholar.google.com/citations?user=TIbrR2QAAAAJ&amp;hl=de">GoogleScholar</a></li>
+<li>GitHub: <a href="https://github.com/geritwagner">geritwagner</a></li>
 <li>Working days: Monday - Friday (Office) <!-- - Working days: Monday - Friday (Office: Monday - Thursday, Remote: Friday) --></li>
 <li>Working hours: I start early, but prefer to schedule meetings in the evening.</li>
-<li>Meetings (online or in-person): <a href="https://outlook.office.com/bookwithme/user/42312b4f18fd4acbb4255b5ce301f5d0%40fs.de?anonymous&amp;ismsaljsauthenabled" target="_blank">bookings page</a>. Its available times are not automatically updated from TimeEdit; see the <a href="./calendar.html#timeedit-sync">calendar limitation</a>.</li>
+<li>Meetings (online or in-person): <a href="https://outlook.office.com/bookwithme/user/42312b4f18fd4acbb4255b5ce301f5d0%40fs.de?anonymous&amp;ismsaljsauthenabled">bookings page</a>. Its available times are not automatically updated from TimeEdit; see the <a href="./calendar.html#timeedit-sync">calendar limitation</a>.</li>
 <li>Vacation and remote work: Available in the <a href="./calendar.html">calendar</a>.</li>
 </ul>
 </section>
@@ -1145,11 +1145,11 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 <section id="alumni" class="level1">
 <h1>Alumni</h1>
 <ul>
-<li>Stella Ott (Team Assistant). ORCID: <a href="https://orcid.org/0009-0002-5191-1237" target="_blank">0009-0002-5191-1237</a>.</li>
-<li>Laureen Thurner (Student Assistant). ORCID: <a href="https://orcid.org/0009-0000-5716-5816" target="_blank">0009-0000-5716-5816</a>. <a href="https://github.com/fs-ise/agenda-gerit-laureen" target="_blank">Agenda</a>.</li>
-<li>Karl Schnickmann (Student Assistant). ORCID: <a href="https://orcid.org/0009-0008-7763-7276" target="_blank">0009-0008-7763-7276</a>. <a href="https://github.com/fs-ise/agenda-gerit-k-schnickmann" target="_blank">Agenda</a>.</li>
-<li>Alexa Steinheimer (Student Assistant). ORCID: <a href="https://orcid.org/0009-0005-2628-2522" target="_blank">0009-0005-2628-2522</a>.</li>
-<li>Carlo Tang (Student Assistant). ORCID: <a href="https://orcid.org/0009-0009-3168-4859" target="_blank">0009-0009-3168-4859</a>.</li>
+<li>Stella Ott (Team Assistant). ORCID: <a href="https://orcid.org/0009-0002-5191-1237">0009-0002-5191-1237</a>.</li>
+<li>Laureen Thurner (Student Assistant). ORCID: <a href="https://orcid.org/0009-0000-5716-5816">0009-0000-5716-5816</a>. <a href="https://github.com/fs-ise/agenda-gerit-laureen">Agenda</a>.</li>
+<li>Karl Schnickmann (Student Assistant). ORCID: <a href="https://orcid.org/0009-0008-7763-7276">0009-0008-7763-7276</a>. <a href="https://github.com/fs-ise/agenda-gerit-k-schnickmann">Agenda</a>.</li>
+<li>Alexa Steinheimer (Student Assistant). ORCID: <a href="https://orcid.org/0009-0005-2628-2522">0009-0005-2628-2522</a>.</li>
+<li>Carlo Tang (Student Assistant). ORCID: <a href="https://orcid.org/0009-0009-3168-4859">0009-0009-3168-4859</a>.</li>
 </ul>
 <!--
       Availabilities are shared on a voluntary basis.
@@ -1167,14 +1167,14 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 
       ## Retreats
 
-      - [Speinshart Scientific Center](https://www.speinshart.ai/){target=_blank}
-      - [DORMERO Schlosshotel Reichenschwand](http://www.dormero.de){target=_blank}
-      - [Hotel Schloss Burgellern](http://www.burgellern.de){target=_blank}
-      - [Stemperhof Gößweinstein](http://www.schloss-wiesenthau.de/){target=_blank}
-      - [Landhotel Geiselwind](http://www.landhotel-geiselwind.de){target=_blank}
-      - [Schloss Wiesenthau](http://www.schloss-wiesenthau.de){target=_blank}
-      - [Internationale Begegnungsstätte Kloster Speinshart](https://kloster-speinshart.de/){target=_blank}
-      - [Landhotel Rügheim](http://www.landhotel-ruegheim.de){target=_blank}
+      - [Speinshart Scientific Center](https://www.speinshart.ai/)
+      - [DORMERO Schlosshotel Reichenschwand](http://www.dormero.de)
+      - [Hotel Schloss Burgellern](http://www.burgellern.de)
+      - [Stemperhof Gößweinstein](http://www.schloss-wiesenthau.de/)
+      - [Landhotel Geiselwind](http://www.landhotel-geiselwind.de)
+      - [Schloss Wiesenthau](http://www.schloss-wiesenthau.de)
+      - [Internationale Begegnungsstätte Kloster Speinshart](https://kloster-speinshart.de/)
+      - [Landhotel Rügheim](http://www.landhotel-ruegheim.de)
 -->
 
 
@@ -1350,7 +1350,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1364,6 +1364,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

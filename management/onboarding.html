@@ -84,17 +84,15 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
-div.callout-checklist.callout {
+div.callout-self-service.callout {
   border-left-color: #198754;
 }
-div.callout-checklist.callout-style-default > .callout-header {
+div.callout-self-service.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 div.callout-objective.callout {
@@ -108,6 +106,19 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -117,17 +128,6 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
-  background-image: none;
-}
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1081,7 +1081,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>To join, please <a href="https://github.com/signup" target="_blank">create a GitHub account</a> (if you do not have one yet) and start the onboarding process here: <a href="https://github.com/fs-ise/handbook/issues/new?template=request-onboarding.md" target="_blank">Open Onboarding Issue</a>.</p>
+<p>To join, please <a href="https://github.com/signup">create a GitHub account</a> (if you do not have one yet) and start the onboarding process here: <a href="https://github.com/fs-ise/handbook/issues/new?template=request-onboarding.md">Open Onboarding Issue</a>.</p>
 </div>
 </div>
 <p>Read the <a href="handbook.html">handbook overview</a>, the authoritative <a href="responsibilities.html">role responsibilities</a>, and the <a href="sop.html">standard operating principles</a>. Responsibilities remain the source for operational expectations; do not reproduce task lists in a personal agenda.</p>
@@ -1108,8 +1108,8 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
 <li><a href="../academy/development.html#learning-resources">Development resources</a></li>
-<li><a href="https://coderefinery.github.io/github-without-command-line/" target="_blank">GitHub tutorial</a></li>
-<li><a href="https://www.alexandria.unisg.ch/entities/publication/91fba548-c04d-4772-802e-0bc1db82680a" target="_blank">ai onboarding</a></li>
+<li><a href="https://coderefinery.github.io/github-without-command-line/">GitHub tutorial</a></li>
+<li><a href="https://www.alexandria.unisg.ch/entities/publication/91fba548-c04d-4772-802e-0bc1db82680a">ai onboarding</a></li>
 </ul>
 <!-- 
 - Track Progress: Maintain a record of the training and development activities undertaken by each team member. This will help evaluate the effectiveness of the programs and identify any gaps or areas that need further attention. Use tools like spreadsheets or project management software to track and update training progress.
@@ -1289,7 +1289,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1303,6 +1303,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

@@ -84,17 +84,6 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
 div.callout-self-service.callout {
   border-left-color: #198754;
 }
@@ -117,6 +106,17 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
+  background-image: none;
+}
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 div.callout-objective.callout {
@@ -1092,11 +1092,11 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 </tr>
 <tr class="even">
 <td>Link: LMS</td>
-<td><a href="https://vc.uni-bamberg.de/course/view.php?id=71961" target="_blank">Cavas</a></td>
+<td><a href="https://vc.uni-bamberg.de/course/view.php?id=71961">Cavas</a></td>
 </tr>
 <tr class="odd">
 <td>Link: Website</td>
-<td><a href="https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/" target="_blank">Website</a></td>
+<td><a href="https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/">Website</a></td>
 </tr>
 <tr class="even">
 <td>Status</td>
@@ -1158,7 +1158,7 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 <li><label><input type="checkbox" checked="">Professor: Schedule evaluations in the pen-ultimate week (<a href="../../teaching/evaluations.html">evaluations</a>).</label></li>
 <li><label><input type="checkbox" checked="">Team Assistant: Order exam materials (Prüfungspapier, Mantelbögen).</label></li>
 <li><label><input type="checkbox" checked="">Professor (Team Assistant): Prepare the exams (Deadline: day of the exam), information is typically provided one month before the semester ends (E-Mail: “Prüferbestellung”). Use the <a href="../../teaching/exams.html#preparing-the-exam">exam checklist</a>.</label></li>
-<li><label><input type="checkbox" checked="">Scheine (<a href="https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/" target="_blank">Formular</a>), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen</label></li>
+<li><label><input type="checkbox" checked="">Scheine (<a href="https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/">Formular</a>), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen</label></li>
 </ul>
 </section>
 <section id="exam-grading-and-documentation" class="level2">
@@ -1181,7 +1181,7 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
 <li><label><input type="checkbox" checked="">Professor: Upon notification by the examination office (E-Mail: “Prüferbestellung”), create the repeat exam. Student registrations are available in FlexNow.</label></li>
 <li><label><input type="checkbox" checked="">Repeat relevant steps of <em>Exams and documentation</em> (step 4)</label></li>
 </ul>
-<p>Students can review their exams and grades in person (Einsichtnahme) on the dates set by the examination office (<a href="https://www.uni-bamberg.de/pruefungsamt/einsichtnahmen/" target="_blank">link</a>).</p>
+<p>Students can review their exams and grades in person (Einsichtnahme) on the dates set by the examination office (<a href="https://www.uni-bamberg.de/pruefungsamt/einsichtnahmen/">link</a>).</p>
 </section>
 </div>
 </div>
@@ -1360,7 +1360,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1374,6 +1374,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

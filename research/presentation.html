@@ -108,28 +108,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
-  background-image: none;
-}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -143,15 +121,26 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-resource.callout {
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
+div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
-div.callout-resource.callout-style-default > .callout-header {
+div.callout-objective.callout-style-default > .callout-header {
   background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
   background-image: none;
 }
 div.callout-confidential.callout {
@@ -163,6 +152,17 @@ div.callout-confidential.callout-style-default > .callout-header {
 div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
   content: '🔒';
+  background-image: none;
+}
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 </style>
@@ -1114,17 +1114,17 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Talk record:</strong> The canonical record for each talk is in the handbook’s <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a>.</li>
+<li><strong>Talk record:</strong> The canonical record for each talk is in the handbook’s <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib"><code>data/talks.bib</code></a>.</li>
 <li><strong>Upcoming talk announcements:</strong> Add to <a href="../news">news</a>.</li>
-<li><strong>Template:</strong> Start new slide projects from the <a href="https://github.com/fs-ise/quarto-template-presentation" target="_blank">FS-ISE Quarto presentation template</a>.</li>
-<li><strong>Slides:</strong> Presentations should eventually be stored in the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>; published slides are available from the <a href="talks.html" target="_blank">FS-ISE Talks site</a>.</li>
+<li><strong>Template:</strong> Start new slide projects from the <a href="https://github.com/fs-ise/quarto-template-presentation">FS-ISE Quarto presentation template</a>.</li>
+<li><strong>Slides:</strong> Presentations should eventually be stored in the <a href="https://github.com/fs-ise/talks">FS-ISE Talks repository</a>; published slides are available from the <a href="talks.html" target="_blank">FS-ISE Talks site</a>.</li>
 </ul>
 </div>
 </div>
 <section id="add-a-talk" class="level2">
 <h2 class="anchored" data-anchor-id="add-a-talk">Add a talk</h2>
 <ol type="1">
-<li><p>Add the talk to the handbook bibliography in <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib" target="_blank"><code>data/talks.bib</code></a> first.</p>
+<li><p>Add the talk to the handbook bibliography in <a href="https://github.com/fs-ise/handbook/blob/main/data/talks.bib"><code>data/talks.bib</code></a> first.</p>
 <p>Copy this BibTeX template and replace the placeholders and example values with the talk details. Remove <code>latitude</code> and <code>longitude</code> if you do not have coordinates.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bibtex code-with-copy"><code class="sourceCode bibtex"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">@misc</span>{<span class="ot">author_topic_year</span>,</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">author</span>       = {Last, First},</span>
@@ -1138,13 +1138,13 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  <span class="dt">latitude</span>     = {latitude},</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="dt">longitude</span>    = {longitude},</span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
-<li><p>From the root of the <a href="https://github.com/fs-ise/talks" target="_blank">FS-ISE Talks repository</a>, install the Copier template extension and create a project in a top-level <code>talks/</code> directory:</p>
+<li><p>From the root of the <a href="https://github.com/fs-ise/talks">FS-ISE Talks repository</a>, install the Copier template extension and create a project in a top-level <code>talks/</code> directory:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pipx</span> inject copier copier-template-extensions</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">copier</span> copy <span class="at">--trust</span> gh:fs-ise/quarto-template-presentation talks/YYYY_CONFNAME_TALKALIAS</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Name the directory <code>talks/YYYY_CONFNAME_TALKALIAS</code>, replacing the placeholders with the year, conference name, and talk alias. Add the slides to the generated project’s <code>presentation.qmd</code>, then commit the complete generated project, including its required extensions.</p></li>
 <li><p>After the slides are published, add a <code>slides_url</code> field to the talk’s entry in <code>data/talks.bib</code>, pointing to the published presentation URL:</p>
 <pre class="text"><code>slides_url = {https://fs-ise.github.io/talks/talks/YYYY_CONFNAME_TALKALIAS/},</code></pre>
-<p>Replace the placeholders with the talk’s directory name. The handbook uses this field to link to the slides from the <a href="https://fs-ise.github.io/handbook/research/talks/2026_12_14_advancing_literature_review_automation_through_api_based_searches_design_of_an_independent_emulator.html" target="_blank">talks overview</a>.</p></li>
+<p>Replace the placeholders with the talk’s directory name. The handbook uses this field to link to the slides from the <a href="https://fs-ise.github.io/handbook/research/talks/2026_12_14_advancing_literature_review_automation_through_api_based_searches_design_of_an_independent_emulator.html">talks overview</a>.</p></li>
 </ol>
 <p>The GitHub Pages workflow renders each <code>talks/&lt;name&gt;/presentation.qmd</code> and publishes it at the matching path.</p>
 </section>
@@ -1183,29 +1183,29 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>Record with <a href="https://fs-ise.github.io/workstation-setup/obs.html" target="_blank">OBS</a></li>
+<li>Record with <a href="https://fs-ise.github.io/workstation-setup/obs.html">OBS</a></li>
 <li>Adjust light</li>
 <li>Position camera directly in front of the screen</li>
 <li>Use a good microphone</li>
 <li>Control movement (sit on a stable chair)</li>
 <li>Test run</li>
 <li>When recording with multiple authors, make sure the recorded dimensions are identical (record on the same laptop)</li>
-<li>Edit recordings with <a href="https://fs-ise.github.io/workstation-setup/kdenlive.html" target="_blank">Kdenlive guide</a></li>
+<li>Edit recordings with <a href="https://fs-ise.github.io/workstation-setup/kdenlive.html">Kdenlive guide</a></li>
 </ul>
 </div>
 </div>
 <ul>
-<li><a href="https://aisel.aisnet.org/icis2023/aiinbus/aiinbus/2/" target="_blank">Example with pre-title-slide intro</a> <a href="https://aisel.aisnet.org/icis2025/isdesign/isdesign/17/" target="_blank">2</a></li>
+<li><a href="https://aisel.aisnet.org/icis2023/aiinbus/aiinbus/2/">Example with pre-title-slide intro</a> <a href="https://aisel.aisnet.org/icis2025/isdesign/isdesign/17/">2</a></li>
 </ul>
 </section>
 <section id="resources" class="level2">
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
-<li><a href="https://github.com/rafaelbailo/betterposter-latex-template" target="_blank">Better Poster LaTeX Template</a></li>
-<li><a href="https://www.janrecker.com/this-is-research-podcast/the-three-most-useless-slides-in-conference-presentations-4-september-2024/" target="_blank">Podcast: The three most useless slides in conference presentations</a></li>
-<li><a href="https://hci.rwth-aachen.de/presentation-guidelines" target="_blank">Presentation guidelines (RWTH Aachen)</a></li>
-<li><a href="https://homes.cs.washington.edu/~mernst/advice/giving-talk.html" target="_blank">Advice on giving talks (UW)</a></li>
-<li><a href="https://hsph.harvard.edu/research/health-communication/resources/strategies-for-clear-engaging-slides/" target="_blank">Strategies for clear, engaging slides (Harvard)</a></li>
+<li><a href="https://github.com/rafaelbailo/betterposter-latex-template">Better Poster LaTeX Template</a></li>
+<li><a href="https://www.janrecker.com/this-is-research-podcast/the-three-most-useless-slides-in-conference-presentations-4-september-2024/">Podcast: The three most useless slides in conference presentations</a></li>
+<li><a href="https://hci.rwth-aachen.de/presentation-guidelines">Presentation guidelines (RWTH Aachen)</a></li>
+<li><a href="https://homes.cs.washington.edu/~mernst/advice/giving-talk.html">Advice on giving talks (UW)</a></li>
+<li><a href="https://hsph.harvard.edu/research/health-communication/resources/strategies-for-clear-engaging-slides/">Strategies for clear, engaging slides (Harvard)</a></li>
 </ul>
 
 
@@ -1381,7 +1381,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1395,6 +1395,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

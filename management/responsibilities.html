@@ -73,17 +73,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
-  background-image: none;
-}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -117,6 +106,17 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
+  background-image: none;
+}
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 div.callout-confidential.callout {
@@ -1074,7 +1074,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <h2 class="anchored" data-anchor-id="all">All</h2>
 <ul>
 <li>Review <a href="../management/security.html">security</a></li>
-<li>Familiarize with and consider our <a href="../management/sop.html">standard operating principles (SOP)</a> (Using issues for tasks, along with the <a href="https://github.com/issues/assigned" target="_blank">overview of GitHub Issues</a>)</li>
+<li>Familiarize with and consider our <a href="../management/sop.html">standard operating principles (SOP)</a> (Using issues for tasks, along with the <a href="https://github.com/issues/assigned">overview of GitHub Issues</a>)</li>
 <li>Meet with Gerit on a regular basis, every 1-2 weeks. Create a recurring calendar item.</li>
 <li>To set a meeting, check the other’s calendar and send a calendar invitation via email</li>
 <li>Use the <a href="../management/statement.html#annual-cadence" target="_blank">planning sessions</a> to discuss and document objectives and key results (OKR) in your <a href="../management/agendas.html" target="_blank">agenda repository</a></li>
@@ -1089,7 +1089,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Our <a href="../management/agendas.html" target="_blank">agenda repositories</a> on GitHub are <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Aagenda" target="_blank">here</a>.</p>
+<p>Our <a href="../management/agendas.html" target="_blank">agenda repositories</a> on GitHub are <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Aagenda">here</a>.</p>
 </div>
 </div>
 <ul>
@@ -1159,7 +1159,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <li><p>Document working hours according to the applicable Frankfurt School procedure; see <a href="../management/compliance.html">Compliance</a>.</p></li>
 <li><p>Disclose potential conflicts of interest early. In particular, if your brother or sister is studying in one of our programs, inform the professor and team assistant immediately so tasks can be assigned accordingly.</p></li>
 <li><p>Upon completing the Bachelor or Master: notify our team assistant to prepare a new contract.</p></li>
-<li><p>Use the <a href="https://github.com/fs-ise/research-hub" target="_blank">research-hub</a> for knowledge management</p></li>
+<li><p>Use the <a href="https://github.com/fs-ise/research-hub">research-hub</a> for knowledge management</p></li>
 <li><p>Teaching: Contribute to <a href="../teaching/evaluations.html">evaluations</a>, <a href="../teaching/improvements.html">improvements</a> and <a href="../teaching/pedagogy.html">pedagogy</a> (e.g., by contributing to teaching materials, writing teaching cases/tips).</p></li>
 <li><p>Familiarize with the relevant handbook sections:</p>
 <ul>
@@ -1341,7 +1341,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1355,6 +1355,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

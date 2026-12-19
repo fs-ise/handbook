@@ -93,17 +93,6 @@ div.csl-indent {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
-  background-image: none;
-}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -113,17 +102,6 @@ div.callout-confidential.callout-style-default > .callout-header {
 div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
   content: '🔒';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
   background-image: none;
 }
 div.callout-objective.callout {
@@ -148,6 +126,28 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f14a' !important;
+  background-image: none;
+}
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1095,7 +1095,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <ol type="1">
 <li><strong>FAIR</strong>: Findable, Accessible, Interoperable, and Reusable</li>
 <li><strong>Secure</strong>: Protected from unauthorized access or loss</li>
-<li><strong>Organized</strong>: Clearly structured (see <a href="https://www.jstatsoft.org/article/view/v059i10" target="_blank">tidy data</a>) and documented for ease of use and understanding</li>
+<li><strong>Organized</strong>: Clearly structured (see <a href="https://www.jstatsoft.org/article/view/v059i10">tidy data</a>) and documented for ease of use and understanding</li>
 <li><strong>Reproducible</strong>: Ensuring that future researchers can validate results by using the same data</li>
 </ol>
 <p>Several principles should guide researchers in managing their data:</p>
@@ -1105,7 +1105,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <li><strong>Data Sharing and Accessibility</strong>: Share data in open-access repositories where possible to comply with funder requirements and maximize the impact of your research.</li>
 <li><strong>Data Archiving and Preservation</strong>: Safeguard data for long-term access and reuse by archiving it in trusted repositories.</li>
 </ul>
-<p>For further guidance, see the Science Europe guide on <a href="https://scienceeurope.org/our-priorities/research-data/research-data-management" target="_blank">Research Data Management</a>.</p>
+<p>For further guidance, see the Science Europe guide on <a href="https://scienceeurope.org/our-priorities/research-data/research-data-management">Research Data Management</a>.</p>
 </section>
 <section id="data-reuse" class="level2">
 <h2 class="anchored" data-anchor-id="data-reuse">Data reuse</h2>
@@ -1124,8 +1124,8 @@ Note
 </div>
 <p>Data repositories:</p>
 <ul>
-<li><a href="https://github.com/awesomedata/awesome-public-datasets" target="_blank">Awesome public datasets</a></li>
-<li><a href="https://snap.stanford.edu/data/" target="_blank">Stanford Large Network Dataset Collection</a></li>
+<li><a href="https://github.com/awesomedata/awesome-public-datasets">Awesome public datasets</a></li>
+<li><a href="https://snap.stanford.edu/data/">Stanford Large Network Dataset Collection</a></li>
 </ul>
 </section>
 <section id="data-management-process" class="level2">
@@ -1148,13 +1148,13 @@ Note
 <ul>
 <li>Store data in secure, backed-up locations during the project to protect against loss.</li>
 <li>Ensure that sensitive data is encrypted and access-controlled where necessary.</li>
-<li>Use platforms like <a href="https://help.osf.io/article/201-create-a-view-only-link-for-a-project" target="_blank">OSF</a> for project collaboration and version control.</li>
+<li>Use platforms like <a href="https://help.osf.io/article/201-create-a-view-only-link-for-a-project">OSF</a> for project collaboration and version control.</li>
 </ul></li>
 <li><strong>Data sharing and accessibility</strong>
 <ul>
-<li>Publish data in open-access repositories where possible to comply with funder and publisher requirements (e.g., via <a href="https://docs.github.com/de/repositories/archiving-a-github-repository/referencing-and-citing-content" target="_blank">GitHub</a> - <a href="https://zenodo.org/" target="_blank">Zenodo</a>).</li>
-<li>Add the <code>dataset</code> tag to the GitHub repository (see <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Adataset" target="_blank">overview</a>)</li>
-<li>Create anonymous or view-only links for peer review using tools like <a href="https://anonymous.4open.science/" target="_blank">Anonymous GitHub for peer review</a> or <a href="https://help.osf.io/article/201-create-a-view-only-link-for-a-project" target="_blank">OSF anonymous online datasets</a>.</li>
+<li>Publish data in open-access repositories where possible to comply with funder and publisher requirements (e.g., via <a href="https://docs.github.com/de/repositories/archiving-a-github-repository/referencing-and-citing-content">GitHub</a> - <a href="https://zenodo.org/">Zenodo</a>).</li>
+<li>Add the <code>dataset</code> tag to the GitHub repository (see <a href="https://github.com/orgs/fs-ise/repositories?q=topic%3Adataset">overview</a>)</li>
+<li>Create anonymous or view-only links for peer review using tools like <a href="https://anonymous.4open.science/">Anonymous GitHub for peer review</a> or <a href="https://help.osf.io/article/201-create-a-view-only-link-for-a-project">OSF anonymous online datasets</a>.</li>
 <li>Cite data appropriately in publications using DOIs or other identifiers.</li>
 </ul></li>
 <li><strong>Data archiving and preservation</strong>
@@ -1179,22 +1179,22 @@ Note
 <tr class="odd">
 <td><strong>German Research Foundation (DFG)</strong></td>
 <td>The DFG provides guidelines on project planning, application processes, and safeguarding data.</td>
-<td><a href="https://www.dfg.de/en/research_funding/programmes/infrastructure/lis/funding_opportunities/research_data/" target="_blank">DFG Guidelines on Research Data Management</a></td>
+<td><a href="https://www.dfg.de/en/research_funding/programmes/infrastructure/lis/funding_opportunities/research_data/">DFG Guidelines on Research Data Management</a></td>
 </tr>
 <tr class="even">
 <td><strong>European Union (Horizon 2020)</strong></td>
 <td>The EU requires a DMP and open data policies for projects funded under Horizon 2020.</td>
-<td><a href="https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf" target="_blank">Guidelines on Open Access to Scientific Publications and Research Data</a></td>
+<td><a href="https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf">Guidelines on Open Access to Scientific Publications and Research Data</a></td>
 </tr>
 <tr class="odd">
 <td><strong>National Science Foundation (NSF)</strong></td>
 <td>NSF project proposals must include a Data Management Plan to ensure data is appropriately archived and accessible.</td>
-<td><a href="https://www.nsf.gov/bfa/dias/policy/dmp.jsp" target="_blank">NSF Data Sharing Policy</a></td>
+<td><a href="https://www.nsf.gov/bfa/dias/policy/dmp.jsp">NSF Data Sharing Policy</a></td>
 </tr>
 <tr class="even">
 <td><strong>German Rectors’ Conference (HRK)</strong></td>
 <td>HRK offers detailed guidelines for university leaders on establishing robust research data management practices.</td>
-<td><a href="https://www.hrk.de/positionen/beschluss/detail/management-von-forschungsdaten-eine-zentrale-strategische-herausforderung-fuer-hochschulleitungen/" target="_blank">HRK Guidelines</a></td>
+<td><a href="https://www.hrk.de/positionen/beschluss/detail/management-von-forschungsdaten-eine-zentrale-strategische-herausforderung-fuer-hochschulleitungen/">HRK Guidelines</a></td>
 </tr>
 </tbody>
 </table>
@@ -1202,9 +1202,9 @@ Note
 <section id="additional-resources" class="level2">
 <h2 class="anchored" data-anchor-id="additional-resources">Additional resources</h2>
 <ul>
-<li><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525" target="_blank">Ten Simple Rules for Creating a Good Data Management Plan</a></li>
-<li><a href="https://anonymous.4open.science/" target="_blank">Anonymous GitHub for peer review</a></li>
-<li><a href="https://github.com/jtleek/datasharing" target="_blank">How to share data with a statistician</a></li>
+<li><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525">Ten Simple Rules for Creating a Good Data Management Plan</a></li>
+<li><a href="https://anonymous.4open.science/">Anonymous GitHub for peer review</a></li>
+<li><a href="https://github.com/jtleek/datasharing">How to share data with a statistician</a></li>
 </ul>
 
 
@@ -1385,7 +1385,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1399,6 +1399,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

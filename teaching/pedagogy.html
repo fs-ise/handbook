@@ -104,17 +104,15 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-checklist.callout {
+div.callout-self-service.callout {
   border-left-color: #198754;
 }
-div.callout-checklist.callout-style-default > .callout-header {
+div.callout-self-service.callout-style-default > .callout-header {
   background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 div.callout-confidential.callout {
@@ -128,6 +126,19 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -137,17 +148,6 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
-  background-image: none;
-}
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1091,7 +1091,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <p>This page summarizes pedagogical resources and evidence-based teaching strategies.</p>
 <section id="main-pedagogical-framework" class="level2">
 <h2 class="anchored" data-anchor-id="main-pedagogical-framework">Main Pedagogical Framework</h2>
-<p><a href="https://www.hul.uni-hamburg.de/selbstlernmaterialien.html#lehrpfad" target="_blank">Gestaltung von Hochschullehre</a>, <a href="https://www.hul.uni-hamburg.de/selbstlernmaterialien/action-design-pattern.html" target="_blank">Action Design Patterns</a></p>
+<p><a href="https://www.hul.uni-hamburg.de/selbstlernmaterialien.html#lehrpfad">Gestaltung von Hochschullehre</a>, <a href="https://www.hul.uni-hamburg.de/selbstlernmaterialien/action-design-pattern.html">Action Design Patterns</a></p>
 <p>Curriculum development according to <span class="citation" data-cites="ThomasEtAl2022">Thomas et al. (<a href="#ref-ThomasEtAl2022" role="doc-biblioref">2022</a>)</span>:</p>
 <ul>
 <li>Step 1 Problem Identification and General Needs Assessment</li>
@@ -1103,12 +1103,12 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </ul>
 <p>Rahmenempfehlungen WI</p>
 <ul>
-<li><a href="https://www.uni-regensburg.de/assets/wirtschaftswissenschaften/wi-pernul/empfehlung-wirtschaftsinformatik2017.pdf" target="_blank">v2017</a></li>
+<li><a href="https://www.uni-regensburg.de/assets/wirtschaftswissenschaften/wi-pernul/empfehlung-wirtschaftsinformatik2017.pdf">v2017</a></li>
 </ul>
 </section>
 <section id="evidence-based-practice" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-based-practice">Evidence-based practice</h2>
-<p><span class="citation" data-cites="Hattie2008">Hattie (<a href="#ref-Hattie2008" role="doc-biblioref">2008</a>)</span> aggregates evidence from over 800 meta-analyses on learning and teaching, offering a substantive knowledge base to guide our teaching efforts (<a href="https://inspirasifoundation.org/wp-content/uploads/2020/05/John-Hattie-Visible-Learning_-A-synthesis-of-over-800-meta-analyses-relating-to-achievement-2008.pdf" target="_blank">PDF</a>).</p>
+<p><span class="citation" data-cites="Hattie2008">Hattie (<a href="#ref-Hattie2008" role="doc-biblioref">2008</a>)</span> aggregates evidence from over 800 meta-analyses on learning and teaching, offering a substantive knowledge base to guide our teaching efforts (<a href="https://inspirasifoundation.org/wp-content/uploads/2020/05/John-Hattie-Visible-Learning_-A-synthesis-of-over-800-meta-analyses-relating-to-achievement-2008.pdf">PDF</a>).</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1135,12 +1135,12 @@ Note
 </ul>
 <p>Examples:</p>
 <ul>
-<li><a href="https://github.com/advanced-js/syllabus" target="_blank">NYU/JS</a></li>
-<li><a href="https://github.com/data-science-in-ed/Syllabus" target="_blank">NYU/Data science</a></li>
-<li><a href="https://github.com/NYU-CS9053/Syllabus" target="_blank">NYU/Java</a></li>
-<li><a href="https://github.com/cop3402spring19/syllabus" target="_blank">UCF/Systems software</a></li>
-<li><a href="https://github.com/HertieDataScience/SyllabusAndLectures" target="_blank">Hertie School of Governance Introduction to Collaborative Social Science Data Analysis</a></li>
-<li><a href="https://www.uni-bamberg.de/fileadmin/psi/www.psi/teaching/docs/introsp-syllabus-2021.html" target="_blank">Bamberg/PSI</a></li>
+<li><a href="https://github.com/advanced-js/syllabus">NYU/JS</a></li>
+<li><a href="https://github.com/data-science-in-ed/Syllabus">NYU/Data science</a></li>
+<li><a href="https://github.com/NYU-CS9053/Syllabus">NYU/Java</a></li>
+<li><a href="https://github.com/cop3402spring19/syllabus">UCF/Systems software</a></li>
+<li><a href="https://github.com/HertieDataScience/SyllabusAndLectures">Hertie School of Governance Introduction to Collaborative Social Science Data Analysis</a></li>
+<li><a href="https://www.uni-bamberg.de/fileadmin/psi/www.psi/teaching/docs/introsp-syllabus-2021.html">Bamberg/PSI</a></li>
 </ul>
 </section>
 <section id="rules-and-classroom-management" class="level2">
@@ -1154,8 +1154,8 @@ Note
 <section id="formative-feedback" class="level2">
 <h2 class="anchored" data-anchor-id="formative-feedback">Formative feedback</h2>
 <p>It is essential to collect formative feedback (“how well students are able to understand/follow the contents during the course”) and adapt accordingly (see Hattie 2009).</p>
-<p>We collect feedback using (embedded) <a href="https://rustpad.io/" target="_blank">Rustpads</a> for anonymous open questions, and <a href="https://docs.google.com/forms" target="_blank">Google Forms</a> for structured (anonymous) feedback. Another option is <a href="https://pingo.coactum.de/" target="_blank">Pingo</a>.</p>
-<p>These tools are preferred to paid solutions like <a href="https://www.mentimeter.com/" target="_blank">Mentimeter</a> or <a href="https://tweedback.de/" target="_blank">Tweedback</a>.</p>
+<p>We collect feedback using (embedded) <a href="https://rustpad.io/">Rustpads</a> for anonymous open questions, and <a href="https://docs.google.com/forms">Google Forms</a> for structured (anonymous) feedback. Another option is <a href="https://pingo.coactum.de/">Pingo</a>.</p>
+<p>These tools are preferred to paid solutions like <a href="https://www.mentimeter.com/">Mentimeter</a> or <a href="https://tweedback.de/">Tweedback</a>.</p>
 </section>
 <section id="general-student-feedback" class="level2">
 <h2 class="anchored" data-anchor-id="general-student-feedback">General student feedback</h2>
@@ -1165,7 +1165,7 @@ Note
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/workload_2024.png" class="img-fluid figure-img" target="_blank"></p>
+<p><img src="https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/workload_2024.png" class="img-fluid figure-img"></p>
 <figcaption>workload</figcaption>
 </figure>
 </div>
@@ -1173,26 +1173,26 @@ Note
 <section id="projects-and-publications" class="level2">
 <h2 class="anchored" data-anchor-id="projects-and-publications">Projects and Publications</h2>
 <ul>
-<li><a href="https://github.com/fs-ise/git-intro" target="_blank">git-intro</a></li>
-<li><a href="https://github.com/fs-ise/git-collaboration" target="_blank">git-collaboration</a></li>
-<li><a href="https://github.com/fs-ise/teapad" target="_blank">teapad</a></li>
+<li><a href="https://github.com/fs-ise/git-intro">git-intro</a></li>
+<li><a href="https://github.com/fs-ise/git-collaboration">git-collaboration</a></li>
+<li><a href="https://github.com/fs-ise/teapad">teapad</a></li>
 </ul>
 </section>
 <section id="resources" class="level2">
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <p><strong>Journals/Materials</strong></p>
 <ul>
-<li><a href="https://jise.org/archives.html" target="_blank">Journal of Information Systems Education</a></li>
-<li><a href="https://sigcse.org/" target="_blank">ACM SIG CSE - Computer Science Education</a></li>
-<li><a href="https://aisel.aisnet.org/cais/" target="_blank">CAIS - IS pedagogy and teaching case section</a></li>
-<li><a href="https://journals.sagepub.com/home/TTC" target="_blank">Journal of Information Technology Teaching Cases</a></li>
+<li><a href="https://jise.org/archives.html">Journal of Information Systems Education</a></li>
+<li><a href="https://sigcse.org/">ACM SIG CSE - Computer Science Education</a></li>
+<li><a href="https://aisel.aisnet.org/cais/">CAIS - IS pedagogy and teaching case section</a></li>
+<li><a href="https://journals.sagepub.com/home/TTC">Journal of Information Technology Teaching Cases</a></li>
 </ul>
 <p>See <a href="knowledge_management.html">knowledge management</a>.</p>
 <p><strong>Courses</strong></p>
 <ul>
-<li><a href="https://profilehreplus.de/seminare" target="_blank">ProfiLehre Seminarprogramm</a></li>
-<li><a href="https://hochschulforumdigitalisierung.de/" target="_blank">Hochschulforum Digitalisierung</a></li>
-<li><a href="https://bokcenter.harvard.edu/syllabus-design" target="_blank">Syllabus design</a></li>
+<li><a href="https://profilehreplus.de/seminare">ProfiLehre Seminarprogramm</a></li>
+<li><a href="https://hochschulforumdigitalisierung.de/">Hochschulforum Digitalisierung</a></li>
+<li><a href="https://bokcenter.harvard.edu/syllabus-design">Syllabus design</a></li>
 </ul>
 
 
@@ -1382,7 +1382,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1396,6 +1396,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

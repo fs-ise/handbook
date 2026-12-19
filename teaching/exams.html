@@ -132,6 +132,17 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -152,17 +163,6 @@ div.callout-resource.callout-style-default > .callout-header {
 div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
   content: '🔗';
-  background-image: none;
-}
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1113,7 +1113,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Directory: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/2056002?dir=/teaching/exams" target="_blank">Nextcloud/exams</a></p>
+<p>Directory: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/2056002?dir=/teaching/exams">Nextcloud/exams</a></p>
 <p><strong>Structure</strong>:</p>
 <pre class="text"><code>exams/
 ├── checklist.md
@@ -1144,7 +1144,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> exams</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li>Exam dates: <a href="mailto:pruefungsorganisation@fs.de" class="email">pruefungsorganisation@fs.de</a></li>
-<li>Exam weeks: See the <a href="https://www.frankfurt-school.de/en/students-alumni/international-office" target="_blank">International Office website</a>.</li>
+<li>Exam weeks: See the <a href="https://www.frankfurt-school.de/en/students-alumni/international-office">International Office website</a>.</li>
 <li>View examination dates in TimeEdit: Log in to TimeEdit as a staff member. Then either open <strong>All Room Bookings</strong> or use the <strong>Examination Schedule</strong> (set the date in the header and search for the relevant exam).</li>
 <li>Submit the exam as a PDF document at least two weeks before the examination date.</li>
 <li>Include sufficient space for students to provide their answers.</li>
@@ -1219,9 +1219,9 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="exato-upload" class="level2">
 <h2 class="anchored" data-anchor-id="exato-upload">Exato upload</h2>
 <ul>
-<li><a href="https://hub.exato-exam.de//" target="_blank">Exato hub</a> (in case of errors: open multiple times)</li>
-<li>Guide for uploading exam in Exato: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/2059746?dir=/teaching/exams&amp;editing=false&amp;openfile=true" target="_blank">instructions for PDF upload and problem set creation</a>.</li>
-<li><a href="https://frankfurtschool.instructure.com/courses/17364/pages/instructions-for-exatoexam-supported-paper-based-exam-with-digital-grading-2" target="_blank">Lecturer Guide</a></li>
+<li><a href="https://hub.exato-exam.de//">Exato hub</a> (in case of errors: open multiple times)</li>
+<li>Guide for uploading exam in Exato: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/2059746?dir=/teaching/exams&amp;editing=false&amp;openfile=true">instructions for PDF upload and problem set creation</a>.</li>
+<li><a href="https://frankfurtschool.instructure.com/courses/17364/pages/instructions-for-exatoexam-supported-paper-based-exam-with-digital-grading-2">Lecturer Guide</a></li>
 </ul>
 </section>
 <section id="grading" class="level2">
@@ -1231,7 +1231,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <li>Grading deadline: Three weeks (including the Christmas period), interpreted as 15 working days.</li>
 <li>Grading can be completed digitally or on paper.</li>
 <li>Group work graded in Canvas: Send an email to <a href="mailto:pruefungsorganisation@fs.de" class="email">pruefungsorganisation@fs.de</a>, asking the Examination Office to run the grade transfer.</li>
-<li>Check the grade distribution: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1728329?dir=/management/compliance&amp;openfile=true" target="_blank">Faculty manual</a>.</li>
+<li>Check the grade distribution: <a href="https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1728329?dir=/management/compliance&amp;openfile=true">Faculty manual</a>.</li>
 </ul>
 </section>
 <section id="review-and-solutions" class="level2">
@@ -1422,7 +1422,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1436,6 +1436,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

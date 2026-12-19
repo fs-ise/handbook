@@ -73,17 +73,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
-  background-image: none;
-}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -97,6 +86,17 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
+}
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
+}
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
+  background-image: none;
+}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -108,6 +108,17 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -117,17 +128,6 @@ div.callout-confidential.callout-style-default > .callout-header {
 div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
   content: '🔒';
-  background-image: none;
-}
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
   background-image: none;
 }
 </style>
@@ -1148,8 +1148,8 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 <h2 class="anchored" data-anchor-id="foundations">Foundations</h2>
 <p><strong>Productivity and collaboration</strong></p>
 <ul>
-<li><a href="https://www.typingclub.com/" target="_blank">TypingClub</a></li>
-<li><a href="https://blog.superhuman.com/keyboard-vs-mouse/" target="_blank">Using keyboard instead of mouse</a> (see <a href="https://keycombiner.com/" target="_blank">keyboard combiner</a> and shortcuts for <a href="https://www.buero-kaizen.de/windows-shortcuts/" target="_blank">windows</a>)
+<li><a href="https://www.typingclub.com/">TypingClub</a></li>
+<li><a href="https://blog.superhuman.com/keyboard-vs-mouse/">Using keyboard instead of mouse</a> (see <a href="https://keycombiner.com/">keyboard combiner</a> and shortcuts for <a href="https://www.buero-kaizen.de/windows-shortcuts/">windows</a>)
 <ul>
 <li>Press <code>s</code> in the handbook</li>
 <li>shortcuts to edit markdown files in github</li>
@@ -1160,9 +1160,9 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 </ul>
 <p><strong>Programming basics</strong></p>
 <ul>
-<li><a href="https://commonmark.org/help/tutorial/" target="_blank">Markdown</a></li>
-<li><a href="https://book.the-turing-way.org/reproducible-research/vcs" target="_blank">Version Control</a></li>
-<li><a href="https://learngitbranching.js.org/?locale=de_DE" target="_blank">Learn Git Branching</a></li>
+<li><a href="https://commonmark.org/help/tutorial/">Markdown</a></li>
+<li><a href="https://book.the-turing-way.org/reproducible-research/vcs">Version Control</a></li>
+<li><a href="https://learngitbranching.js.org/?locale=de_DE">Learn Git Branching</a></li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled" title="Workstation setup">
 <div class="callout-header d-flex align-content-center">
@@ -1179,17 +1179,17 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 </div>
 <p><strong>Programming: intermediate</strong></p>
 <ul>
-<li><a href="https://www.learnpython.org/" target="_blank">Learn Python</a> - Funding for certificates is available upon request.</li>
-<li><a href="https://www.netacad.com/courses/linux-unhatched?courseLang=en-US" target="_blank">Linux Unhatched</a> and <a href="https://training.linuxfoundation.org/training/introduction-to-linux/" target="_blank">LFS101</a> (English version available).</li>
-<li><a href="https://cs50.harvard.edu/x/2024/" target="_blank">CS50</a>.</li>
+<li><a href="https://www.learnpython.org/">Learn Python</a> - Funding for certificates is available upon request.</li>
+<li><a href="https://www.netacad.com/courses/linux-unhatched?courseLang=en-US">Linux Unhatched</a> and <a href="https://training.linuxfoundation.org/training/introduction-to-linux/">LFS101</a> (English version available).</li>
+<li><a href="https://cs50.harvard.edu/x/2024/">CS50</a>.</li>
 </ul>
 </section>
 <section id="research" class="level2">
 <h2 class="anchored" data-anchor-id="research">Research</h2>
 <ul>
-<li><a href="https://carpentries-lab.github.io/good-enough-practices/index.html" target="_blank">Best practices - research</a></li>
-<li><a href="https://book.the-turing-way.org/" target="_blank">The Turing Way</a></li>
-<li><a href="https://idis.digital/phd-course/" target="_blank">IDIS PhD Courses</a></li>
+<li><a href="https://carpentries-lab.github.io/good-enough-practices/index.html">Best practices - research</a></li>
+<li><a href="https://book.the-turing-way.org/">The Turing Way</a></li>
+<li><a href="https://idis.digital/phd-course/">IDIS PhD Courses</a></li>
 <li><a href="../research/writing_conceptual.html">Writing section</a>, including the book of Strunk and White</li>
 <li>TODO : create a page for producing high-quality research papers (e.g., figures, tables alignment, decimals, …, references - with examples)</li>
 </ul>
@@ -1198,18 +1198,18 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
 <h2 class="anchored" data-anchor-id="teaching">Teaching</h2>
 <p>The following external learning resources remain available where they fit the individual plan:</p>
 <ul>
-<li><a href="https://www.uni-bamberg.de/zhd/" target="_blank">Zertifikate des Zentrum für Hochschuldidaktik (ZHD)</a></li>
-<li><a href="https://www.fbzhl.fau.de/" target="_blank">Fortbildungszentrum Hochschullehre (FBZHL)</a></li>
-<li><a href="https://open.vhb.org/" target="_blank">Virtuelle Hochschule Bayern (vhb)</a></li>
+<li><a href="https://www.uni-bamberg.de/zhd/">Zertifikate des Zentrum für Hochschuldidaktik (ZHD)</a></li>
+<li><a href="https://www.fbzhl.fau.de/">Fortbildungszentrum Hochschullehre (FBZHL)</a></li>
+<li><a href="https://open.vhb.org/">Virtuelle Hochschule Bayern (vhb)</a></li>
 </ul>
 </section>
 <section id="networking" class="level2">
 <h2 class="anchored" data-anchor-id="networking">Networking</h2>
 <ul>
-<li><a href="https://www.uni-bamberg.de/trac/" target="_blank">Trimberg Research Academy (TRAc)</a></li>
-<li><a href="https://www.daad.de/de/" target="_blank">Deutscher Akademischer Austauschdienst (DAAD)</a></li>
-<li><a href="https://karpathy.github.io/2016/09/07/phd/" target="_blank">A Survival Guide to a PhD</a></li>
-<li><a href="https://www.uni-bamberg.de/gbwiss/foerderung/" target="_blank">Förderprogramme der Gleichstellungsbeauftragten Wissenschaft der Universität Bamberg</a></li>
+<li><a href="https://www.uni-bamberg.de/trac/">Trimberg Research Academy (TRAc)</a></li>
+<li><a href="https://www.daad.de/de/">Deutscher Akademischer Austauschdienst (DAAD)</a></li>
+<li><a href="https://karpathy.github.io/2016/09/07/phd/">A Survival Guide to a PhD</a></li>
+<li><a href="https://www.uni-bamberg.de/gbwiss/foerderung/">Förderprogramme der Gleichstellungsbeauftragten Wissenschaft der Universität Bamberg</a></li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled" title="TODO">
 <div class="callout-header d-flex align-content-center">
@@ -1398,7 +1398,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1412,6 +1412,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

@@ -73,6 +73,19 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -82,17 +95,6 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -117,17 +119,15 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
   content: '🛠️';
   background-image: none;
 }
-div.callout-checklist.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1086,7 +1086,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <p>Von [LEHRSTUHL] stellen wir Euch zwei Lehrveranstaltungen für Euren [SEMESTER]-Stundenplan vor: In dem Open Source Projekt der Wirtschaftsinformatik (WI-Projekt für Bachelorstudierende) lernt Ihr Programmieren mit Python. Außerdem lernt Ihr den Umgang mit Git und werdet Git-basierte Open Source Workflows und Entwicklungsumgebungen verstehen und verwenden. Dabei sollen im Rahmen eines bestehenden Open-Source-Projektes ausgewählte Funktionalitäten in kleinen Teams entwickelt und eingebracht werden. Die Teilprojekte werden in der ersten Einheit der Veranstaltung am <strong>[DATUM]</strong>, vorgestellt. Bitte meldet euch bei Interesse per E-Mail.</p>
 <p>Mehr Infos findet Ihr unter: [KURS-URL]</p>
 <p>Bring your passion, and let’s code together!</p>
-<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/CyQd-OXIl9R/" target="_blank">1</a>, <a href="https://www.instagram.com/informatik_unibamberg/p/DI3iAAvITII/?img_index=1" target="_blank">2</a></p>
+<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/CyQd-OXIl9R/">1</a>, <a href="https://www.instagram.com/informatik_unibamberg/p/DI3iAAvITII/?img_index=1">2</a></p>
 </div>
 </div>
 </div>
@@ -1106,7 +1106,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <p>Die erste Veranstaltung findet am <strong>[WOCHENTAG], [DATUM], statt (von [UHRZEIT] im Raum [RAUM])</strong>.</p>
 <p>Mehr Infos findet Ihr unter: 👉 [KURS-URL]</p>
 <p>Let’s explore the future of work together!</p>
-<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/DI3iAAvITII/?img_index=2" target="_blank">1</a></p>
+<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/DI3iAAvITII/?img_index=2">1</a></p>
 </div>
 </div>
 </div>
@@ -1127,7 +1127,7 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 <p>Die Termine finden an zwei Blockterminen statt: <strong>[WOCHENTAG], [DATUM 1] und [DATUM 2] von [UHRZEIT] im Raum [RAUM]</strong>.</p>
 <p>Mehr Infos zum Seminar findet Ihr [KURS-URL] 👈</p>
 <p>Share our excitement for literature reviews and join the seminar!</p>
-<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/CyRI7QLvxWB/" target="_blank">1</a></p>
+<p>Previous posts: <a href="https://www.instagram.com/informatik_unibamberg/p/CyRI7QLvxWB/">1</a></p>
 </div>
 </div>
 </div>
@@ -1136,11 +1136,11 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
 
 - TODO : link in dates to track
 - Preparation: print topics for theses (add new ones), summarize courses for the next semester
-- Update poster and have it printed ([link](https://github.com/fs-ise/handbook/tree/main/assets/docs/teaching-poster){target=_blank})
+- Update poster and have it printed ([link](https://github.com/fs-ise/handbook/tree/main/assets/docs/teaching-poster))
 
 ## Fachschaft: E-Mail Verteiler
 
-- [[FACHSCHAFT-VERTEILER]]([VERTEILER-URL]){target=_blank}
+- [[FACHSCHAFT-VERTEILER]]([VERTEILER-URL])
 
 ## Website
 
@@ -1327,7 +1327,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1341,6 +1341,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

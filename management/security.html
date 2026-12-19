@@ -84,17 +84,6 @@ div.callout-resource.callout-style-default .callout-icon::before, div.callout-re
   content: '🔗';
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
 div.callout-checklist.callout {
   border-left-color: #198754;
 }
@@ -108,6 +97,17 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-objective.callout {
   border-left-color: #0d6efd;
 }
@@ -119,15 +119,15 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 </style>
@@ -1083,7 +1083,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="backups" class="level2">
 <h2 class="anchored" data-anchor-id="backups">Backups</h2>
 <ul>
-<li>Regular backups on an external device, at least weekly (e.g., <a href="https://github.com/bit-team/backintime" target="_blank">Back-in-time</a> (Linux) or <a href="https://github.com/kopia/kopia?tab=readme-ov-file" target="_blank">Kopia</a>)</li>
+<li>Regular backups on an external device, at least weekly (e.g., <a href="https://github.com/bit-team/backintime">Back-in-time</a> (Linux) or <a href="https://github.com/kopia/kopia?tab=readme-ov-file">Kopia</a>)</li>
 <li>Share Git repositories on GitHub and with the team (publishing and distributing data across multiple devices is a useful measure against ransomware attacks)</li>
 <li>Test backups periodically to ensure data integrity and accessibility</li>
 <li><em>Optional: Create a plan for quick recovery after data loss</em></li>
@@ -1095,7 +1095,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <li>Use strong passwords</li>
 <li>Use different passwords for different accounts</li>
 <li>Understand phishing attacks targeting password theft</li>
-<li><em>Optional: Use a password manager (such as <a href="https://keepass.info/" target="_blank">KeePass</a>)</em></li>
+<li><em>Optional: Use a password manager (such as <a href="https://keepass.info/">KeePass</a>)</em></li>
 <li><em>Optional: Regularly change passwords, especially after suspected breaches</em></li>
 </ul>
 </section>
@@ -1105,9 +1105,9 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <li>Store sensitive data (such as grades) in directories with restricted access rights and do not postit online without consent</li>
 <li>Use a Nextcloud directory for sharing data (<strong>TODO</strong>: link description)</li>
 <li>Prefer end-to-end encrypted channels</li>
-<li>Be aware of <a href="https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Social-Engineering/social-engineering_node.html" target="_blank">phishing and social engineering attacks</a></li>
+<li>Be aware of <a href="https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Social-Engineering/social-engineering_node.html">phishing and social engineering attacks</a></li>
 <li><em>Optional: Classify confidential data in the handbook.</em></li>
-<li><em>Optional: <a href="https://www.uni-bamberg.de/its/dienstleistungen/iam/zertifikate/" target="_blank">Sign your E-Mails</a></em></li>
+<li><em>Optional: <a href="https://www.uni-bamberg.de/its/dienstleistungen/iam/zertifikate/">Sign your E-Mails</a></em></li>
 </ul>
 </section>
 <section id="authentication-and-access" class="level2">
@@ -1121,7 +1121,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="spam-or-abusive-language-in-open-github-repositories" class="level2">
 <h2 class="anchored" data-anchor-id="spam-or-abusive-language-in-open-github-repositories">Spam or abusive language in open GitHub repositories</h2>
 <ul>
-<li><em>Optional: See <a href="https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam" target="_blank">block or report users</a></em></li>
+<li><em>Optional: See <a href="https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam">block or report users</a></em></li>
 </ul>
 </section>
 <section id="travel" class="level2">
@@ -1145,10 +1145,10 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <section id="resources" class="level2">
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
-<li><a href="https://defendourmovements.org/5-tips-for-online-self-defense/" target="_blank">Digital Self Defense</a></li>
-<li><a href="https://www.digitale-gesellschaft.ch/ratgeber/en/" target="_blank">Ratgeber, Digitale Gesellschaft</a></li>
-<li><a href="https://github.com/Lissy93/personal-security-checklist/blob/HEAD/CHECKLIST.md" target="_blank">personal-security-checklist</a></li>
-<li><a href="https://scicomm-support.de/" target="_blank">Scicomm-Support</a> (Wir unterstützen und beraten Wissen­schaft­ler<em>innen und Wissen­schafts­kommu­ni­ka­tor</em>in­nen bei Angriffen und unsachlichen Konflikten in der Wissen­schafts­kommuni­kation.)</li>
+<li><a href="https://defendourmovements.org/5-tips-for-online-self-defense/">Digital Self Defense</a></li>
+<li><a href="https://www.digitale-gesellschaft.ch/ratgeber/en/">Ratgeber, Digitale Gesellschaft</a></li>
+<li><a href="https://github.com/Lissy93/personal-security-checklist/blob/HEAD/CHECKLIST.md">personal-security-checklist</a></li>
+<li><a href="https://scicomm-support.de/">Scicomm-Support</a> (Wir unterstützen und beraten Wissen­schaft­ler<em>innen und Wissen­schafts­kommu­ni­ka­tor</em>in­nen bei Angriffen und unsachlichen Konflikten in der Wissen­schafts­kommuni­kation.)</li>
 </ul>
 
 
@@ -1324,7 +1324,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/fs-ise\.github\.io\/handbook\/");
+        var filterRegex = new RegExp("^https?:\/\/fs-ise\.github\.io\/handbook\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1338,6 +1338,11 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
