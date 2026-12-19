@@ -58,13 +58,13 @@ def _resources_table(resources: List[Dict[str, Any]]) -> str:
         access = res.get("access") or []
 
         if link:
-            name_cell = f'[{name}]({link}){{target="_blank" rel="noopener"}}'
+            name_cell = f"[{name}]({link})"
         else:
             name_cell = name
 
         if access:
             access_cell = ", ".join(
-                [f"[{u}](https://github.com/{u}){{target=\"_blank\" rel=\"noopener\"}}" for u in access]
+                [f"[{u}](https://github.com/{u})" for u in access]
             )
         else:
             access_cell = "—"
@@ -137,7 +137,7 @@ def render_project_page(project: Dict[str, Any]) -> str:
     info_callout = f"""
 ::: {{.callout-note icon=false}}
 This page is auto-generated. The authoritative project metadata is stored in
-[`data/projects.yml`](https://github.com/fs-ise/handbook/tree/main/{L_PATH.as_posix()}){{target=_blank}}.
+[`data/projects.yml`](https://github.com/fs-ise/handbook/tree/main/{L_PATH.as_posix()}).
 :::
 """.strip()
 

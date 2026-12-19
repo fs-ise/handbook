@@ -15,7 +15,7 @@ Advantages of this workflow:
 
 - Separation of content and format.
 - Collaboration and versioning of text with Git.
-- Relying on active open-source projects such as the [CSL](https://citationstyles.org/){target=_blank} standard.
+- Relying on active open-source projects such as the [CSL](https://citationstyles.org/) standard.
 - Combined writing and comments in the same document.
 - Reproducibility across platforms.
 - Generating DOCX/TeX/PDF as output.
@@ -32,9 +32,9 @@ The paper template is based on the following underlying architectural principles
 ## Setup
 
 This section explains how to install the environment and build the paper.
-[Quarto](https://quarto.org/){target=_blank} is required to preview a paper project.
-[Copier](https://copier.readthedocs.io/){target=_blank} is required to create a project from the template.
-[Git](https://git-scm.com/){target=_blank}, [Docker](https://www.docker.com/){target=_blank}, and Make are recommended.
+[Quarto](https://quarto.org/) is required to preview a paper project.
+[Copier](https://copier.readthedocs.io/) is required to create a project from the template.
+[Git](https://git-scm.com/), [Docker](https://www.docker.com/), and Make are recommended.
 The following steps describe how to:
 
 1. Set up the repository (create a new one or contribute to an existing one),
@@ -68,7 +68,7 @@ This can be accomplished by using the code in comments at the beginning of the M
 
 ### Step 1: Set up the repository
 
-Start your manuscript development by using the [Quarto template](https://github.com/fs-ise/quarto-template-paper){target=_blank}.
+Start your manuscript development by using the [Quarto template](https://github.com/fs-ise/quarto-template-paper).
 This template provides a structured format for your initial drafts, helping to organize content efficiently.
 
 Option 1: Create a new repository
@@ -109,7 +109,7 @@ There are three ways to edit a paper:
 - No setup required.
 
 ::: {.callout-note title="Short illustration" collapse=true}
-![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-github.gif){target=_blank}
+![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-github.gif)
 :::
 
 #### Codespace edit
@@ -120,7 +120,7 @@ There are three ways to edit a paper:
 - No setup required.
 
 ::: {.callout-note title="Short illustration" collapse=true}
-![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-codespaces.gif){target=_blank}
+![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-codespaces.gif)
 :::
 
 #### Local edit
@@ -131,7 +131,7 @@ There are three ways to edit a paper:
 - Requires some setup.
 
 ::: {.callout-note title="Short illustration" collapse=true}
-![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-local.gif){target=_blank}
+![Illustration](https://raw.githubusercontent.com/fs-ise/handbook/main/assets/images/edit-paper-local.gif)
 :::
 
 ### Step 3: Build the paper
@@ -142,20 +142,20 @@ quarto preview
 # MANUALLY select templates for DOCX/TeX/PDF by updating the link at the beginning of the Makefile
 ```
 
-- Citation styles can be selected [here](https://github.com/citation-style-language/styles){target=_blank}.
-- Templates are available [here](https://github.com/fs-ise/templates){target=_blank}.
-- See [Pandoc journal templates](https://github.com/sachsmc/pandoc-journal-templates){target=_blank}.
+- Citation styles can be selected [here](https://github.com/citation-style-language/styles).
+- Templates are available [here](https://github.com/fs-ise/templates).
+- See [Pandoc journal templates](https://github.com/sachsmc/pandoc-journal-templates).
 
 ## Markdown hints {#markdown}
 
-Useful guides on Markdown are available online ([1](https://bookdown.org/yihui/rmarkdown/){target=_blank}, [2](https://bookdown.org/yihui/rmarkdown-cookbook/){target=_blank}).
+Useful guides on Markdown are available online ([1](https://bookdown.org/yihui/rmarkdown/), [2](https://bookdown.org/yihui/rmarkdown-cookbook/)).
 
 It is good practice to:
 
-- Begin **each sentence on a new line** to make the history more readable and to facilitate merging (see [semantic line breaks](https://sembr.org/){target=_blank}).
+- Begin **each sentence on a new line** to make the history more readable and to facilitate merging (see [semantic line breaks](https://sembr.org/)).
 
 Figures can be included as follows and referred to as `@fig:distribution`.
-Further information on [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/){target=_blank} is available online.
+Further information on [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is available online.
 
 ```Markdown
 ![Figure Caption](figures/figure.jpg){#fig:distribution width=300px}
@@ -172,7 +172,7 @@ Formulas can be included as follows:
 $$ P_i(x) = \sum_i a_i x^i $$ {#eq:eqn1}
 ```
 
-Tables can be created with [GridTables](https://pandoc.org/MANUAL.html#extension-grid_tables){target=_blank} (which is displayed in PDF and Word documents):
+Tables can be created with [GridTables](https://pandoc.org/MANUAL.html#extension-grid_tables) (which is displayed in PDF and Word documents):
 
 ```Markdown
 | fruit  | price  |
@@ -188,7 +188,7 @@ We show the findings in @tbl-findings.
 <!-- note: colons ":" below headings for alignment: left, center, ... -->
 ```
 
-See [Quarto tables](https://quarto.org/docs/authoring/tables.html){target=_blank} and [Markdown table editor](https://www.tablesgenerator.com/markdown_tables){target=_blank}.
+See [Quarto tables](https://quarto.org/docs/authoring/tables.html) and [Markdown table editor](https://www.tablesgenerator.com/markdown_tables).
 
 Footnotes:
 
@@ -220,11 +220,11 @@ Literature summaries for each paper are stored in Obsidian format in the `litera
 Citing allows us to make the results of others understandable and give proper recognition to the authors.
 There are two main reasons why we cite: firstly, to respect copyrighted works, and secondly, to adhere to the principles of good scientific practice by appropriately acknowledging the contributions of others.
 
-To lookup metadata, online tools exist: [BibGuru](https://app.bibguru.com/p/5b28865e-1e58-451b-a00f-cd0753e99c96){target=_blank} and [ISBN-lookup](https://openlibrary.org/api/books?bibkeys=ISBN:0393038912&format=json&jscmd=data){target=_blank}.
+To lookup metadata, online tools exist: [BibGuru](https://app.bibguru.com/p/5b28865e-1e58-451b-a00f-cd0753e99c96) and [ISBN-lookup](https://openlibrary.org/api/books?bibkeys=ISBN:0393038912&format=json&jscmd=data).
 
 The following examples use Markdown syntax (used by Pandoc converters and Quarto).
-The syntax is based on the [citation syntax](https://pandoc.org/MANUAL.html#citation-syntax){target=_blank} (see [CSL](https://citationstyles.org/){target=_blank}).
-Further information on the [citation syntax](https://pandoc.org/MANUAL.html#citation-syntax){target=_blank} is available in the Pandoc manual.
+The syntax is based on the [citation syntax](https://pandoc.org/MANUAL.html#citation-syntax) (see [CSL](https://citationstyles.org/)).
+Further information on the [citation syntax](https://pandoc.org/MANUAL.html#citation-syntax) is available in the Pandoc manual.
 
 To include citations:
 
@@ -304,11 +304,11 @@ The bibliography is stored as a BibTeX file (typically `references.bib`) and ver
 
 #### In-text citations{#citing}
 
-In-text citations can be parenthetical or narrative (see [APA style](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/parenthetical-versus-narrative){target=_blank}).
+In-text citations can be parenthetical or narrative (see [APA style](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/parenthetical-versus-narrative)).
 Word-for-word quotations (parenthetical or narrative) must be identified by quotation marks, and a page number must be given.
 Parenthetical citations tend to be preferred over narrative citations because they put more emphasis on the content, concepts, or findings instead of the authors.
 
-The following example illustrates the citation syntax of Markdown (or the Pandoc converters used by Quarto) ([link](https://pandoc.org/demo/example33/8.20-citation-syntax.html){target=_blank}).
+The following example illustrates the citation syntax of Markdown (or the Pandoc converters used by Quarto) ([link](https://pandoc.org/demo/example33/8.20-citation-syntax.html)).
 The unique IDs (e.g., ``SmithEtAl2006``) are used to link citations to the corresponding elements in the BibTeX file.
 
 ```Markdown
@@ -352,17 +352,17 @@ colrev-sync sync
 **Notes**
 
 - Groups of in-text citations should be sorted alphabetically (especially if a prefix is used), i.e., use `[e.g., @Bacharach1989; @Gregor2006a]` instead of `[e.g., @Gregor2006a; @Bacharach1989]`.
-- Add `{}` to protect cases when necessary (e.g., `{J}ab{R}ef`) because CSL styles that require title case will use an automatic title-case conversion ([1](https://citationstyles.org/authors/#/titles-in-sentence-and-title-case){target=_blank}).
-- To cite software, datasets, and other artifacts, [CiteAs](https://citeas.org/){target=_blank} is useful.
+- Add `{}` to protect cases when necessary (e.g., `{J}ab{R}ef`) because CSL styles that require title case will use an automatic title-case conversion ([1](https://citationstyles.org/authors/#/titles-in-sentence-and-title-case)).
+- To cite software, datasets, and other artifacts, [CiteAs](https://citeas.org/) is useful.
 - Journal fields: Some CSL styles require abbreviations.
-  Temporarily replace the journal field in the BibTeX file since CSL does not handle style-specific journal abbreviations ([1](https://citationstyles.org/authors/#/csl-limitations){target=_blank}).
-  JSON files containing journal abbreviations can be passed to Pandoc using the [citation-abbreviations](https://pandoc.org/MANUAL.html#option--citation-abbreviations){target=_blank} field.
+  Temporarily replace the journal field in the BibTeX file since CSL does not handle style-specific journal abbreviations ([1](https://citationstyles.org/authors/#/csl-limitations)).
+  JSON files containing journal abbreviations can be passed to Pandoc using the [citation-abbreviations](https://pandoc.org/MANUAL.html#option--citation-abbreviations) field.
 
 :::
 
 #### Bibliography{#bibliography}
 
-In a Markdown document, the bibliography (also known as the references section) is created automatically based on the BibTeX file and [CSL](https://citationstyles.org/){target=_blank} specified in the YAML header.
+In a Markdown document, the bibliography (also known as the references section) is created automatically based on the BibTeX file and [CSL](https://citationstyles.org/) specified in the YAML header.
 The `nocite` field can be used to add references that are cited in figures/tables but not in the text.
 
 ```Markdown
@@ -386,7 +386,7 @@ nocite: |
 
 ::: {.callout-note title="Word/Zotero" collapse=true}
 For `DOCX` formats, use a reference manager plugin (such as Zotero).
-The reference manager should support the standardized citation styles of [CSL](https://editor.citationstyles.org/about/){target=_blank}.
+The reference manager should support the standardized citation styles of [CSL](https://editor.citationstyles.org/about/).
 :::
 
 ### Conceptual illustrations and plots
@@ -397,7 +397,7 @@ For conceptual illustrations, PowerPoint is currently recommended.
 - For PDF submissions, extract it as PDF (vector graphic with embedded text).
 - For Word submissions, extract it as EMF (vector graphic with embedded text).
 
-To plot findings, the R package [ggplot2](https://ggplot2.tidyverse.org/){target=_blank} is recommended.
+To plot findings, the R package [ggplot2](https://ggplot2.tidyverse.org/) is recommended.
 ggplot2 is a powerful library and allows us to automatically update the figures when the findings change.
 
 ::: callout-note
@@ -405,8 +405,8 @@ It is possible to edit ggplot2 plots with LLMs (e.g., ChatGPT).
 :::
 
 ::: {.callout-note title="Quarto extensions" collapse=true}
-- Books: [Bookdown](https://bookdown.org/yihui/bookdown/){target=_blank} project.
-- Possible extensions (Lua filters): [bibexport](https://github.com/pandoc/lua-filters/tree/master/bibexport){target=_blank}, [abstract-to-meta](https://github.com/pandoc/lua-filters/tree/master/abstract-to-meta){target=_blank}, [spellcheck](https://github.com/pandoc/lua-filters/tree/master/spellcheck){target=_blank}, [wordcount](https://github.com/pandoc/lua-filters/tree/master/wordcount){target=_blank}.
+- Books: [Bookdown](https://bookdown.org/yihui/bookdown/) project.
+- Possible extensions (Lua filters): [bibexport](https://github.com/pandoc/lua-filters/tree/master/bibexport), [abstract-to-meta](https://github.com/pandoc/lua-filters/tree/master/abstract-to-meta), [spellcheck](https://github.com/pandoc/lua-filters/tree/master/spellcheck), [wordcount](https://github.com/pandoc/lua-filters/tree/master/wordcount).
 
 https://github.com/kapsner/authors-block
 https://github.com/jmgirard/embedpdf

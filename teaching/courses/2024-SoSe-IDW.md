@@ -17,8 +17,8 @@ Field               | Value
 Title               | {{< meta title >}}
 Semester            | {{< meta semester >}}
 Lecturer            | Gerit Wagner
-Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961){target="_blank"}
-Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/){target="_blank"}
+Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961)
+Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/)
 Status              | {{< meta status >}}
 Student Evaluations | {{< meta student_evaluations >}}
 Improvement Issue   | {{< meta improvement_issue >}}
@@ -59,7 +59,7 @@ Start: April (summer term), October (winter term)
 - [x] Professor: Schedule evaluations in the pen-ultimate week ([evaluations](/teaching/evaluations.html)).
 - [x] Team Assistant: Order exam materials (Prüfungspapier, Mantelbögen).
 - [x] Professor (Team Assistant): Prepare the exams (Deadline: day of the exam), information is typically provided one month before the semester ends (E-Mail: "Prüferbestellung"). Use the [exam checklist](/teaching/exams.html#preparing-the-exam).
-- [x] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/){target=_blank}), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
+- [x] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/)), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
 
 ## 4. Exam grading and documentation
 
@@ -81,6 +81,6 @@ Students have the possibility to repeat the exam in the following term (even if 
 - [x] Professor: Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.
 - [x] Repeat relevant steps of *Exams and documentation* (step 4) 
 
-Students can review their exams and grades in person (Einsichtnahme) on the dates set by the examination office ([link](https://www.uni-bamberg.de/pruefungsamt/einsichtnahmen/){target=_blank}).
+Students can review their exams and grades in person (Einsichtnahme) on the dates set by the examination office ([link](https://www.uni-bamberg.de/pruefungsamt/einsichtnahmen/)).
 
 :::

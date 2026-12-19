@@ -196,7 +196,7 @@ def build_qmd(talk: dict) -> str:
     # Materials list (for now, only slides)
     materials = []
     if slides_url:
-        materials.append(f"- [Slides]({slides_url}){{target=_blank}}")
+        materials.append(f"- [Slides]({slides_url})")
 
     # If there is a related paper, link to ../papers/{paper_key}.html
     if paper_key:

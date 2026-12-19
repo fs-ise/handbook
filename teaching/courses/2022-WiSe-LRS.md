@@ -17,8 +17,8 @@ Field               | Value
 Title               | {{< meta title >}}
 Semester            | {{< meta semester >}}
 Lecturer            | Gerit Wagner
-Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961){target="_blank"}
-Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/){target="_blank"}
+Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961)
+Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/)
 Status              | {{< meta status >}}
 Student Evaluations | {{< meta student_evaluations >}}
 Improvement Issue   | {{< meta improvement_issue >}}

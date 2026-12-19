@@ -17,8 +17,8 @@ Field               | Value
 Title               | {{< meta title >}}
 Semester            | {{< meta semester >}}
 Lecturer            | Gerit Wagner
-Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961){target="_blank"}
-Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/){target="_blank"}
+Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961)
+Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/)
 Status              | {{< meta status >}}
 Student Evaluations | {{< meta student_evaluations >}}
 Improvement Issue   | {{< meta improvement_issue >}}
@@ -40,7 +40,7 @@ Start: December (summer term), May (winter term)
 - [x] Professor: Announce seminar on the website for the next semester (without dates/rooms).
 - [x] Team Assistant: Create the course in FlexNow.
 - [x] Team Assistant: Update information in UnivIS (**add keywords „WI-Seminar“ and „WI-Seminare“**), check information on the website.
-- Note: If the course is mentioned on the website, it should automatically be announced in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284){target=_blank}
+- Note: If the course is mentioned on the website, it should automatically be announced in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284)
 
 Deadline: mid-May (summer term), December/January (winter term)
 
@@ -62,33 +62,33 @@ Start: April (summer term), October (winter term)
 
 - [x] Professor: Schedule evaluations in the pen-ultimate week ([evaluations](/teaching/evaluations.html)).
 - [x] Professor (Team Assistant): Prepare the presentation.
-- [x] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/){target=_blank}), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
+- [x] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/)), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
 
 ## 4. Grading and documentation
 
 Grading
 
 - [x] Create reminder for the deadline.
-- [x] Use the [grading scripts](https://github.com/fs-ise/handbook/tree/main/src/grading){target=_blank} to assign grades and prepare FlexNow import
+- [x] Use the [grading scripts](https://github.com/fs-ise/handbook/tree/main/src/grading) to assign grades and prepare FlexNow import
 - [x] Have failed exams reviewed by a second professor (?)
 
 Entering Grades into FlexNow
 
-- [x] Team Assistant: Enter grades in FlexNow (or create certificates if exam is not yet available in FlexNow ([script](https://github.com/fs-ise/handbook/tree/main/src/scheine){target=_blank})).
+- [x] Team Assistant: Enter grades in FlexNow (or create certificates if exam is not yet available in FlexNow ([script](https://github.com/fs-ise/handbook/tree/main/src/scheine))).
 
-    - [Login: FlexNow](https://fn2web.zuv.uni-bamberg.de/FN2AUTH/FN2AuthServlet?op=Login){target=_blank} - Lehrstuhlmodul - Prüfungsteilnehmer / zentral organisiert / Veranstaltung auswählen / Teilnehmer laden
+    - [Login: FlexNow](https://fn2web.zuv.uni-bamberg.de/FN2AUTH/FN2AuthServlet?op=Login) - Lehrstuhlmodul - Prüfungsteilnehmer / zentral organisiert / Veranstaltung auswählen / Teilnehmer laden
     - Formular zum Ändern einzelner Teilnehmer: Noten eingeben (Punkte müssen nicht eingegeben werden), speichern und weiter
     - Oder CSV: export (utf-8), add grades/points via vlookup, import (csv-format: semicolon, no quotes)
     - Im oberen Bereich: Teilnehmer laden, drucken, exportieren via LV-Semester:
-    "Noten endgültig freischalten und verbuchen" ([Nextcloud]({{< var nextcloud.grades >}}){target=_blank}). After the activation, changes can only be made through the examination office (wiai.pruefungen@uni-bamberg.de)
+    "Noten endgültig freischalten und verbuchen" ([Nextcloud]({{< var nextcloud.grades >}})). After the activation, changes can only be made through the examination office (wiai.pruefungen@uni-bamberg.de)
     - Only store grades as PDF (not as csv)?
     - Klausuren entsprechend der Reihenfolge im PDF sortieren.
 
-- Grades are archived at [Nextcloud]({{< var nextcloud.grades >}}){target=_blank}.
+- Grades are archived at [Nextcloud]({{< var nextcloud.grades >}}).
 
 Sending exams to the examination office
 
-- [x] Professor: Exams are sent to the examination office (in person): [Silke Nüßlein](https://univis.uni-bamberg.de/prg?search=persons&show=info&department=322130&fullname=Silke+Nue%C3%9Flein){target=_blank}, Kapuzinerstr. 25, 00.01
+- [x] Professor: Exams are sent to the examination office (in person): [Silke Nüßlein](https://univis.uni-bamberg.de/prg?search=persons&show=info&department=322130&fullname=Silke+Nue%C3%9Flein), Kapuzinerstr. 25, 00.01
 
 Documentation
 

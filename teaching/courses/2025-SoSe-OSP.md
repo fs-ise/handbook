@@ -17,8 +17,8 @@ Field               | Value
 Title               | {{< meta title >}}
 Semester            | {{< meta semester >}}
 Lecturer            | Gerit Wagner
-Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961){target="_blank"}
-Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/){target="_blank"}
+Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961)
+Link: Website       | [Website](https://www.uni-bamberg.de/digital-work/studium/bachelor/introduction-to-digital-work/)
 Status              | {{< meta status >}}
 Student Evaluations | {{< meta student_evaluations >}}
 Improvement Issue   | {{< meta improvement_issue >}}
@@ -62,7 +62,7 @@ Start: March (summer term), September (winter term)
 
 - [x] Team Assistant and Professor: Announce dates/rooms on the websites, add to calendar.
 - [x] IT department: Create the VC course, two weeks before the semester starts (automatically based on UnivIS).
-- [x] Professor: The project should be announced on [Instagram](https://www.instagram.com/informatik_unibamberg/){target=_blank} and in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284){target=_blank}
+- [x] Professor: The project should be announced on [Instagram](https://www.instagram.com/informatik_unibamberg/) and in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284)
 - [x] Professor: Create a reminder for the evaluations.
 - [x] Team Assistant: Add moderator and session dates in VC.
 - [x] Professor: Summarize the feedback from the last course and explain how it was addressed.
@@ -79,19 +79,19 @@ Start: April (summer term), October (winter term)
 - [x] Professor: Set the date for the code review session.
 - [x] Professor: Add the code review session to the [calendar](/index.html)
 - [x] Professor: Schedule evaluations in the pen-ultimate week ([evaluations](/teaching/evaluations.html)).
-- [ ] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/){target=_blank}), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
+- [ ] Scheine ([Formular](https://www.uni-bamberg.de/ism/studium/anmeldung-scheinklausur/)), Scheinklausur-anmeldungen bei Erstellung der Klausurbögen berücksichtigen
 
 ## 4. Grading and documentation
 
 Grading
 
 - [x] Create reminder for the deadline.
-- [x] Use the [grading scripts](https://github.com/fs-ise/handbook/tree/main/src/grading){target=_blank} to assign grades and prepare FlexNow import
+- [x] Use the [grading scripts](https://github.com/fs-ise/handbook/tree/main/src/grading) to assign grades and prepare FlexNow import
 
 Entering Grades into FlexNow
 
-- [x] Team Assistant: [Enter grades in FlexNow](/teaching/exams.html#entering-grades-in-flexnow) (or create certificates if exam is not yet available in FlexNow ([script](https://github.com/fs-ise/handbook/tree/main/src/scheine){target=_blank})).
-- [ ] Professor: Archive grades and presentation protocols (projects and seminars: digital is sufficient) at [Nextcloud]({{< var nextcloud.grades >}}){target=_blank}.
+- [x] Team Assistant: [Enter grades in FlexNow](/teaching/exams.html#entering-grades-in-flexnow) (or create certificates if exam is not yet available in FlexNow ([script](https://github.com/fs-ise/handbook/tree/main/src/scheine))).
+- [ ] Professor: Archive grades and presentation protocols (projects and seminars: digital is sufficient) at [Nextcloud]({{< var nextcloud.grades >}}).
 
 Documentation
 

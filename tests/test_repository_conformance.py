@@ -38,8 +38,7 @@ class RenderQmdTest(unittest.TestCase):
             rendered = output.read_text(encoding="utf-8")
 
         self.assertIn(
-            "| [fs-ise/example](https://github.com/fs-ise/example)"
-            '{target="_blank"} | materials |',
+            "| [fs-ise/example](https://github.com/fs-ise/example) | materials |",
             rendered,
         )
 

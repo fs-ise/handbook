@@ -18,7 +18,7 @@ Field               | Value
 Title               | {{< meta title >}}
 Semester            | {{< meta semester >}}
 Lecturer            | Gerit Wagner
-Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961){target="_blank"}
+Link: LMS           | [Cavas](https://vc.uni-bamberg.de/course/view.php?id=71961)
 Link: Website       | -
 Status              | {{< meta status >}}
 Student Evaluations | {{< meta student_evaluations >}}
@@ -31,9 +31,9 @@ Status of Revisions | {{< meta improvement_status >}}
 
 Track the course lifecycle using this checklist.
 
-> Offered as part of [IDIS](https://idis.digital/phd-course/){target=_blank}
+> Offered as part of [IDIS](https://idis.digital/phd-course/)
 > 
-> Website: [here](https://fs-ise.github.io/literature-review-seminar/2025_IDIS/){target=_blank}.
+> Website: [here](https://fs-ise.github.io/literature-review-seminar/2025_IDIS/).
 
 ## 1. Announce the seminar (4 months before)
  
@@ -54,7 +54,7 @@ At the end of the semester:
 
 - [x] Professor: Announce the seminar on the website for the next semester (without dates/rooms).
 - [x] Team Assistant: Update information in UnivIS (**add keywords „WI-Seminar“ and „WI-Seminare“**), check information on the website.
-- Note: If the course is mentioned on the website, it should automatically be in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284){target=_blank}
+- Note: If the course is mentioned on the website, it should automatically be in the [Fachschaft WIAI newsletter](https://vc.uni-bamberg.de/course/view.php?id=284)
 
 Deadline: mid-May (summer term), December/January (winter term)
 
@@ -64,7 +64,7 @@ Start: March (summer term), September (winter term)
 
 - [x] Team Assistant and Professor: Set dates and request lecture rooms.
 - [ ] ~~IT department: Create the VC course, two weeks before the semester starts (automatically based on UnivIS).~~
-- [ ] ~~Have the seminar announced on [Instagram](https://www.instagram.com/informatik_unibamberg/){target=_blank}~~
+- [ ] ~~Have the seminar announced on [Instagram](https://www.instagram.com/informatik_unibamberg/)~~
 - [ ] Professor: Create a reminder for the evaluations.
 - [ ] ~~Team Assistant: Add moderator and session dates in VC.~~
 - [ ] ~~Professor: Summarize the feedback from the last course and explain how it was addressed.~~

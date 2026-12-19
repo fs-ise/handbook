@@ -12,33 +12,45 @@ Goals: efficiency (clear principles, automation, git-based improvement cycle, sh
 
 |        | Course                       | Materials Repository                                                              |
 |--------|------------------------------|-----------------------------------------------------------------------------------|
-| ABD    | Analytics and Big Data       | [repository](https://github.com/fs-ise/analytics-and-big-data){target=_blank}     |
-| ITSEC  | IT Security Management       | [repository](https://github.com/fs-ise/it-security-management){target=_blank}     |
-| MLBD   | Machine Learning for Big Data | [repository](https://github.com/fs-ise/machine-learning-for-big-data){target=_blank} |
-| ITP    | Introduction to Programming  | [repository](https://github.com/fs-ise/introduction-to-programming){target=_blank} |
-| IDW    | Introduction to Digital Work | [repository](https://github.com/fs-ise/digital-work-lecture){target=_blank}       |
-| OSP    | Open Source Project          | [repository](https://github.com/fs-ise/open-source-project){target=_blank}        |
-| LRS    | Literature Review Seminar    | [repository](https://github.com/fs-ise/literature-review-seminar){target=_blank}  |
-| Theses | Theses                       | [repository](https://github.com/fs-ise/theses){target=_blank}                     |
+| ABD    | Analytics and Big Data       | [repository](https://github.com/fs-ise/analytics-and-big-data)     |
+| ITSEC  | IT Security Management       | [repository](https://github.com/fs-ise/it-security-management)     |
+| MLBD   | Machine Learning for Big Data | [repository](https://github.com/fs-ise/machine-learning-for-big-data) |
+| ITP    | Introduction to Programming  | [repository](https://github.com/fs-ise/introduction-to-programming) |
+| IDW    | Introduction to Digital Work | [repository](https://github.com/fs-ise/digital-work-lecture)       |
+| OSP    | Open Source Project          | [repository](https://github.com/fs-ise/open-source-project)        |
+| LRS    | Literature Review Seminar    | [repository](https://github.com/fs-ise/literature-review-seminar)  |
+| Theses | Theses                       | [repository](https://github.com/fs-ise/theses)                     |
 
 
 ## General setup principles
 
 Repository
 
-- We use [Quarto](https://quarto.org/){target=_blank} for teaching repositories.
+- We use [Quarto](https://quarto.org/) for teaching repositories.
 - Each course has a separate repository and page.
 - Each course is hosted publicly on GitHub.
 - Each course can be used locally and offline.
 - Shared materials may be extracted into a shared repository and included through git submodules and Quarto include commands.
 - Add branch protection rule for `main`: restrict deletions and block force pushes
-- Teaching contents are licensed under the [CC-BY license](https://creativecommons.org/licenses/by/4.0/deed.en){target=_blank} per default.
+- Teaching contents are licensed under the [CC-BY license](https://creativecommons.org/licenses/by/4.0/deed.en) per default.
+- External links open in a new window. Configure this once in `_quarto.yml` (replace `<repo>` with the repository name) instead of adding `{target=_blank}` to individual links:
+
+  ```yaml
+  format:
+    html:
+      link-external-newwindow: true
+      link-external-filter: '^https?:\/\/fs-ise\.github\.io\/<repo>\/'
+  ```
+
+  The filter is needed because all repositories are published under `fs-ise.github.io`; without it, links to other fs-ise sites are treated as internal and open in the same window.
+  Set the same keys for other HTML-based formats, such as `revealjs` slides.
+  Keep explicit `{target=_blank}` only on internal links that should open in a new window.
 - Zenodo/DOI
 
 Files and directories
 
 - Overview of related courses in the README.md file (see other courses [here](platforms_degree_programs_courses.html)).
-- A syllabus ([example](https://fs-ise.github.io/open-source-project/docs/syllabus.html){target=_blank})
+- A syllabus ([example](https://fs-ise.github.io/open-source-project/docs/syllabus.html))
 - Detailed teaching notes allow teaching assistants to replicate it quickly.
 - One slide-deck (optional notebook) per session (no multi-session slide decks)
 - Markers on the slides indicate where in-class exercises are used
@@ -65,7 +77,7 @@ Files and directories
 
 Commands
 
-- PDFs should be generated through `make pdfs` (a `make` -> `quarto render` -> `decktape` chain, as in [ABD](https://github.com/fs-ise/analytics-and-big-data){target=_blank}).
+- PDFs should be generated through `make pdfs` (a `make` -> `quarto render` -> `decktape` chain, as in [ABD](https://github.com/fs-ise/analytics-and-big-data)).
 - gh-actions: ...
 - links, spellchecking, pdf generation
 
@@ -86,13 +98,13 @@ Automated checks/report:
 ::: {.callout-note title="Potential extensions" collapse=true}
 - Surveys to collect feedback for individual sessions (Google Forms?)
 - Options to provide feedback should be linked on the first page.
-- Session pages. One page per teaching session, integrating video, slides, exercise materials, code/notebooks, quizzes, and follow-up resources. (see [example](https://slds-lmu.github.io/i2ml/chapters/03_supervised_classification/03-04-classification-logistic/){target=_blank})
-- Resource index. One cross-session page that makes all materials findable by topic, concept, method, or material type (see [example](https://harvard-iacs.github.io/2019-CS109A/pages/materials.html){target=_blank}).
+- Session pages. One page per teaching session, integrating video, slides, exercise materials, code/notebooks, quizzes, and follow-up resources. (see [example](https://slds-lmu.github.io/i2ml/chapters/03_supervised_classification/03-04-classification-logistic/))
+- Resource index. One cross-session page that makes all materials findable by topic, concept, method, or material type (see [example](https://harvard-iacs.github.io/2019-CS109A/pages/materials.html)).
 :::
 
 ## New repository
 
-Use teaching-repository-template to [create a new repository from the template](https://github.com/new?template_name=teaching-repository-template&template_owner=fs-ise){target=_blank}.
+Use teaching-repository-template to [create a new repository from the template](https://github.com/new?template_name=teaching-repository-template&template_owner=fs-ise).
 
 
 TODO:
@@ -114,7 +126,7 @@ TODO: also consolidate with https://github.com/fs-ise/quarto-template-presentati
 
 ### Publishing to GitHub pages
 
-See [tutorial](https://www.jtrive.com/posts/creating-gh-pages-blog-with-quarto/creating-gh-pages-blog-with-quarto.html){target=_blank}.
+See [tutorial](https://www.jtrive.com/posts/creating-gh-pages-blog-with-quarto/creating-gh-pages-blog-with-quarto.html).
 
 For `quarto publish gh-pages` : install quarto locally (otherwise, the ssh and git setup in the docker container requires detailed configuration).
 
@@ -132,7 +144,7 @@ Regenerate the report locally with:
 make repository-conformance
 ```
 
-The scheduled and manually triggered GitHub Actions workflow is defined in [update_repository_conformance.yml](https://github.com/fs-ise/handbook/actions/workflows/update_repository_conformance.yml){target=_blank}.
+The scheduled and manually triggered GitHub Actions workflow is defined in [update_repository_conformance.yml](https://github.com/fs-ise/handbook/actions/workflows/update_repository_conformance.yml).
 For branch-protection checks across repositories, the workflow can use `LABOT_PAT_TOKEN` when the default `GITHUB_TOKEN` is not sufficient.
 
 {{< include _generated/repository-conformance.qmd >}}
@@ -140,5 +152,5 @@ For branch-protection checks across repositories, the workflow can use `LABOT_PA
 
 ## Resources
 
-- [Example course landing page](https://evalf22.classes.andrewheiss.com/){target=_blank}.
-- [Example content page](https://evalf22.classes.andrewheiss.com/content/){target=_blank}.
+- [Example course landing page](https://evalf22.classes.andrewheiss.com/).
+- [Example content page](https://evalf22.classes.andrewheiss.com/content/).

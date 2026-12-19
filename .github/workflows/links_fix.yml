@@ -60,7 +60,7 @@ jobs:
 
       - name: Set branch name
         run: |
-          echo "BRANCH_NAME=link-fix-$(date '+%Y-%m-%d_%H-%M-%S')" >> $GITHUB_ENV
+          echo "BRANCH_NAME=lycheeignore-sort-$(date '+%Y-%m-%d_%H-%M-%S')" >> $GITHUB_ENV
 
       - name: Switch to branch
         run: git checkout -b ${{ env.BRANCH_NAME }}
@@ -68,7 +68,7 @@ jobs:
       - name: Remove stale broken links report
         run: rm -f broken_links.md
 
-      - name: Fix links
+      - name: Check internal links and sort .lycheeignore
         id: internal
         run: python src/link_fix.py
 
@@ -120,7 +120,7 @@ jobs:
       - name: Commit changes if any
         if: steps.changed.outputs.has_changes != '0'
         run: |
-          git commit -a -m 'Fix links'
+          git commit -a -m 'Sort .lycheeignore'
           git push --set-upstream origin ${{ env.BRANCH_NAME }}
 
       - name: Delete branch if no changes
@@ -134,6 +134,6 @@ jobs:
         with:
           source_branch: "${{ env.BRANCH_NAME }}"
           destination_branch: "main"
-          pr_title: "Fix links"
+          pr_title: "Sort .lycheeignore"
           pr_body: |
-            *Fixed links*
+            Sorted and deduplicated `.lycheeignore`.

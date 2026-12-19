@@ -102,7 +102,7 @@ def test_presentation_url_does_not_change_explicit_talk_page_slug() -> None:
     assert "target=\"_blank\"" in page
     assert "rel=\"noopener\"" in page
     assert ">Open presentation</a>" in page
-    assert f"- [Slides]({presentation_url}){{target=_blank}}" in page
+    assert f"- [Slides]({presentation_url})\n" in page
     assert "## Slides" in page
     assert "Slides coming soon" not in page
 
