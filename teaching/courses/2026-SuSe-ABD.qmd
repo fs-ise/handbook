@@ -4,7 +4,7 @@ title: "Analytics and Big Data"
 degree_program:
   - "Bachelor of Science"
 semester: "2026-SuSe"
-status: grading
+status: completed
 student_evaluations: ""
 improvement_issue: ""
 improvement_status: "N/A"
@@ -40,13 +40,14 @@ Track the course lifecycle using this checklist.
 
 ```{mermaid}
 flowchart LR
-    A[<a href="#announce">1. Announce the course</a><br/>4 months before] --> B[<a href="#prepare">2. Prepare the course</a><br/>1 month before]
-    B --> C[<a href="#offer">3. Offer the course</a>]
-    C --> D[<a href="#grade">4. Exam grading<br/>and documentation</a>]
-    D --> E[<a href="#repeat">5. Repeat exam</a><br/>following term]
+    A[<a href="#prepare">1. Prepare the course</a><br/><i>upcoming</i>] --> B[<a href="#offer">2. Offer the course</a><br/><i>in-progress</i>]
+    B --> C[<a href="#grade">3. Exam grading<br/>and documentation</a><br/><i>grading</i>]
+    C --> D([<i>completed</i>])
 ```
 
-## 1. Announce the course (4 months before) {#announce}
+## 1. Prepare the course {#prepare}
+
+### Announce the course (4 months before)
 
 Start: December (summer term), May (winter term)
 
@@ -55,7 +56,7 @@ Start: December (summer term), May (winter term)
 
 Deadline: mid-May (summer term), December/January (winter term)
 
-## 2. Prepare the course (1 month before) {#prepare}
+### Prepare the course (1 month before)
 
 Start: March (summer term), September (winter term)
 
@@ -79,7 +80,7 @@ Start: March (summer term), September (winter term)
 
 Deadline: April (summer term), October (winter term)
 
-## 3. Offer the course {#offer}
+## 2. Offer the course {#offer}
 
 Start: April (summer term), October (winter term)
 
@@ -88,7 +89,7 @@ Start: April (summer term), October (winter term)
 - [x] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
 - [x] Add exam dates to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
 
-## 4. Exam grading and documentation {#grade}
+## 3. Exam grading and documentation {#grade}
 
 Grading
 
@@ -97,24 +98,25 @@ Grading
 
 Documentation
 
-- [ ] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
-- [ ] Store evaluation reports in [Nextcloud]({{< var nextcloud.archive >}}){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
-- [ ] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
-- [ ] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
-- [ ] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
-- [ ] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-SuSe`).
+- [x] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
+- [x] Store evaluation reports in [Nextcloud]({{< var nextcloud.archive >}}){target=_blank}.
+  If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
+- [x] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs.
+  Include feedback from evaluations, issues, and surveys; omit identifying details.
+- [x] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+- [x] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
+- [x] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-SuSe`).
 
 Deadline: End of August (summer term), March (winter term)
 
 Students can review their exams and grades according to the applicable examination-office process.
 
-
-## 5. Repeat exam {#repeat}
+### Repeat exam (following term) {#repeat}
 
 Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.
 
 - [x] Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.
-- [x] Repeat relevant steps of *Exam grading and documentation* (step 4).
+- [x] Repeat relevant steps of *Exam grading and documentation* (step 3).
 
 Students can review their exams and grades according to the applicable examination-office process.
 

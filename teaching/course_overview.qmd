@@ -23,10 +23,12 @@ listing:
 %%| fig-align: center
 
 flowchart LR
-    Upcoming(["upcoming"]) --> InProgress(["in-progress"])
-    InProgress --> Grade(["grading"])
-    Grade --> Completed(["completed"])
+    A[1. Prepare the course<br/><i>upcoming</i>] --> B[2. Offer the course<br/><i>in-progress</i>]
+    B --> C[3. Exam grading<br/>and documentation<br/><i>grading</i>]
+    C --> D([<i>completed</i>])
 ```
+
+The `status` of an offering may only advance once the checklist items of the preceding phases are completed (validated by `python src/validate_courses.py`).
 :::
 
 ## Data and materials

@@ -38,6 +38,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -e . nbformat jupyter pandas matplotlib
 
+      - name: Validate course offerings
+        run: python src/validate_courses.py
+
       - name: Smoke test teaching reports
         run: quarto render teaching/teaching_load.qmd --execute
 

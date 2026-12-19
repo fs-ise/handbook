@@ -63,13 +63,14 @@ The professor is responsible for this checklist. Tasks assigned to other named t
 
 ```{mermaid}
 flowchart LR
-    A[<a href="#announce">1. Announce the course</a><br/>4 months before] --> B[<a href="#prepare">2. Prepare the course</a><br/>1 month before]
-    B --> C[<a href="#offer">3. Offer the course</a>]
-    C --> D[<a href="#grade">4. Exam grading<br/>and documentation</a>]
-    D --> E[<a href="#repeat">5. Repeat exam</a><br/>following term]
+    A[<a href="#prepare">1. Prepare the course</a><br/><i>upcoming</i>] --> B[<a href="#offer">2. Offer the course</a><br/><i>in-progress</i>]
+    B --> C[<a href="#grade">3. Exam grading<br/>and documentation</a><br/><i>grading</i>]
+    C --> D([<i>completed</i>])
 ```
 
-## 1. Announce the course (4 months before) {#announce}
+## 1. Prepare the course {#prepare}
+
+### Announce the course (4 months before)
 
 Start: December (summer term), May (winter term)
 
@@ -78,7 +79,7 @@ Start: December (summer term), May (winter term)
 
 Deadline: mid-May (summer term), December/January (winter term)
 
-## 2. Prepare the course (1 month before) {#prepare}
+### Prepare the course (1 month before)
 
 Start: March (summer term), September (winter term)
 
@@ -102,7 +103,7 @@ Start: March (summer term), September (winter term)
 
 Deadline: April (summer term), October (winter term)
 
-## 3. Offer the course {#offer}
+## 2. Offer the course {#offer}
 
 Start: April (summer term), October (winter term)
 
@@ -111,7 +112,7 @@ Start: April (summer term), October (winter term)
 - [ ] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
 - [ ] Add exam dates to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
 
-## 4. Exam grading and documentation {#grade}
+## 3. Exam grading and documentation {#grade}
 
 Grading
 
@@ -131,12 +132,12 @@ Deadline: End of August (summer term), March (winter term)
 
 Students can review their exams and grades according to the applicable examination-office process.
 
-## 5. Repeat exam {#repeat}
+### Repeat exam (following term) {#repeat}
 
 Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.
 
 - [ ] Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.
-- [ ] Repeat relevant steps of *Exam grading and documentation* (step 4).
+- [ ] Repeat relevant steps of *Exam grading and documentation* (step 3).
 
 Students can review their exams and grades according to the applicable examination-office process.
 
@@ -151,7 +152,7 @@ Students can review their exams and grades according to the applicable examinati
 
     ::: {.callout-note title="Seminar template" collapse=true}
 
-    ```Markdown {shortcodes=false}
+    ````Markdown {shortcodes=false}
     ---
     course_id: LRS
     title: The Literature Review Seminar
@@ -185,22 +186,33 @@ Students can review their exams and grades according to the applicable examinati
 
     ## Process
 
+    ::: {.checklist title="Course process checklist"}
+
     The professor is responsible for this checklist. Tasks assigned to other named teams or roles remain with them.
 
-    ## 1. Announce the course (4 months before)
+    ```{mermaid}
+    flowchart LR
+        A[<a href="#prepare">1. Prepare the seminar</a><br/><i>upcoming</i>] --> B[<a href="#offer">2. Offer the seminar</a><br/><i>in-progress</i>]
+        B --> C[<a href="#grade">3. Grading<br/>and documentation</a><br/><i>grading</i>]
+        C --> D([<i>completed</i>])
+    ```
+
+    ## 1. Prepare the seminar {#prepare}
+
+    ### Announce the seminar (4 months before)
 
     Start: December (summer term), May (winter term)
 
     - [ ] Canvas team: Create the course and share the link.
-    - [ ] Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)
+    - [ ] Carefully select rooms (Power supply, Harvard vs. Flat, Beamer)
 
     Deadline: mid-May (summer term), December/January (winter term)
 
-    ## 2. Prepare the course (1 month before)
+    ### Prepare the seminar (1 month before)
 
     Start: March (summer term), September (winter term)
 
-    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.
+    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first session.
 
     ### Canvas setup
 
@@ -209,7 +221,7 @@ Students can review their exams and grades according to the applicable examinati
     - [ ] In `Files`, create appropriate directories, such as `slides` and `notebooks`.
     - [ ] On `Home`, update the session overview.
     - [ ] On `Home`, review and update the lecturer profile and literature information.
-    - [ ] On `Home`, provide the examination information.
+    - [ ] On `Home`, provide the assessment information (seminar paper and presentation).
     - [ ] Prepare and organize the course materials and content in Canvas.
     - [ ] Configure assignments, groups and group sets, and rubrics where applicable.
     - [ ] Create a reminder to post the welcome message based on the course repository's `news.qmd`.
@@ -220,41 +232,49 @@ Students can review their exams and grades according to the applicable examinati
 
     Deadline: April (summer term), October (winter term)
 
-    ## 3. Offer the course
+    ## 2. Offer the seminar {#offer}
 
     Start: April (summer term), October (winter term)
 
-    - [ ] Prepare the exams. Use the [exam checklist](/teaching/exams.html#preparing-the-exam).
-    - [ ] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
-    - [ ] Add exam dates to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
+    - [ ] Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the [Scheduling guide](/teaching/scheduling.html).
+    - [ ] Set the deadline for seminar-paper and protocol submissions.
+    - [ ] Set the presentation dates.
+    - [ ] Add the confirmed presentation dates to your personal calendar; check that the events are available on your phone and in Teams.
+    - [ ] Add presentation dates to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
 
-    ## 4. Exam grading and documentation
+    ## 3. Grading and documentation {#grade}
 
     Grading
 
     - [ ] Create a reminder for the deadline.
-    - [ ] Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students
+    - [ ] Check whether to adjust the grades of narrowly failing submissions upwards and, if necessary, lower the passing threshold in favor of students
 
     Documentation
 
-    - [ ] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
+    - [ ] Archive the official grade record and presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
     - [ ] Store evaluation reports in [Nextcloud]({{< var nextcloud.archive >}}){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
     - [ ] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
-    - [ ] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Document improvements for future assessments (e.g., unclear instructions, scope, or timing) in `feedback.qmd`.
     - [ ] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
     - [ ] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`).
 
     Deadline: End of August (summer term), March (winter term)
 
-    Students can review their exams and grades according to the applicable examination-office process.
+    Students can review their grades according to the applicable examination-office process.
 
-    ```
+    ### Repeat exam (following term) {#repeat}
+
+    Not applicable for this course offering.
+
+    :::
+
+    ````
 
     :::
 
     ::: {.callout-note title="Project template" collapse=true}
 
-    ```Markdown {shortcodes=false}
+    ````Markdown {shortcodes=false}
     ---
     course_id: OSP
     title: Open-Source Projekt (WI-Projekt)
@@ -288,22 +308,33 @@ Students can review their exams and grades according to the applicable examinati
 
     ## Process
 
+    ::: {.checklist title="Course process checklist"}
+
     The professor is responsible for this checklist. Tasks assigned to other named teams or roles remain with them.
 
-    ## 1. Announce the course (4 months before)
+    ```{mermaid}
+    flowchart LR
+        A[<a href="#prepare">1. Prepare the project</a><br/><i>upcoming</i>] --> B[<a href="#offer">2. Offer the project</a><br/><i>in-progress</i>]
+        B --> C[<a href="#grade">3. Grading<br/>and documentation</a><br/><i>grading</i>]
+        C --> D([<i>completed</i>])
+    ```
+
+    ## 1. Prepare the project {#prepare}
+
+    ### Announce the project (4 months before)
 
     Start: December (summer term), May (winter term)
 
     - [ ] Canvas team: Create the course and share the link.
-    - [ ] Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)
+    - [ ] Carefully select rooms (Power supply, Harvard vs. Flat, Beamer)
 
     Deadline: mid-May (summer term), December/January (winter term)
 
-    ## 2. Prepare the course (1 month before)
+    ### Prepare the project (1 month before)
 
     Start: March (summer term), September (winter term)
 
-    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.
+    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first session.
 
     ### Canvas setup
 
@@ -312,7 +343,7 @@ Students can review their exams and grades according to the applicable examinati
     - [ ] In `Files`, create appropriate directories, such as `slides` and `notebooks`.
     - [ ] On `Home`, update the session overview.
     - [ ] On `Home`, review and update the lecturer profile and literature information.
-    - [ ] On `Home`, provide the examination information.
+    - [ ] On `Home`, provide the assessment information (pull requests and code review).
     - [ ] Prepare and organize the course materials and content in Canvas.
     - [ ] Configure assignments, groups and group sets, and rubrics where applicable.
     - [ ] Create a reminder to post the welcome message based on the course repository's `news.qmd`.
@@ -323,35 +354,44 @@ Students can review their exams and grades according to the applicable examinati
 
     Deadline: April (summer term), October (winter term)
 
-    ## 3. Offer the course
+    ## 2. Offer the project {#offer}
 
     Start: April (summer term), October (winter term)
 
-    - [ ] Prepare the exams. Use the [exam checklist](/teaching/exams.html#preparing-the-exam).
-    - [ ] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
-    - [ ] Add exam dates to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
+    - [ ] Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the [Scheduling guide](/teaching/scheduling.html).
+    - [ ] Set the deadline for pull-request evaluation.
+    - [ ] Set the date for the code review session.
+    - [ ] Add the confirmed code review session to your personal calendar; check that the event is available on your phone and in Teams.
+    - [ ] Add the code review session to the [calendar]({{< meta handbook.url >}}/tree/main/data/events.yaml)
 
-    ## 4. Exam grading and documentation
+    ## 3. Grading and documentation {#grade}
 
     Grading
 
     - [ ] Create a reminder for the deadline.
-    - [ ] Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students
+    - [ ] Check whether to adjust the grades of narrowly failing submissions upwards and, if necessary, lower the passing threshold in favor of students
 
     Documentation
 
-    - [ ] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
+    - [ ] Archive the official grade record and presentation protocols in [Nextcloud grades]({{< var nextcloud.grades >}}){target=_blank}.
     - [ ] Store evaluation reports in [Nextcloud]({{< var nextcloud.archive >}}){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
     - [ ] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
-    - [ ] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Document improvements for future assessments (e.g., unclear instructions, scope, or timing) in `feedback.qmd`.
     - [ ] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
     - [ ] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`).
 
     Deadline: End of August (summer term), March (winter term)
 
-    Students can review their exams and grades according to the applicable examination-office process.
+    Students can review their grades according to the applicable examination-office process.
 
-    ```
+    ### Repeat exam (following term) {#repeat}
+
+    Not applicable for this course offering.
+
+    :::
+
+    ````
+
     :::
 -->
 
