@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2a077eb14c75a14e8171e3a052781b5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ae57dbe9c5501a522f727a903f5938be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -95,15 +95,15 @@ div.callout-objective.callout-style-default .callout-icon::before, div.callout-o
   content: '🎯';
   background-image: none;
 }
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
   background-image: none;
 }
 div.callout-checklist.callout {
@@ -119,15 +119,15 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
+div.callout-self-service.callout {
+  border-left-color: #198754;
 }
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1086,23 +1086,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
     <div class="course-card__metadata"><span>2026-WiSe</span><span class="course-card__status course-card__status--in-progress">in-progress</span></div>
     <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/machine-learning-for-big-data/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2026-WiSe-MLBD.html">Admin overview <span aria-hidden="true">→</span></a></div>
   </div>
-</article><article class="course-card" data-course-card="" role="group" aria-label="Course 3: Analytics and Big Data">
-  <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
-  <div class="course-card__body">
-    <h3 class="course-card__title anchored">Analytics and Big Data</h3>
-    <p class="course-card__description">Explore scalable data analysis, statistical reasoning, and practical methods for turning large datasets into useful evidence and decisions.</p>
-    <div class="course-card__metadata"><span>2026-SuSe</span><span class="course-card__status course-card__status--grading">grading</span></div>
-    <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/analytics-and-big-data/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2026-SuSe-ABD.html">Admin overview <span aria-hidden="true">→</span></a></div>
-  </div>
-</article><article class="course-card" data-course-card="" role="group" aria-label="Course 4: IT Security Management">
-  <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
-  <div class="course-card__body">
-    <h3 class="course-card__title anchored">IT Security Management</h3>
-    <p class="course-card__description">Examine how organizations identify, assess, and manage information-security risks through governance, controls, and informed decision making.</p>
-    <div class="course-card__metadata"><span>2026-SuSe</span><span class="course-card__status course-card__status--grading">grading</span></div>
-    <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/it-security-management/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2026-SuSe-ITSEC.html">Admin overview <span aria-hidden="true">→</span></a></div>
-  </div>
-</article><article class="course-card" data-course-card="" role="group" aria-label="Course 5: Introduction to Programming">
+</article><article class="course-card" data-course-card="" role="group" aria-label="Course 3: Introduction to Programming">
   <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
   <div class="course-card__body">
     <h3 class="course-card__title anchored">Introduction to Programming</h3>
@@ -1110,7 +1094,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
     <div class="course-card__metadata"><span>2027-WiSe</span><span class="course-card__status course-card__status--upcoming">upcoming</span></div>
     <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/introduction-to-programming/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2027-WiSe-ITP.html">Admin overview <span aria-hidden="true">→</span></a></div>
   </div>
-</article><article class="course-card" data-course-card="" role="group" aria-label="Course 6: Analytics and Big Data">
+</article><article class="course-card" data-course-card="" role="group" aria-label="Course 4: Analytics and Big Data">
   <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
   <div class="course-card__body">
     <h3 class="course-card__title anchored">Analytics and Big Data</h3>
@@ -1118,13 +1102,29 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
     <div class="course-card__metadata"><span>2027-SuSe</span><span class="course-card__status course-card__status--upcoming">upcoming</span></div>
     <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/analytics-and-big-data/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2027-SuSe-ABD.html">Admin overview <span aria-hidden="true">→</span></a></div>
   </div>
-</article><article class="course-card" data-course-card="" role="group" aria-label="Course 7: IT Security Management">
+</article><article class="course-card" data-course-card="" role="group" aria-label="Course 5: IT Security Management">
   <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
   <div class="course-card__body">
     <h3 class="course-card__title anchored">IT Security Management</h3>
     <p class="course-card__description">Examine how organizations identify, assess, and manage information-security risks through governance, controls, and informed decision making.</p>
     <div class="course-card__metadata"><span>2027-SuSe</span><span class="course-card__status course-card__status--upcoming">upcoming</span></div>
     <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/it-security-management/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2027-SuSe-ITSEC.html">Admin overview <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="course-card" data-course-card="" role="group" aria-label="Course 6: Analytics and Big Data">
+  <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
+  <div class="course-card__body">
+    <h3 class="course-card__title anchored">Analytics and Big Data</h3>
+    <p class="course-card__description">Explore scalable data analysis, statistical reasoning, and practical methods for turning large datasets into useful evidence and decisions.</p>
+    <div class="course-card__metadata"><span>2026-SuSe</span><span class="course-card__status course-card__status--completed">completed</span></div>
+    <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/analytics-and-big-data/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2026-SuSe-ABD.html">Admin overview <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="course-card" data-course-card="" role="group" aria-label="Course 7: IT Security Management">
+  <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">
+  <div class="course-card__body">
+    <h3 class="course-card__title anchored">IT Security Management</h3>
+    <p class="course-card__description">Examine how organizations identify, assess, and manage information-security risks through governance, controls, and informed decision making.</p>
+    <div class="course-card__metadata"><span>2026-SuSe</span><span class="course-card__status course-card__status--completed">completed</span></div>
+    <div class="course-card__actions"><a class="course-card__action course-card__action--primary" href="https://fs-ise.github.io/it-security-management/" target="_blank" rel="noopener">Course page <span aria-hidden="true">→</span></a><a class="course-card__action course-card__action--secondary" href="../teaching/courses/2026-SuSe-ITSEC.html">Admin overview <span aria-hidden="true">→</span></a></div>
   </div>
 </article><article class="course-card" data-course-card="" role="group" aria-label="Course 8: Literature Review Seminar">
   <img class="course-card__image" src="../assets/images/course-placeholder.svg" alt="" loading="lazy" width="640" height="360">

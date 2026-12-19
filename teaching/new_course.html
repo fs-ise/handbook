@@ -78,7 +78,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2a077eb14c75a14e8171e3a052781b5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ae57dbe9c5501a522f727a903f5938be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -107,16 +107,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<meta name="mermaid-theme" content="neutral">
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <style>
-div.callout-self-service.callout {
-  border-left-color: #198754;
+div.callout-objective.callout {
+  border-left-color: #0d6efd;
 }
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-objective.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
+div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+  content: '🎯';
   background-image: none;
 }
 div.callout-resource.callout {
@@ -143,17 +147,6 @@ div.callout-checklist.callout-style-default .callout-icon::before, div.callout-c
   content: '\f14a' !important;
   background-image: none;
 }
-div.callout-objective.callout {
-  border-left-color: #0d6efd;
-}
-div.callout-objective.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
-}
-div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-  content: '🎯';
-  background-image: none;
-}
 div.callout-confidential.callout {
   border-left-color: #dc3545;
 }
@@ -163,6 +156,17 @@ div.callout-confidential.callout-style-default > .callout-header {
 div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
   content: '🔒';
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1170,84 +1174,85 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 <span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
 <span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>flowchart LR</span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    A[&lt;a href=<span class="ot">"</span><span class="st">#announce</span><span class="ot">"</span>&gt;<span class="fl">1.</span> Announce the course&lt;/a&gt;&lt;br/&gt;<span class="dv">4</span> months before] --&gt; B[&lt;a href=<span class="ot">"</span><span class="st">#prepare</span><span class="ot">"</span>&gt;<span class="fl">2.</span> Prepare the course&lt;/a&gt;&lt;br/&gt;<span class="dv">1</span> month before]</span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>    B --&gt; C[&lt;a href=<span class="ot">"</span><span class="st">#offer</span><span class="ot">"</span>&gt;<span class="fl">3.</span> Offer the course&lt;/a&gt;]</span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>    C --&gt; D[&lt;a href=<span class="ot">"</span><span class="st">#grade</span><span class="ot">"</span>&gt;<span class="fl">4.</span> Exam grading&lt;br/&gt;<span class="ot">and</span> documentation&lt;/a&gt;]</span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>    D --&gt; E[&lt;a href=<span class="ot">"</span><span class="st">#repeat</span><span class="ot">"</span>&gt;<span class="fl">5.</span> Repeat exam&lt;/a&gt;&lt;br/&gt;following term]</span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a><span class="fu">## 1. Announce the course (4 months before) {#announce}</span></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>Start: December (summer term), May (winter term)</span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Canvas team: Create the course and share the link.</span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)</span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>Deadline: mid-May (summer term), December/January (winter term)</span>
-<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2. Prepare the course (1 month before) {#prepare}</span></span>
-<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a>Start: March (summer term), September (winter term)</span>
-<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review <span class="in">`feedback.qmd`</span>, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.</span>
-<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a><span class="fu">### Canvas setup</span></span>
-<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review the syllabus and programme-specific Canvas elements.</span>
-<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Establish the Canvas course structure.</span>
-<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> In <span class="in">`Files`</span>, create appropriate directories, such as <span class="in">`slides`</span> and <span class="in">`notebooks`</span>.</span>
-<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, update the session overview.</span>
-<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, review and update the lecturer profile and literature information.</span>
-<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, provide the examination information.</span>
-<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Prepare and organize the course materials and content in Canvas.</span>
-<span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Configure assignments, groups and group sets, and rubrics where applicable.</span>
-<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Create a reminder to post the welcome message based on the course repository's <span class="in">`news.qmd`</span>.</span>
-<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review the complete course using Student View.</span>
-<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Ask TEL for a final link-validation and accessibility check when the course setup is complete.</span>
-<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Notify or involve TEL as required for publication.</span>
-<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Ensure that the Canvas course is published when it is ready for students.</span>
-<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a>Deadline: April (summer term), October (winter term)</span>
-<span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3. Offer the course {#offer}</span></span>
-<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a>Start: April (summer term), October (winter term)</span>
-<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the <span class="co">[</span><span class="ot">Scheduling guide</span><span class="co">](/teaching/scheduling.html)</span>.</span>
-<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Prepare the exams. Use the <span class="co">[</span><span class="ot">exam checklist</span><span class="co">](/teaching/exams.html#preparing-the-exam)</span>.</span>
-<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.</span>
-<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Add exam dates to the <span class="co">[</span><span class="ot">calendar</span><span class="co">]({{&lt; meta handbook.url &gt;}}/tree/main/data/events.yaml)</span></span>
-<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-90"><a href="#cb1-90" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4. Exam grading and documentation {#grade}</span></span>
-<span id="cb1-91"><a href="#cb1-91" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a>Grading</span>
-<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Create a reminder for the deadline.</span>
-<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students</span>
-<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a>Documentation</span>
-<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Archive the official grade record and, for seminars/projects, presentation protocols in <span class="co">[</span><span class="ot">Nextcloud grades</span><span class="co">]({{&lt; var nextcloud.grades &gt;}})</span>{target=_blank}.</span>
-<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Store evaluation reports in <span class="co">[</span><span class="ot">Nextcloud</span><span class="co">]({{&lt; var nextcloud.archive &gt;}})</span>{target=_blank}. If publication is permitted, add a de-identified PDF to <span class="in">`data/student_evaluations/`</span> and link it in this offering's <span class="in">`student_evaluations`</span> field (see <span class="co">[</span><span class="ot">evaluations</span><span class="co">](/teaching/evaluations.html)</span>).</span>
-<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Summarize feedback in the course repository's <span class="in">`feedback.qmd`</span>: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.</span>
-<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see <span class="co">[</span><span class="ot">exams</span><span class="co">](/teaching/exams.html)</span>).</span>
-<span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in <span class="in">`feedback.qmd`</span>, linking related issues or PRs where applicable.</span>
-<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., <span class="in">`2026-WiSe`</span>).</span>
-<span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a>Deadline: End of August (summer term), March (winter term)</span>
-<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
-<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a><span class="fu">## 5. Repeat exam {#repeat}</span></span>
-<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a>Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.</span>
-<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.</span>
-<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Repeat relevant steps of *Exam grading and documentation* (step 4).</span>
-<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-117"><a href="#cb1-117" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
-<span id="cb1-118"><a href="#cb1-118" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-119"><a href="#cb1-119" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    A[&lt;a href=<span class="ot">"</span><span class="st">#prepare</span><span class="ot">"</span>&gt;<span class="fl">1.</span> Prepare the course&lt;/a&gt;&lt;br/&gt;&lt;i&gt;upcoming&lt;/i&gt;] --&gt; B[&lt;a href=<span class="ot">"</span><span class="st">#offer</span><span class="ot">"</span>&gt;<span class="fl">2.</span> Offer the course&lt;/a&gt;&lt;br/&gt;&lt;i&gt;in-progress&lt;/i&gt;]</span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>    B --&gt; C[&lt;a href=<span class="ot">"</span><span class="st">#grade</span><span class="ot">"</span>&gt;<span class="fl">3.</span> Exam grading&lt;br/&gt;<span class="ot">and</span> documentation&lt;/a&gt;&lt;br/&gt;&lt;i&gt;grading&lt;/i&gt;]</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>    C --&gt; D([&lt;i&gt;completed&lt;/i&gt;])</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="fu">## 1. Prepare the course {#prepare}</span></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a><span class="fu">### Announce the course (4 months before)</span></span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>Start: December (summer term), May (winter term)</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Canvas team: Create the course and share the link.</span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>Deadline: mid-May (summer term), December/January (winter term)</span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a><span class="fu">### Prepare the course (1 month before)</span></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>Start: March (summer term), September (winter term)</span>
+<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review <span class="in">`feedback.qmd`</span>, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.</span>
+<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a><span class="fu">### Canvas setup</span></span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review the syllabus and programme-specific Canvas elements.</span>
+<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Establish the Canvas course structure.</span>
+<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> In <span class="in">`Files`</span>, create appropriate directories, such as <span class="in">`slides`</span> and <span class="in">`notebooks`</span>.</span>
+<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, update the session overview.</span>
+<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, review and update the lecturer profile and literature information.</span>
+<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> On <span class="in">`Home`</span>, provide the examination information.</span>
+<span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Prepare and organize the course materials and content in Canvas.</span>
+<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Configure assignments, groups and group sets, and rubrics where applicable.</span>
+<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Create a reminder to post the welcome message based on the course repository's <span class="in">`news.qmd`</span>.</span>
+<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Review the complete course using Student View.</span>
+<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Ask TEL for a final link-validation and accessibility check when the course setup is complete.</span>
+<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Notify or involve TEL as required for publication.</span>
+<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Ensure that the Canvas course is published when it is ready for students.</span>
+<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a>Deadline: April (summer term), October (winter term)</span>
+<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2. Offer the course {#offer}</span></span>
+<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a>Start: April (summer term), October (winter term)</span>
+<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the <span class="co">[</span><span class="ot">Scheduling guide</span><span class="co">](/teaching/scheduling.html)</span>.</span>
+<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Prepare the exams. Use the <span class="co">[</span><span class="ot">exam checklist</span><span class="co">](/teaching/exams.html#preparing-the-exam)</span>.</span>
+<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.</span>
+<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Add exam dates to the <span class="co">[</span><span class="ot">calendar</span><span class="co">]({{&lt; meta handbook.url &gt;}}/tree/main/data/events.yaml)</span></span>
+<span id="cb1-90"><a href="#cb1-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-91"><a href="#cb1-91" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3. Exam grading and documentation {#grade}</span></span>
+<span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a>Grading</span>
+<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Create a reminder for the deadline.</span>
+<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students</span>
+<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a>Documentation</span>
+<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Archive the official grade record and, for seminars/projects, presentation protocols in <span class="co">[</span><span class="ot">Nextcloud grades</span><span class="co">]({{&lt; var nextcloud.grades &gt;}})</span>{target=_blank}.</span>
+<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Store evaluation reports in <span class="co">[</span><span class="ot">Nextcloud</span><span class="co">]({{&lt; var nextcloud.archive &gt;}})</span>{target=_blank}. If publication is permitted, add a de-identified PDF to <span class="in">`data/student_evaluations/`</span> and link it in this offering's <span class="in">`student_evaluations`</span> field (see <span class="co">[</span><span class="ot">evaluations</span><span class="co">](/teaching/evaluations.html)</span>).</span>
+<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Summarize feedback in the course repository's <span class="in">`feedback.qmd`</span>: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.</span>
+<span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see <span class="co">[</span><span class="ot">exams</span><span class="co">](/teaching/exams.html)</span>).</span>
+<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in <span class="in">`feedback.qmd`</span>, linking related issues or PRs where applicable.</span>
+<span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., <span class="in">`2026-WiSe`</span>).</span>
+<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a>Deadline: End of August (summer term), March (winter term)</span>
+<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
+<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a><span class="fu">### Repeat exam (following term) {#repeat}</span></span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a>Students have the possibility to repeat the exam in the following term (even if the lecture is not offered again). Registration for students in FlexNow is created by the examination office.</span>
+<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Upon notification by the examination office (E-Mail: "Prüferbestellung"), create the repeat exam. Student registrations are available in FlexNow.</span>
+<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="va">[ ]</span> Repeat relevant steps of *Exam grading and documentation* (step 3).</span>
+<span id="cb1-117"><a href="#cb1-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-118"><a href="#cb1-118" aria-hidden="true" tabindex="-1"></a>Students can review their exams and grades according to the applicable examination-office process.</span>
+<span id="cb1-119"><a href="#cb1-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-120"><a href="#cb1-120" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div>
@@ -1256,7 +1261,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
     ::: {.callout-note title="Seminar template" collapse=true}
 
-    ```Markdown {shortcodes=false}
+    ````Markdown {shortcodes=false}
     ---
     course_id: LRS
     title: The Literature Review Seminar
@@ -1290,22 +1295,47 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
     ## Process
 
+    ::: {.checklist title="Course process checklist"}
+
     The professor is responsible for this checklist. Tasks assigned to other named teams or roles remain with them.
 
-    ## 1. Announce the course (4 months before)
+
+::::::{.cell layout-align="default"}
+
+:::::{.cell-output-display}
+
+::::{}
+`<figure class=''>`{=html}
+
+:::{}
+
+<pre class="mermaid mermaid-js">    flowchart LR
+        A[&lt;a href=&quot;#prepare&quot;&gt;1. Prepare the seminar&lt;/a&gt;&lt;br/&gt;&lt;i&gt;upcoming&lt;/i&gt;] --&gt; B[&lt;a href=&quot;#offer&quot;&gt;2. Offer the seminar&lt;/a&gt;&lt;br/&gt;&lt;i&gt;in-progress&lt;/i&gt;]
+        B --&gt; C[&lt;a href=&quot;#grade&quot;&gt;3. Grading&lt;br/&gt;and documentation&lt;/a&gt;&lt;br/&gt;&lt;i&gt;grading&lt;/i&gt;]
+        C --&gt; D([&lt;i&gt;completed&lt;/i&gt;])
+</pre>
+:::
+`</figure>`{=html}
+::::
+:::::
+::::::
+
+    ## 1. Prepare the seminar {#prepare}
+
+    ### Announce the seminar (4 months before)
 
     Start: December (summer term), May (winter term)
 
     - [ ] Canvas team: Create the course and share the link.
-    - [ ] Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)
+    - [ ] Carefully select rooms (Power supply, Harvard vs. Flat, Beamer)
 
     Deadline: mid-May (summer term), December/January (winter term)
 
-    ## 2. Prepare the course (1 month before)
+    ### Prepare the seminar (1 month before)
 
     Start: March (summer term), September (winter term)
 
-    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.
+    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first session.
 
     ### Canvas setup
 
@@ -1314,7 +1344,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
     - [ ] In `Files`, create appropriate directories, such as `slides` and `notebooks`.
     - [ ] On `Home`, update the session overview.
     - [ ] On `Home`, review and update the lecturer profile and literature information.
-    - [ ] On `Home`, provide the examination information.
+    - [ ] On `Home`, provide the assessment information (seminar paper and presentation).
     - [ ] Prepare and organize the course materials and content in Canvas.
     - [ ] Configure assignments, groups and group sets, and rubrics where applicable.
     - [ ] Create a reminder to post the welcome message based on the course repository's `news.qmd`.
@@ -1325,41 +1355,49 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
     Deadline: April (summer term), October (winter term)
 
-    ## 3. Offer the course
+    ## 2. Offer the seminar {#offer}
 
     Start: April (summer term), October (winter term)
 
-    - [ ] Prepare the exams. Use the [exam checklist](/teaching/exams.html#preparing-the-exam).
-    - [ ] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
-    - [ ] Add exam dates to the [calendar](https://github.com/fs-ise/handbook/tree/main/data/events.yaml)
+    - [ ] Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the [Scheduling guide](/teaching/scheduling.html).
+    - [ ] Set the deadline for seminar-paper and protocol submissions.
+    - [ ] Set the presentation dates.
+    - [ ] Add the confirmed presentation dates to your personal calendar; check that the events are available on your phone and in Teams.
+    - [ ] Add presentation dates to the [calendar](https://github.com/fs-ise/handbook/tree/main/data/events.yaml)
 
-    ## 4. Exam grading and documentation
+    ## 3. Grading and documentation {#grade}
 
     Grading
 
     - [ ] Create a reminder for the deadline.
-    - [ ] Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students
+    - [ ] Check whether to adjust the grades of narrowly failing submissions upwards and, if necessary, lower the passing threshold in favor of students
 
     Documentation
 
-    - [ ] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
+    - [ ] Archive the official grade record and presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
     - [ ] Store evaluation reports in [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/62?dir=/management/archive){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
     - [ ] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
-    - [ ] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Document improvements for future assessments (e.g., unclear instructions, scope, or timing) in `feedback.qmd`.
     - [ ] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
     - [ ] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`).
 
     Deadline: End of August (summer term), March (winter term)
 
-    Students can review their exams and grades according to the applicable examination-office process.
+    Students can review their grades according to the applicable examination-office process.
 
-    ```
+    ### Repeat exam (following term) {#repeat}
+
+    Not applicable for this course offering.
+
+    :::
+
+    ````
 
     :::
 
     ::: {.callout-note title="Project template" collapse=true}
 
-    ```Markdown {shortcodes=false}
+    ````Markdown {shortcodes=false}
     ---
     course_id: OSP
     title: Open-Source Projekt (WI-Projekt)
@@ -1393,22 +1431,47 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
     ## Process
 
+    ::: {.checklist title="Course process checklist"}
+
     The professor is responsible for this checklist. Tasks assigned to other named teams or roles remain with them.
 
-    ## 1. Announce the course (4 months before)
+
+::::::{.cell layout-align="default"}
+
+:::::{.cell-output-display}
+
+::::{}
+`<figure class=''>`{=html}
+
+:::{}
+
+<pre class="mermaid mermaid-js">    flowchart LR
+        A[&lt;a href=&quot;#prepare&quot;&gt;1. Prepare the project&lt;/a&gt;&lt;br/&gt;&lt;i&gt;upcoming&lt;/i&gt;] --&gt; B[&lt;a href=&quot;#offer&quot;&gt;2. Offer the project&lt;/a&gt;&lt;br/&gt;&lt;i&gt;in-progress&lt;/i&gt;]
+        B --&gt; C[&lt;a href=&quot;#grade&quot;&gt;3. Grading&lt;br/&gt;and documentation&lt;/a&gt;&lt;br/&gt;&lt;i&gt;grading&lt;/i&gt;]
+        C --&gt; D([&lt;i&gt;completed&lt;/i&gt;])
+</pre>
+:::
+`</figure>`{=html}
+::::
+:::::
+::::::
+
+    ## 1. Prepare the project {#prepare}
+
+    ### Announce the project (4 months before)
 
     Start: December (summer term), May (winter term)
 
     - [ ] Canvas team: Create the course and share the link.
-    - [ ] Carefully select lecture rooms (Power supply, Harvard vs. Flat, Beamer)
+    - [ ] Carefully select rooms (Power supply, Harvard vs. Flat, Beamer)
 
     Deadline: mid-May (summer term), December/January (winter term)
 
-    ## 2. Prepare the course (1 month before)
+    ### Prepare the project (1 month before)
 
     Start: March (summer term), September (winter term)
 
-    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first lecture.
+    - [ ] Review `feedback.qmd`, add feedback from issues, student evaluations, and surveys, document how the feedback was addressed, and mention the addressed feedback in the first session.
 
     ### Canvas setup
 
@@ -1417,7 +1480,7 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
     - [ ] In `Files`, create appropriate directories, such as `slides` and `notebooks`.
     - [ ] On `Home`, update the session overview.
     - [ ] On `Home`, review and update the lecturer profile and literature information.
-    - [ ] On `Home`, provide the examination information.
+    - [ ] On `Home`, provide the assessment information (pull requests and code review).
     - [ ] Prepare and organize the course materials and content in Canvas.
     - [ ] Configure assignments, groups and group sets, and rubrics where applicable.
     - [ ] Create a reminder to post the welcome message based on the course repository's `news.qmd`.
@@ -1428,35 +1491,44 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
 
     Deadline: April (summer term), October (winter term)
 
-    ## 3. Offer the course
+    ## 2. Offer the project {#offer}
 
     Start: April (summer term), October (winter term)
 
-    - [ ] Prepare the exams. Use the [exam checklist](/teaching/exams.html#preparing-the-exam).
-    - [ ] Add the confirmed exam date and time to your personal calendar; check that the event is available on your phone and in Teams.
-    - [ ] Add exam dates to the [calendar](https://github.com/fs-ise/handbook/tree/main/data/events.yaml)
+    - [ ] Complete the availability survey when invited by the scheduling team (usually via TimeEdit or Google Forms); see the [Scheduling guide](/teaching/scheduling.html).
+    - [ ] Set the deadline for pull-request evaluation.
+    - [ ] Set the date for the code review session.
+    - [ ] Add the confirmed code review session to your personal calendar; check that the event is available on your phone and in Teams.
+    - [ ] Add the code review session to the [calendar](https://github.com/fs-ise/handbook/tree/main/data/events.yaml)
 
-    ## 4. Exam grading and documentation
+    ## 3. Grading and documentation {#grade}
 
     Grading
 
     - [ ] Create a reminder for the deadline.
-    - [ ] Check whether to adjust the grades of narrowly failing exams upwards and, if necessary, lower the passing threshold in favor of students
+    - [ ] Check whether to adjust the grades of narrowly failing submissions upwards and, if necessary, lower the passing threshold in favor of students
 
     Documentation
 
-    - [ ] Archive the official grade record and, for seminars/projects, presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
+    - [ ] Archive the official grade record and presentation protocols in [Nextcloud grades](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/1121810?dir=/management/grades){target=_blank}.
     - [ ] Store evaluation reports in [Nextcloud](https://nc-2272638881871040784.nextcloud-ionos.com/index.php/apps/files/files/62?dir=/management/archive){target=_blank}. If publication is permitted, add a de-identified PDF to `data/student_evaluations/` and link it in this offering's `student_evaluations` field (see [evaluations](/teaching/evaluations.html)).
     - [ ] Summarize feedback in the course repository's `feedback.qmd`: key strengths and recurring themes, changes made or deferred with rationale/status, and links to related issues or PRs. Include feedback from evaluations, issues, and surveys; omit identifying details.
-    - [ ] Document improvements for future exams (e.g., unclear questions, scope, or timing) in the relevant Nextcloud exam files (see [exams](/teaching/exams.html)).
+    - [ ] Document improvements for future assessments (e.g., unclear instructions, scope, or timing) in `feedback.qmd`.
     - [ ] Document course-material changes needed for the next offering (e.g., slides, exercises, examples, or notebooks) in `feedback.qmd`, linking related issues or PRs where applicable.
     - [ ] Publish a GitHub Release for the final course-material snapshot in the course repository. Use this offering's semester as the tag (e.g., `2026-WiSe`).
 
     Deadline: End of August (summer term), March (winter term)
 
-    Students can review their exams and grades according to the applicable examination-office process.
+    Students can review their grades according to the applicable examination-office process.
 
-    ```
+    ### Repeat exam (following term) {#repeat}
+
+    Not applicable for this course offering.
+
+    :::
+
+    ````
+
     :::
 -->
 <ul>
