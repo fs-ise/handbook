@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.repository_conformance import render_qmd
+from src.repository_conformance import discover_repositories, handbook_root, render_qmd
 
 
 class RenderQmdTest(unittest.TestCase):
@@ -41,6 +41,35 @@ class RenderQmdTest(unittest.TestCase):
             "| [fs-ise/example](https://github.com/fs-ise/example) | materials |",
             rendered,
         )
+
+
+class DiscoverRepositoriesTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.repositories = discover_repositories(handbook_root() / "teaching" / "courses")
+        self.by_name = {repo.repository: repo for repo in self.repositories}
+
+    def test_adds_repositories_linked_only_in_registry(self) -> None:
+        for name, course_id in (
+            ("fs-ise/open-source-project", "OSP"),
+            ("fs-ise/literature-review-seminar", "LRS"),
+            ("fs-ise/digital-work-lecture", "IDW"),
+        ):
+            with self.subTest(repository=name):
+                self.assertEqual(course_id, self.by_name[name].course_id)
+                self.assertEqual("materials", self.by_name[name].repository_type)
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            registry_only = discover_repositories(Path(temp_dir))
+        self.assertIn("fs-ise/open-source-project", {repo.repository for repo in registry_only})
+        self.assertEqual({"data/courses.yml"}, {repo.source_path for repo in registry_only})
+
+    def test_lists_each_repository_once(self) -> None:
+        self.assertEqual(len(self.by_name), len(self.repositories))
+
+    def test_offerings_take_precedence_over_registry(self) -> None:
+        repo = self.by_name["fs-ise/data-analysis-and-programming"]
+        self.assertEqual("DAP", repo.course_id)
+        self.assertEqual("teaching/courses/2027-WiSe-DAP.qmd", repo.source_path)
 
 
 if __name__ == "__main__":

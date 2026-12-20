@@ -15,8 +15,9 @@ class CourseRegistryTest(unittest.TestCase):
     def test_loads_all_canonical_courses(self) -> None:
         registry = load_course_registry()
 
-        self.assertEqual(8, len(registry.courses))
+        self.assertEqual(9, len(registry.courses))
         self.assertEqual("Introduction to Programming", registry.courses["ITP"]["title"])
+        self.assertEqual("Data Analysis and Programming", registry.courses["DAP"]["title"])
         self.assertEqual("Literature Review Seminar", registry.courses["LRS"]["title"])
 
     def test_resolves_canonical_identifiers_and_legacy_aliases(self) -> None:
@@ -24,6 +25,7 @@ class CourseRegistryTest(unittest.TestCase):
 
         self.assertEqual("ITP", registry.resolve("ITP"))
         self.assertEqual("ITP", registry.resolve("Prog"))
+        self.assertEqual("DAP", registry.resolve("DAP"))
         self.assertEqual("ITSEC", registry.resolve("ITSecM"))
         self.assertEqual("LRS", registry.resolve("LRSem"))
         self.assertEqual("LRS", registry.resolve("LRSemHWR"))

@@ -1,8 +1,8 @@
 """Generate a repository conformance report for teaching repositories.
 
-The checker discovers repositories from course-page YAML front matter and writes a
-static JSON report plus a Quarto fragment. It intentionally does not run during
-Quarto rendering.
+The checker discovers repositories from course-page YAML front matter, adds those
+linked only in the course registry, and writes a static JSON report plus a Quarto
+fragment. It intentionally does not run during Quarto rendering.
 """
 
 from __future__ import annotations
@@ -115,6 +115,14 @@ def discover_repositories(course_pages_dir: Path) -> list[Repository]:
             repositories.append(
                 Repository(course_id, course, full_name, url, repository_type, str(path.resolve().relative_to(handbook_root())))
             )
+    # Older offerings have no repository field, so fall back to the registry links.
+    for course_id, definition in registry.courses.items():
+        normalized = normalize_github_repository((definition.get("links") or {}).get("repository"))
+        if normalized is None or normalized[0] in seen:
+            continue
+        full_name, url = normalized
+        seen.add(full_name)
+        repositories.append(Repository(course_id, definition["title"], full_name, url, "materials", "data/courses.yml"))
     return repositories
 
 
