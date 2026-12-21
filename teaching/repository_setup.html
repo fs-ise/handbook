@@ -108,6 +108,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
+div.callout-confidential.callout {
+  border-left-color: #dc3545;
+}
+div.callout-confidential.callout-style-default > .callout-header {
+  background-color: rgba(220, 53, 69, 0.13);
+}
+div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
+  content: '🔒';
+  background-image: none;
+}
+div.callout-checklist.callout {
+  border-left-color: #198754;
+}
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
+  background-image: none;
+}
+div.callout-self-service.callout {
+  border-left-color: #198754;
+}
+div.callout-self-service.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
+}
+div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+  content: '🛠️';
+  background-image: none;
+}
 div.callout-resource.callout {
   border-left-color: #0d6efd;
 }
@@ -128,41 +163,6 @@ div.callout-objective.callout-style-default > .callout-header {
 div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
   content: '🎯';
-  background-image: none;
-}
-div.callout-checklist.callout {
-  border-left-color: #198754;
-}
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
-  background-image: none;
-}
-div.callout-confidential.callout {
-  border-left-color: #dc3545;
-}
-div.callout-confidential.callout-style-default > .callout-header {
-  background-color: rgba(220, 53, 69, 0.13);
-}
-div.callout-confidential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-confidential.callout-style-default .callout-icon::before, div.callout-confidential.callout-titled .callout-icon::before {
-  content: '🔒';
-  background-image: none;
-}
-div.callout-self-service.callout {
-  border-left-color: #198754;
-}
-div.callout-self-service.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
-}
-div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-  content: '🛠️';
   background-image: none;
 }
 </style>
@@ -1245,7 +1245,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> repository-conformance</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The scheduled and manually triggered GitHub Actions workflow is defined in <a href="https://github.com/fs-ise/handbook/actions/workflows/update_repository_conformance.yml">update_repository_conformance.yml</a>. For branch-protection checks across repositories, the workflow can use <code>LABOT_PAT_TOKEN</code> when the default <code>GITHUB_TOKEN</code> is not sufficient.</p>
 <!-- Generated by src/repository_conformance.py; do not edit manually. -->
-<p>Generated at: <code>2026-12-20T18:07:58Z</code>.</p>
+<p>Generated at: <code>2026-12-21T12:42:43Z</code>.</p>
 <p>Statuses: ✅ pass, ⚠️ warning, ❌ fail, ➖ not applicable, ❔ not checked, 🛑 error.</p>
 <table class="caption-top table">
 <thead>
@@ -1304,11 +1304,11 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <tr class="odd">
 <td><a href="https://github.com/fs-ise/digital-work-lecture">fs-ise/digital-work-lecture</a></td>
 <td style="text-align: right;">materials</td>
-<td style="text-align: right;">❌ Fail</td>
-<td style="text-align: right;">11</td>
+<td style="text-align: right;">✅ Pass</td>
+<td style="text-align: right;">22</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
@@ -1944,7 +1944,7 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 <div class="callout-body-container callout-body">
 <p>Course: IDW — Introduction to Digital Work</p>
 <p>Source page: <code>data/courses.yml</code></p>
-<p>Checked commit: <code>3e3f93159fb3c1307ae18c6ae08726c5d27182c7</code></p>
+<p>Checked commit: <code>41d0e844a5049869709efe277bf71ff687ed6c5c</code></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 30%">
@@ -1966,8 +1966,8 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="even">
 <td>Repository is a Quarto project</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing _quarto.yml or QMD files</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found _quarto.yml and QMD files</td>
 </tr>
 <tr class="odd">
 <td>README is available</td>
@@ -1976,8 +1976,8 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="even">
 <td>License file is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing license file</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found license file</td>
 </tr>
 <tr class="odd">
 <td>Default teaching-content license is CC BY</td>
@@ -1991,18 +1991,18 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="odd">
 <td>Bibliography is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing references.bib</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found references.bib</td>
 </tr>
 <tr class="even">
 <td>Quarto config is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing _quarto.yml</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found _quarto.yml</td>
 </tr>
 <tr class="odd">
 <td>Index page is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing index.qmd</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found index.qmd</td>
 </tr>
 <tr class="even">
 <td>Repository is public</td>
@@ -2031,18 +2031,18 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="odd">
 <td>Syllabus is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing syllabus.qmd</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found syllabus.qmd</td>
 </tr>
 <tr class="even">
 <td>Teaching notes are available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing teaching_notes.qmd</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found teaching_notes.qmd</td>
 </tr>
 <tr class="odd">
 <td>Feedback page is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing feedback.qmd</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found feedback.qmd</td>
 </tr>
 <tr class="even">
 <td>Slides directory is available</td>
@@ -2051,8 +2051,8 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="odd">
 <td>Notes directory is available</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing notes/</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found notes/</td>
 </tr>
 <tr class="even">
 <td>Exercises directory is available</td>
@@ -2061,13 +2061,13 @@ div.callout-self-service.callout-style-default .callout-icon::before, div.callou
 </tr>
 <tr class="odd">
 <td>Makefile has a pdfs target</td>
-<td style="text-align: right;">❌ Fail</td>
-<td>Missing pdfs target</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found pdfs target</td>
 </tr>
 <tr class="even">
 <td>Session materials use separate files</td>
-<td style="text-align: right;">❔ Not checked</td>
-<td>No slide source files found</td>
+<td style="text-align: right;">✅ Pass</td>
+<td>Found 17 slide source files</td>
 </tr>
 <tr class="odd">
 <td>Repository has teaching-materials topic</td>
