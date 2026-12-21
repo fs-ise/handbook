@@ -106,15 +106,17 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <style>
-div.callout-resource.callout {
-  border-left-color: #0d6efd;
+div.callout-checklist.callout {
+  border-left-color: #198754;
 }
-div.callout-resource.callout-style-default > .callout-header {
-  background-color: rgba(13, 110, 253, 0.13);
+div.callout-checklist.callout-style-default > .callout-header {
+  background-color: rgba(25, 135, 84, 0.13);
 }
-div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-  content: '🔗';
+div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\f14a' !important;
   background-image: none;
 }
 div.callout-objective.callout {
@@ -139,17 +141,15 @@ div.callout-confidential.callout-style-default .callout-icon::before, div.callou
   content: '🔒';
   background-image: none;
 }
-div.callout-checklist.callout {
-  border-left-color: #198754;
+div.callout-resource.callout {
+  border-left-color: #0d6efd;
 }
-div.callout-checklist.callout-style-default > .callout-header {
-  background-color: rgba(25, 135, 84, 0.13);
+div.callout-resource.callout-style-default > .callout-header {
+  background-color: rgba(13, 110, 253, 0.13);
 }
-div.callout-checklist .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-checklist.callout-style-default .callout-icon::before, div.callout-checklist.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f14a' !important;
+div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+  content: '🔗';
   background-image: none;
 }
 div.callout-self-service.callout {
@@ -1055,41 +1055,12 @@ window.Quarto = {
   </li>
       </ul>
   </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="./academy/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Academy</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-25" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-25" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./academy/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Overview</span></a>
+ <span class="menu-text">How to</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./academy/development.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Development</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./academy/research_training.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Research training</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./academy/how_tos.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">How-tos</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./team.html" class="sidebar-item-text sidebar-link">
@@ -1217,9 +1188,9 @@ Roles, responsibilities, and who to contact for specific topics within the lab.
 <h3 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a696e7374616c6c696e672d757064617465732d3031207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-management"><iconify-icon role="img" inline="" icon="hugeicons:installing-updates-01" style="color: black;" aria-label="Icon installing-updates-01 from hugeicons Iconify.design set." title="Icon installing-updates-01 from hugeicons Iconify.design set."></iconify-icon> Management</h3>
 <p>Operating procedures … <a href="./management/index.html">Go to Management →</a></p>
 </section>
-<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a656c6561726e696e672d65786368616e6765207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-academy" class="level3 g-col-6 area-box academy">
-<h3 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a656c6561726e696e672d65786368616e6765207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-academy"><iconify-icon role="img" inline="" icon="hugeicons:elearning-exchange" style="color: black;" aria-label="Icon elearning-exchange from hugeicons Iconify.design set." title="Icon elearning-exchange from hugeicons Iconify.design set."></iconify-icon> Academy</h3>
-<p>Training and development … <a href="./academy/index.html">Go to Academy →</a></p>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a656c6561726e696e672d65786368616e6765207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-how-to" class="level3 g-col-6 area-box academy">
+<h3 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a656c6561726e696e672d65786368616e6765207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-how-to"><iconify-icon role="img" inline="" icon="hugeicons:elearning-exchange" style="color: black;" aria-label="Icon elearning-exchange from hugeicons Iconify.design set." title="Icon elearning-exchange from hugeicons Iconify.design set."></iconify-icon> How to</h3>
+<p>Training and development … <a href="./academy/index.html">Go to How to →</a></p>
 </section>
 <section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a757365722d67726f75702d3032207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-team" class="level3 g-col-6 area-box team">
 <h3 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206875676569636f6e733a757365722d67726f75702d3032207374796c653d22636f6c6f723a20626c61636b3b22203e7d7d-team"><iconify-icon role="img" inline="" icon="hugeicons:user-group-02" style="color: black;" aria-label="Icon user-group-02 from hugeicons Iconify.design set." title="Icon user-group-02 from hugeicons Iconify.design set."></iconify-icon> Team</h3>
