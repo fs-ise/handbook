@@ -1,0 +1,26 @@
+---
+title: "bib-dedupe v0.12.0 released"
+date: 2026-12-22
+description: >
+  bib-dedupe v0.12.0 was released.
+categories:
+  - Software
+external-url: https://pypi.org/project/bib-dedupe/
+---
+
+- **bib-dedupe** v0.12.0: <https://pypi.org/project/bib-dedupe/>
+
+  Release notes:
+
+  - ### Added
+  - Command-line interface, installed with `pip install "bib-dedupe[cli]"` (reads and writes files through `bibliography-io>=0.6.0`):
+  - `bib-dedupe merge` runs the full deduplication workflow on a bibliographic file and exports borderline cases to `<output stem>.borderline_cases.csv` for manual review.
+  - `bib-dedupe apply-borderline-decisions` applies the reviewed decisions (`duplicate` or `not_duplicate`) to the merged output.
+  - `bib-dedupe version` prints the installed version.
+  - Prep: repair misaligned volume, number, and pages fields in database exports (e.g., issue or year stored in the volume field, month labels, "(no pagination)"), and drop titles that only repeat the journal name.
+  - Prep: handle LaTeX and Unicode in titles.
+  - Prep: parse author lists in the "F. Lastname; F. Lastname" format.
+  - Match: new condition for early-view vs. final versions of articles; two conference papers (`inproceedings`) with different years are not matched.
+  - `export_maybe()` accepts an `output_path`, and `merge()` accepts an `origin_column`.
+  - ### Changed
+  - `export_maybe()` writes only the review columns and key bibliographic fields, and prefixes IDs with `'` so that spreadshee…
