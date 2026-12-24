@@ -1,0 +1,16 @@
+# Accepted differences between ORCID and data/references.bib, read by src/sync_orcid.py.
+# Only journal articles and conference papers are compared
+# (@article/@inproceedings vs. ORCID journal-article/conference-paper).
+#
+# ignore_bib: citation keys in references.bib that are not expected on ORCID.
+# ignore_orcid: ORCID put-codes or DOIs of works that are not expected in references.bib.
+#
+# Example:
+# ignore_bib:
+#   - id: SomeKey2020
+#     reason: Extended abstract, deliberately not listed on ORCID.
+# ignore_orcid:
+#   - id: "123456789"
+#     reason: Teaching case, deliberately not listed in the handbook.
+ignore_bib: []
+ignore_orcid: []
